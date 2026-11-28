@@ -7,6 +7,8 @@ Les **10 infos à connaître**, chaque **mardi et jeudi matin**, en français, d
 - Pour chaque info, tu as : un résumé, **pourquoi c'est important**, les points **à retenir**, une **notion** expliquée et les **liens vers les articles** d'origine.
 - Dans l'appli, tu peux filtrer France / Monde, cocher ce que tu as lu, relire les anciennes éditions et partager une info. Elle marche aussi **hors connexion**.
 
+**Onglet Agri : les marchés agricoles et alimentaires.** Aux mêmes heures, une deuxième édition de 10 infos couvre les prix des matières premières agricoles (blé, maïs, colza, sucre, cacao, lait, viande…), les récoltes, la PAC, le commerce mondial, les crises sanitaires, l'agroalimentaire et les prix de l'alimentation. Elle s'appuie sur la presse agricole (Terre-net, La France Agricole, Web-agri, Réussir, Vitisphere, World Grain, Farm Progress, FoodNavigator, Just Food, Agriland, Grain Central), sur la FAO et sur les articles « agriculture et alimentation » des grands médias. Les flux sont listés dans `config/sources-agri.json`.
+
 **Tout est gratuit** : l'hébergement et l'automatisation sur GitHub, et l'IA grâce à l'offre gratuite de Google Gemini (étape 4).
 
 ---
@@ -85,9 +87,9 @@ L'icône rouge « R » apparaît sur ton écran d'accueil, comme une appli norma
 
 ## Personnaliser (facultatif)
 
-- **Les médias surveillés** : `config/sources.json`. Ajoute ou retire un flux RSS, ou mets `"actif": false`.
+- **Les médias surveillés** : `config/sources.json` (Actu) et `config/sources-agri.json` (Agri). Ajoute ou retire un flux RSS, ou mets `"actif": false`. Dans l'édition Agri, `"filtre": true` signale un flux généraliste dont on ne garde que les articles sur l'agriculture et l'alimentation (mots-clés dans `recap/rubriques.py`).
 - **Les horaires** : les deux lignes `cron` en haut de `.github/workflows/recap-actu.yml`. Attention, elles sont en heure UTC (Paris = UTC+1 en hiver, UTC+2 en été).
-- **Ce que l'IA doit faire** : les consignes sont dans `recap/ia.py`, variable `CONSIGNES`.
+- **Ce que l'IA doit faire** : les consignes sont dans `recap/ia.py`, variables `CONSIGNES` (Actu) et `CONSIGNES_AGRI` (Agri).
 
 ## En cas de souci
 
@@ -100,7 +102,8 @@ L'icône rouge « R » apparaît sur ton écran d'accueil, comme une appli norma
 
 | Élément | Rôle |
 |---|---|
-| `recap/collecte.py`, `recap/flux.py` | Relevé des flux RSS toutes les 4 h. Les titres sont gardés 10 jours dans `data/titres/`. |
+| `recap/collecte.py`, `recap/flux.py` | Relevé des flux RSS toutes les 4 h. Les titres sont gardés 10 jours dans `data/titres/` et `data/titres-agri/`. |
+| `recap/rubriques.py` | Les deux éditions (Actu et Agri) : leurs flux, leurs dossiers et leurs consignes. |
 | `recap/classement.py` | Repère les sujets traités par plusieurs médias, y compris entre le français et l'anglais, et estime leur importance (présence en une, nombre de médias). |
 | `recap/gemini.py` | Envoie à Gemini (offre gratuite) les 600 articles les plus mis en avant et reçoit les 10 infos au format JSON. Essaie plusieurs modèles gratuits si besoin. |
 | `recap/ia.py` | Les consignes et le format communs, et l'option payante Claude. |
