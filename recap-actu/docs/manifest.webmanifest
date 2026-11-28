@@ -1,0 +1,23 @@
+{
+  "name": "Récap Actu",
+  "short_name": "Récap Actu",
+  "description": "Les 10 informations à connaître, chaque mardi et jeudi, d'après les grands médias français et internationaux.",
+  "lang": "fr",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f3ec",
+  "theme_color": "#f6f3ec",
+  "categories": ["news", "education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Dernière édition", "url": "./#/" },
+    { "name": "Archives", "url": "./#/archives" }
+  ]
+}
