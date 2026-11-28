@@ -42,6 +42,12 @@
   }
 }
 
+/* Récap Agri : le même journal, avec un accent vert. */
+:root[data-rubrique="agri"] { --accent: #2f6b2a; }
+@media (prefers-color-scheme: dark) {
+  :root[data-rubrique="agri"] { --accent: #7fc46f; }
+}
+
 /* ---------- Base ---------- */
 
 *, *::before, *::after { box-sizing: border-box; }

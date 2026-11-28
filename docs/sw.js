@@ -1,5 +1,6 @@
 /* Service worker de Récap Actu : l'appli s'ouvre même sans connexion. */
-const VERSION = "recap-actu-v2";
+const PREFIXE = "recap-actu-";
+const VERSION = `${PREFIXE}v3`;
 const COQUILLE = [
   "./",
   "index.html",
@@ -21,7 +22,7 @@ self.addEventListener("install", (evenement) => {
 self.addEventListener("activate", (evenement) => {
   evenement.waitUntil(
     caches.keys()
-      .then((cles) => Promise.all(cles.filter((cle) => cle !== VERSION).map((cle) => caches.delete(cle))))
+      .then((cles) => Promise.all(cles.filter((cle) => cle.startsWith(PREFIXE) && cle !== VERSION).map((cle) => caches.delete(cle))))
       .then(() => self.clients.claim()),
   );
 });
@@ -31,8 +32,9 @@ self.addEventListener("fetch", (evenement) => {
   if (requete.method !== "GET") return;
   const url = new URL(requete.url);
   if (url.origin !== self.location.origin) return;
+  if (url.pathname.includes("/agri/")) return;                 // l'appli Récap Agri a son propre service worker
 
-  if (/\/editions(-[a-z]+)?\//.test(url.pathname)) {
+  if (url.pathname.includes("/editions/")) {
     evenement.respondWith(reseauDabord(requete));            // éditions : toujours la version la plus récente
   } else if (requete.mode === "navigate") {
     evenement.respondWith(reseauDabord(requete, "index.html"));

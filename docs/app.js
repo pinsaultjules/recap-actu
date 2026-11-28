@@ -1,21 +1,26 @@
-/* Récap Actu — application web installable, sans framework. */
+/* Récap Actu et Récap Agri — applications web installables, sans framework.
+   Le même code sert aux deux : la page indique laquelle avec <html data-rubrique="agri">. */
 "use strict";
 
 const CLE_LUES = "recap.lues";
-const CLE_ASTUCE = "recap.astuce-masquee";
+
 const PARIS = "Europe/Paris";
 
-/* Les deux éditions : l'actualité générale et les marchés agricoles et alimentaires. */
+/* Les deux applis : l'actualité générale et les marchés agricoles et alimentaires.
+   Elles partagent le même site, donc le même stockage : les clés de l'appli Agri ont un suffixe. */
 const RUBRIQUES = {
-  actu: { dossier: "editions", nom: "Actu", titre: "Actualité", cleVue: "recap.derniere-vue", suffixe: "" },
-  agri: { dossier: "editions-agri", nom: "Agri", titre: "Marchés agricoles", cleVue: "recap.derniere-vue.agri", suffixe: "|agri" },
+  actu: { nom: "Récap Actu", cleVue: "recap.derniere-vue", cleAstuce: "recap.astuce-masquee", suffixe: "" },
+  agri: { nom: "Récap Agri", cleVue: "recap.derniere-vue.agri", cleAstuce: "recap.astuce-masquee.agri", suffixe: "|agri" },
 };
-const lienRubrique = (rub, chemin = "") => (rub === "agri" ? `#/agri${chemin ? `/${chemin}` : ""}` : `#/${chemin}`);
+const RUB = document.documentElement.dataset.rubrique === "agri" ? "agri" : "actu";
+const NOM = RUBRIQUES[RUB].nom;
+const CLE_ASTUCE = RUBRIQUES[RUB].cleAstuce;
+const lienRubrique = (_rub, chemin = "") => `#/${chemin}`;
 
 const etat = {
-  indexes: { actu: null, agri: null },
-  indexCharge: { actu: 0, agri: 0 },
-  rubrique: "actu",
+  indexes: { [RUB]: null },
+  indexCharge: { [RUB]: 0 },
+  rubrique: RUB,
   depuisCache: false,
   editions: new Map(),
   filtre: "tout",
@@ -162,7 +167,7 @@ async function chargerJSON(url) {
 async function chargerIndex(rub, { forcer = false } = {}) {
   if (etat.indexes[rub] && !forcer && Date.now() - etat.indexCharge[rub] < 5 * 60 * 1000) return etat.indexes[rub];
   try {
-    const { donnees, depuisCache } = await chargerJSON(`${RUBRIQUES[rub].dossier}/index.json`);
+    const { donnees, depuisCache } = await chargerJSON("editions/index.json");
     etat.indexes[rub] = donnees;
     etat.indexCharge[rub] = Date.now();
     etat.depuisCache = depuisCache;
@@ -181,7 +186,7 @@ async function chargerIndex(rub, { forcer = false } = {}) {
 async function chargerEdition(entree, rub) {
   const cle = `${rub}|${entree.date}|${entree.generee_le || ""}`;
   if (etat.editions.has(cle)) return etat.editions.get(cle);
-  const { donnees, depuisCache } = await chargerJSON(`${RUBRIQUES[rub].dossier}/${encodeURIComponent(entree.fichier)}`);
+  const { donnees, depuisCache } = await chargerJSON(`editions/${encodeURIComponent(entree.fichier)}`);
   if (depuisCache) etat.depuisCache = true;
   donnees.rubrique = rub;
   etat.editions.set(cle, donnees);
@@ -201,11 +206,7 @@ function majOnglets(actif) {
   for (const lien of document.querySelectorAll(".onglets a")) {
     if (lien.dataset.onglet === actif) lien.setAttribute("aria-current", "page");
     else lien.removeAttribute("aria-current");
-    if (lien.dataset.onglet === "archives") lien.setAttribute("href", lienRubrique(etat.rubrique, "archives"));
   }
-  const logo = document.querySelector(".logo");
-  logo.setAttribute("href", lienRubrique(etat.rubrique));
-  logo.querySelector("span").textContent = RUBRIQUES[etat.rubrique].nom;
 }
 
 function majBarre(barre) {
@@ -224,22 +225,18 @@ const estNouvelle = (rub) => {
 };
 
 function majPastilleNouveau() {
-  for (const rub of Object.keys(RUBRIQUES)) {
-    const pastille = document.querySelector(`.onglets a[data-onglet="${rub}"] .pastille-nouveau`);
-    if (pastille) pastille.hidden = !estNouvelle(rub);
-  }
+  const pastille = document.querySelector(".pastille-nouveau");
+  if (pastille) pastille.hidden = !estNouvelle(RUB);
 }
 
-/* Adresses : #/ et #/edition/DATE (actu), #/agri et #/agri/edition/DATE, #/archives, #/agri/archives, #/infos. */
+/* Adresses : #/, #/edition/DATE, #/archives, #/infos. */
 async function router() {
   const jeton = ++etat.navigation;
   const segments = (location.hash || "#/").replace(/^#\/?/, "").split("/");
-  const rub = segments[0] === "agri" ? "agri" : "actu";
-  if (rub === "agri") segments.shift();
+  const rub = RUB;
   const [page = "", ...reste] = segments;
   const parametre = reste.join("/");
-  if (page !== "infos") etat.rubrique = rub;
-  const onglet = page === "archives" || page === "infos" ? page : rub;
+  const onglet = page === "archives" || page === "infos" ? page : "edition";
   etat.barre = null;
 
   let noeuds;
@@ -247,9 +244,6 @@ async function router() {
   else if (page === "infos") noeuds = await vueInfos();
   else noeuds = await vueEdition(rub, page === "edition" ? decodeURIComponent(parametre) : null);
   if (jeton !== etat.navigation) return; // l'utilisateur a déjà changé de page
-
-  // L'autre rubrique est chargée en arrière-plan pour afficher son point « nouveau ».
-  for (const autre of Object.keys(RUBRIQUES)) if (!etat.indexes[autre]) chargerIndex(autre);
 
   majOnglets(onglet);
   majBarre(etat.barre);
@@ -275,7 +269,7 @@ async function vueEdition(rub, date) {
   const index = await chargerIndex(rub);
   if (!index) {
     return messageVide("Pas de connexion",
-      "Récap Actu n'a pas encore pu télécharger d'édition. Vérifie ta connexion internet, puis réessaie.",
+      `${NOM} n'a pas encore pu télécharger d'édition. Vérifie ta connexion internet, puis réessaie.`,
       h("button", { class: "bouton", type: "button", onclick: () => location.reload() }, "Réessayer"));
   }
   const liste = index.editions || [];
@@ -340,7 +334,7 @@ function construireEdition(ed, estDerniere) {
   }
   if (estDerniere && !estInstallee() && !lireStockage(CLE_ASTUCE, false)) {
     const astuce = h("aside", { class: "astuce" },
-      h("p", null, "Installe Récap Actu sur ton écran d'accueil pour l'ouvrir comme une appli. ",
+      h("p", null, `Installe ${NOM} sur ton écran d'accueil pour l'ouvrir comme une appli. `,
         h("a", { href: "#/infos/installer" }, "Comment faire ?")),
       h("button", {
         class: "bouton-icone", type: "button", "aria-label": "Masquer ce conseil",
@@ -461,15 +455,6 @@ function basculerLue(ed, rang, li, bouton) {
 
 /* ---------- Vue : archives ---------- */
 
-function choixRubrique(actif, chemin) {
-  return h("div", { class: "filtres", role: "group", "aria-label": "Choisir l'édition" },
-    Object.entries(RUBRIQUES).map(([rub, r]) => h("button", {
-      type: "button",
-      "aria-pressed": String(rub === actif),
-      onclick: () => { location.hash = lienRubrique(rub, chemin); },
-    }, r.titre)));
-}
-
 async function vueArchives(rub) {
   const index = await chargerIndex(rub);
   const liste = index?.editions || [];
@@ -483,7 +468,6 @@ async function vueArchives(rub) {
   }
   return [
     h("h1", { class: "page-titre" }, "Archives"),
-    choixRubrique(rub, "archives"),
     h("p", { class: "page-intro" }, liste.length
       ? `${liste.length} édition${liste.length > 1 ? "s" : ""}, de la plus récente à la plus ancienne.`
       : "Les éditions apparaîtront ici au fil des semaines."),
@@ -531,11 +515,11 @@ async function installer() {
 function blocInstallation() {
   const bloc = h("section", { class: "bloc", id: "installer" }, h("h2", null, "Installer l'application"));
   if (estInstallee()) {
-    bloc.append(h("p", { class: "installee" }, icone("coche"), "Récap Actu est installée sur cet appareil."));
+    bloc.append(h("p", { class: "installee" }, icone("coche"), `${NOM} est installée sur cet appareil.`));
     return bloc;
   }
   if (etat.installation) {
-    bloc.append(h("p", null, h("button", { class: "bouton", type: "button", onclick: installer }, "Installer Récap Actu")));
+    bloc.append(h("p", null, h("button", { class: "bouton", type: "button", onclick: installer }, `Installer ${NOM}`)));
   }
   bloc.append(
     h("div", { class: "plateforme" },
@@ -566,42 +550,52 @@ function blocMedias(titre, medias) {
 }
 
 async function vueInfos() {
-  const [actu, agri] = await Promise.all([chargerIndex("actu"), chargerIndex("agri")]);
+  const index = await chargerIndex(RUB);
+  const medias = index?.medias || [];
   const prochaine = prochaineEdition();
-  const dates = [actu?.maj, agri?.maj].filter(Boolean).sort();
-  const maj = dates.length ? new Date(dates[dates.length - 1]) : null;
+  const maj = index?.maj ? new Date(index.maj) : null;
+  const agri = RUB === "agri";
 
   const boutonMaj = h("button", {
     class: "bouton secondaire", type: "button",
     onclick: async () => {
       boutonMaj.disabled = true;
       boutonMaj.textContent = "Vérification…";
-      await Promise.all([chargerIndex("actu", { forcer: true }), chargerIndex("agri", { forcer: true })]);
-      location.hash = lienRubrique(etat.rubrique);
+      await chargerIndex(RUB, { forcer: true });
+      location.hash = "#/";
       router();
     },
   }, "Vérifier les nouvelles éditions");
 
   return [
     h("h1", { class: "page-titre" }, "Infos"),
-    h("p", { class: "page-intro" },
-      "Récap Actu résume l'actualité deux fois par semaine : de quoi suivre ce qui se passe en France et dans le monde, en cours comme ailleurs. L'onglet Agri fait de même pour les marchés agricoles et alimentaires."),
+    h("p", { class: "page-intro" }, agri
+      ? "Récap Agri résume deux fois par semaine l'actualité des marchés agricoles et alimentaires : prix des matières premières, récoltes, PAC, commerce mondial, agroalimentaire et prix de l'alimentation."
+      : "Récap Actu résume l'actualité deux fois par semaine : de quoi suivre ce qui se passe en France et dans le monde, en cours comme ailleurs."),
 
     h("section", { class: "bloc" },
       h("h2", null, "Comment ça marche"),
       h("ol", { class: "etapes" },
         h("li", null, h("strong", null, "Toutes les 4 heures, "),
-          "les titres des grands médias et de la presse agricole sont relevés automatiquement."),
+          agri
+            ? `les titres de ${medias.length || "nombreux"} médias (presse agricole, FAO et grands médias) sont relevés automatiquement.`
+            : `les titres de ${medias.length ? `${medias.length} grands médias` : "grands médias"} sont relevés automatiquement.`),
         h("li", null, h("strong", null, "Le mardi et le jeudi, vers 6 h, "),
-          "une IA repère les sujets les plus importants depuis l'édition précédente et les résume en français : deux éditions, Actu et Agri."),
+          "une IA repère les sujets les plus importants depuis l'édition précédente et les résume en français."),
         h("li", null, h("strong", null, "Tu lis les 10 infos "),
           "avec leur contexte, les points à retenir, une notion clé et les liens vers les articles d'origine.")),
       prochaine ? h("p", null, `Prochaine édition : ${jourComplet(prochaine)}, avant 7 h.`) : null),
 
     blocInstallation(),
 
-    blocMedias("Médias surveillés : Actu", actu?.medias || []),
-    blocMedias("Médias surveillés : Agri", agri?.medias || []),
+    blocMedias("Médias surveillés", medias),
+    h("section", { class: "bloc" },
+      h("h2", null, agri ? "L'autre appli : Récap Actu" : "L'autre appli : Récap Agri"),
+      h("p", null, agri
+        ? "Les 10 infos nationales et internationales à connaître, chaque mardi et jeudi. "
+        : "Les 10 infos des marchés agricoles et alimentaires, chaque mardi et jeudi. ",
+        h("a", { href: agri ? "../" : "agri/" }, agri ? "Ouvrir Récap Actu" : "Ouvrir Récap Agri"),
+        " (puis installe-la de la même façon).")),
 
     h("section", { class: "bloc" },
       h("h2", null, "Fiabilité"),
@@ -636,8 +630,8 @@ document.addEventListener("visibilitychange", async () => {
   const rub = etat.rubrique;
   const signature = () => `${derniereEdition(rub)?.date}|${derniereEdition(rub)?.generee_le}`;
   const avant = signature();
-  await Promise.all(Object.keys(RUBRIQUES).map((r) => chargerIndex(r, { forcer: Date.now() - etat.indexCharge[r] > 10 * 60 * 1000 })));
-  const surDerniere = ["", "#/", "#/agri"].includes(location.hash);
+  await chargerIndex(rub, { forcer: Date.now() - etat.indexCharge[rub] > 10 * 60 * 1000 });
+  const surDerniere = ["", "#/"].includes(location.hash);
   if (signature() !== avant && surDerniere) router();
 });
 
