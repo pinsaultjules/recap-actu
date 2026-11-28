@@ -1,0 +1,41 @@
+{
+  "_aide": "Liste des flux RSS surveillés. « une » = page d'accueil du média (sert à mesurer l'importance). « zone » = france, monde ou mixte. Mettre « actif » à false pour désactiver un flux.",
+  "sources": [
+    { "id": "lemonde-une", "media": "Le Monde", "rubrique": "À la une", "langue": "fr", "zone": "mixte", "une": true, "url": "https://www.lemonde.fr/rss/une.xml" },
+    { "id": "lemonde-international", "media": "Le Monde", "rubrique": "International", "langue": "fr", "zone": "monde", "url": "https://www.lemonde.fr/international/rss_full.xml" },
+    { "id": "lemonde-politique", "media": "Le Monde", "rubrique": "Politique", "langue": "fr", "zone": "france", "url": "https://www.lemonde.fr/politique/rss_full.xml" },
+    { "id": "lemonde-societe", "media": "Le Monde", "rubrique": "Société", "langue": "fr", "zone": "france", "url": "https://www.lemonde.fr/societe/rss_full.xml" },
+    { "id": "lemonde-economie", "media": "Le Monde", "rubrique": "Économie", "langue": "fr", "zone": "mixte", "url": "https://www.lemonde.fr/economie/rss_full.xml" },
+    { "id": "lemonde-planete", "media": "Le Monde", "rubrique": "Planète", "langue": "fr", "zone": "mixte", "url": "https://www.lemonde.fr/planete/rss_full.xml" },
+    { "id": "lemonde-sciences", "media": "Le Monde", "rubrique": "Sciences", "langue": "fr", "zone": "mixte", "url": "https://www.lemonde.fr/sciences/rss_full.xml" },
+
+    { "id": "franceinfo-titres", "media": "franceinfo", "rubrique": "Les titres", "langue": "fr", "zone": "mixte", "une": true, "url": "https://www.francetvinfo.fr/titres.rss" },
+    { "id": "franceinfo-monde", "media": "franceinfo", "rubrique": "Monde", "langue": "fr", "zone": "monde", "url": "https://www.francetvinfo.fr/monde.rss" },
+    { "id": "franceinfo-politique", "media": "franceinfo", "rubrique": "Politique", "langue": "fr", "zone": "france", "url": "https://www.francetvinfo.fr/politique.rss" },
+    { "id": "franceinfo-societe", "media": "franceinfo", "rubrique": "Société", "langue": "fr", "zone": "france", "url": "https://www.francetvinfo.fr/societe.rss" },
+    { "id": "franceinfo-economie", "media": "franceinfo", "rubrique": "Économie", "langue": "fr", "zone": "mixte", "url": "https://www.francetvinfo.fr/economie.rss" },
+
+    { "id": "lefigaro-une", "media": "Le Figaro", "rubrique": "À la une", "langue": "fr", "zone": "mixte", "une": true, "url": "https://www.lefigaro.fr/rss/figaro_actualites.xml" },
+    { "id": "lefigaro-international", "media": "Le Figaro", "rubrique": "International", "langue": "fr", "zone": "monde", "url": "https://www.lefigaro.fr/rss/figaro_international.xml" },
+    { "id": "lefigaro-politique", "media": "Le Figaro", "rubrique": "Politique", "langue": "fr", "zone": "france", "url": "https://www.lefigaro.fr/rss/figaro_politique.xml" },
+
+    { "id": "liberation", "media": "Libération", "rubrique": "Toute l'actualité", "langue": "fr", "zone": "mixte", "url": "https://www.liberation.fr/arc/outboundfeeds/rss-all/?outputType=xml" },
+    { "id": "france24", "media": "France 24", "rubrique": "À la une", "langue": "fr", "zone": "mixte", "une": true, "url": "https://www.france24.com/fr/rss" },
+    { "id": "france24-france", "media": "France 24", "rubrique": "France", "langue": "fr", "zone": "france", "url": "https://www.france24.com/fr/france/rss" },
+    { "id": "rfi", "media": "RFI", "rubrique": "À la une", "langue": "fr", "zone": "mixte", "une": true, "url": "https://www.rfi.fr/fr/rss" },
+    { "id": "courrier-international", "media": "Courrier international", "rubrique": "Monde", "langue": "fr", "zone": "monde", "url": "https://www.courrierinternational.com/feed/all/rss.xml" },
+    { "id": "la-croix", "media": "La Croix", "rubrique": "Toute l'actualité", "langue": "fr", "zone": "mixte", "url": "https://www.la-croix.com/RSS/UNIVERS" },
+
+    { "id": "guardian-international", "media": "The Guardian", "rubrique": "International", "langue": "en", "zone": "monde", "url": "https://www.theguardian.com/international/rss" },
+    { "id": "guardian-world", "media": "The Guardian", "rubrique": "World", "langue": "en", "zone": "monde", "url": "https://www.theguardian.com/world/rss" },
+    { "id": "nyt-home", "media": "The New York Times", "rubrique": "Home Page", "langue": "en", "zone": "monde", "une": true, "url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml" },
+    { "id": "nyt-world", "media": "The New York Times", "rubrique": "World", "langue": "en", "zone": "monde", "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml" },
+    { "id": "bbc-top", "media": "BBC News", "rubrique": "Top stories", "langue": "en", "zone": "monde", "une": true, "url": "https://feeds.bbci.co.uk/news/rss.xml" },
+    { "id": "bbc-world", "media": "BBC News", "rubrique": "World", "langue": "en", "zone": "monde", "url": "https://feeds.bbci.co.uk/news/world/rss.xml" },
+    { "id": "washingtonpost-world", "media": "The Washington Post", "rubrique": "World", "langue": "en", "zone": "monde", "url": "https://feeds.washingtonpost.com/rss/world" },
+    { "id": "ft-world", "media": "Financial Times", "rubrique": "World", "langue": "en", "zone": "monde", "url": "https://www.ft.com/world?format=rss" },
+    { "id": "aljazeera", "media": "Al Jazeera", "rubrique": "News", "langue": "en", "zone": "monde", "url": "https://www.aljazeera.com/xml/rss/all.xml" },
+    { "id": "dw", "media": "Deutsche Welle", "rubrique": "Top stories", "langue": "en", "zone": "monde", "une": true, "url": "https://rss.dw.com/rdf/rss-en-top" },
+    { "id": "politico-europe", "media": "Politico Europe", "rubrique": "Europe", "langue": "en", "zone": "monde", "url": "https://www.politico.eu/feed/" }
+  ]
+}
