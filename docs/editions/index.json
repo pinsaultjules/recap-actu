@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-28T18:11:48Z",
+ "maj": "2026-11-28T18:52:12Z",
  "medias": [
   {
    "nom": "Le Monde",
@@ -72,10 +72,10 @@
    "fichier": "2026-11-28.json",
    "titre": "Édition spéciale du samedi 28 novembre 2026",
    "speciale": true,
-   "accroche": "La fin de semaine est marquée par de fortes tensions internationales autour de Gaza et du Canada, tandis qu'en France, l'actualité est dominée par les difficultés économiques et les remous politiques à l'approche de la présidentielle de 2027.",
+   "accroche": "La fin du mois de novembre 2026 est marquée par de vives secousses géopolitiques et économiques, du drame touchant l'aide humanitaire à Gaza aux alertes budgétaires en France et aux recompositions électorales en Europe et en Asie.",
    "mode": "ia",
    "nb_infos": 10,
-   "generee_le": "2026-11-28T18:11:48Z"
+   "generee_le": "2026-11-28T18:52:12Z"
   }
  ]
 }

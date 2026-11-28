@@ -7,16 +7,16 @@
  "speciale": true,
  "periode": {
   "debut": "2026-11-26T04:00:00Z",
-  "fin": "2026-11-28T18:11:48Z",
+  "fin": "2026-11-28T18:52:12Z",
   "texte": "du jeudi 26 novembre à 5 h au samedi 28 novembre à 19 h"
  },
- "generee_le": "2026-11-28T18:11:48Z",
+ "generee_le": "2026-11-28T18:52:12Z",
  "mode": "ia",
- "modele": "gemini-3.5-flash-lite",
- "accroche": "La fin de semaine est marquée par de fortes tensions internationales autour de Gaza et du Canada, tandis qu'en France, l'actualité est dominée par les difficultés économiques et les remous politiques à l'approche de la présidentielle de 2027.",
+ "modele": "gemini-3.8-flash",
+ "accroche": "La fin du mois de novembre 2026 est marquée par de vives secousses géopolitiques et économiques, du drame touchant l'aide humanitaire à Gaza aux alertes budgétaires en France et aux recompositions électorales en Europe et en Asie.",
  "avertissement": null,
  "stats": {
-  "articles": 971,
+  "articles": 1005,
   "medias": 16,
   "envoyes_ia": 600
  },
@@ -25,27 +25,20 @@
    "rang": 1,
    "categorie": "International",
    "theme": "Conflits & diplomatie",
-   "titre": "Gaza : deux employés de Médecins sans frontières tués dans une frappe israélienne",
-   "resume": "Deux gardiens d'une clinique de l'ONG Médecins sans frontières ont été tués vendredi 27 novembre par une frappe israélienne dans la ville de Gaza. L'armée israélienne a confirmé l'attaque tout en qualifiant les victimes de terroristes membres du Hamas. L'organisation humanitaire s'est déclarée bouleversée par ce drame qui porte à 17 le nombre de ses employés tués dans l'enclave depuis octobre 2023.",
-   "pourquoi": "Cette frappe renforce les vives inquiétudes sur la protection des travailleurs humanitaires et des infrastructures médicales dans le conflit, malgré les condamnations répétées de l'Organisation mondiale de la santé.",
+   "titre": "Gaza : deux employés de Médecins sans frontières tués dans une frappe",
+   "resume": "Vendredi 27 novembre, une frappe de l'armée israélienne a visé une clinique gérée par Médecins sans frontières (MSF) dans la ville de Gaza, tuant deux gardiens membres de son personnel. L'armée israélienne a confirmé le tir en accusant les deux employés d'être des agents du Hamas, une qualification rejetée avec indignation par l'ONG. MSF a dénoncé une attaque contre des locaux sanitaires clairement identifiés et a souligné que ce drame porte à dix-sept le nombre de ses collaborateurs tués depuis le début de la guerre.",
+   "pourquoi": "Cet événement relance les vives inquiétudes internationales sur la protection des personnels de santé et des ONG humanitaires opérant dans les zones de guerre.",
    "a_retenir": [
     "2 employés de MSF tués",
-    "Ville de Gaza",
-    "17 morts au total pour l'ONG depuis le début du conflit"
+    "17 collaborateurs de l'ONG tués depuis octobre 2023",
+    "Clinique de Gaza"
    ],
    "notion": {
     "terme": "Droit international humanitaire",
-    "definition": "Ensemble de règles qui visent à limiter les effets des conflits armés en protégeant les personnes qui ne participent pas ou plus aux combats, comme les civils et le personnel médical."
+    "definition": "Ensemble de règles juridiques internationales visant à limiter les effets des conflits armés, notamment en protégeant les civils, les soignants et les installations médicales."
    },
    "nb_medias": 12,
    "sources": [
-    {
-     "media": "France 24",
-     "titre": "Deux employés de MSF tués par une frappe israélienne à Gaza",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20261128-deux-employ%C3%A9s-de-msf-tu%C3%A9s-par-une-frappe-isra%C3%A9lienne-%C3%A0-gaza",
-     "langue": "fr",
-     "publie": "2026-11-28T10:05:27Z"
-    },
     {
      "media": "RFI",
      "titre": "Deux employés de Médecins sans frontières tués par une frappe israélienne à Gaza",
@@ -61,36 +54,43 @@
      "publie": "2026-11-28T12:23:56Z"
     },
     {
-     "media": "The Guardian",
-     "titre": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
-     "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+     "media": "BBC News",
+     "titre": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o",
      "langue": "en",
-     "publie": "2026-11-28T12:14:49Z"
+     "publie": "2026-11-28T10:34:58Z"
     },
     {
-     "media": "Libération",
-     "titre": "Deux employés de Médecins sans frontières tués par l’armée israélienne à Gaza",
-     "url": "https://www.liberation.fr/international/moyen-orient/deux-employes-de-medecins-sans-frontieres-tues-par-larmee-israelienne-a-gaza-20261128_N7BPZZ3ARREATDRI3EFK6JR6LA/",
+     "media": "La Croix",
+     "titre": "Gaza : Deux employés de Médecins sans frontières tués dans une frappe israélienne",
+     "url": "https://www.la-croix.com/international/gaza-deux-employes-de-medecins-sans-frontieres-tues-dans-une-frappe-israelienne-20261128",
      "langue": "fr",
-     "publie": "2026-11-28T09:04:00Z"
+     "publie": "2026-11-28T11:37:04Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Gaza : l’armée israélienne tue deux employés de Médecins sans frontières, qu’elle qualifie de « terroristes »",
+     "url": "https://www.lemonde.fr/international/article/2026/11/28/gaza-l-armee-israelienne-tue-deux-employes-de-medecins-sans-frontieres-qu-elle-qualifie-de-terroristes_6816022_3210.html",
+     "langue": "fr",
+     "publie": "2026-11-28T02:30:38Z"
     }
    ]
   },
   {
    "rang": 2,
    "categorie": "International",
-   "theme": "Société",
-   "titre": "La Cour suprême du Canada valide la loi québécoise sur la laïcité",
-   "resume": "La Cour suprême du Canada a validé vendredi 27 novembre la quasi-totalité de la loi 21 adoptée par le Québec en 2019. Cette législation interdit le port de signes religieux aux fonctionnaires en position d'autorité, tels que les enseignants, les policiers et les juges. La décision confirme l'utilisation par la province d'une clause dérogatoire constitutionnelle pour protéger ses choix sociétaux.",
-   "pourquoi": "Ce jugement historique met en lumière la tension persistante entre le particularisme laïc du Québec et le modèle de multiculturalisme défendu par l'État fédéral canadien, tout en interrogeant l'équilibre avec les droits fondamentaux.",
+   "theme": "Justice",
+   "titre": "Canada : la Cour suprême valide l'interdiction des signes religieux au Québec",
+   "resume": "Vendredi 27 novembre, la Cour suprême du Canada a validé l'essentiel de la loi québécoise sur la laïcité de l'État, connue sous le nom de Loi 21. Adopté en 2019, ce texte controversé interdit le port de signes religieux aux fonctionnaires en position d'autorité, parmi lesquels figurent les policiers, les juges et les enseignants. La plus haute juridiction du pays a reconnu la légitimité du Québec à recourir à une clause constitutionnelle pour déroger à certaines libertés fondamentales.",
+   "pourquoi": "Cette décision historique consacre la conception stricte de la laïcité défendue par la province francophone, en rupture avec le modèle fédéral canadien fondé sur le multiculturalisme.",
    "a_retenir": [
-    "Loi 21 adoptée en 2019",
-    "Interdiction pour les enseignants et policiers",
-    "Décision de la Cour suprême en novembre 2026"
+    "Loi 21 québécoise",
+    "Décision du 27 novembre 2026",
+    "Cour suprême du Canada"
    ],
    "notion": {
-    "terme": "Clause dérogatoire",
-    "definition": "Disposition constitutionnelle canadienne permettant au Parlement fédéral ou à une législature provinciale de passer outre temporairement à certains droits garantis par la Charte des droits et libertés."
+    "terme": "Multiculturalisme",
+    "definition": "Modèle politique valorisant la préservation et la reconnaissance des diverses identités culturelles et religieuses au sein d'une même société, souvent opposé au modèle républicain universaliste."
    },
    "nb_medias": 10,
    "sources": [
@@ -123,11 +123,11 @@
      "publie": "2026-11-27T22:06:52Z"
     },
     {
-     "media": "The New York Times",
-     "titre": "Quebec Can Keep Its Ban on Religious Symbols, Canada’s Top Court Rules",
-     "url": "https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html",
-     "langue": "en",
-     "publie": "2026-11-27T21:17:12Z"
+     "media": "Courrier international",
+     "titre": "La Cour suprême du Canada valide une loi québécoise controversée sur l’interdiction des signes religieux",
+     "url": "https://www.courrierinternational.com/article/laicite-la-cour-supreme-du-canada-valide-une-loi-quebecoise-controversee-sur-l-interdiction-des-signes-religieux_290931",
+     "langue": "fr",
+     "publie": "2026-11-28T04:50:01Z"
     }
    ]
   },
@@ -135,19 +135,19 @@
    "rang": 3,
    "categorie": "France",
    "theme": "Économie",
-   "titre": "L'agence S&P abaisse la perspective de la note de la France à négative",
-   "resume": "L'agence de notation américaine S&P Global Ratings a confirmé vendredi 27 novembre la note souveraine de la France à A+, mais l'a assortie d'une perspective négative. Cette décision intervient alors que le pays est entré en récession et que le dérapage du déficit public inquiète fortement les investisseurs. Le gouvernement a réagi en qualifiant cette annonce d'avertissement tout en maintenant ses objectifs budgétaires.",
-   "pourquoi": "Une perspective négative annonce un risque de dégradation de la note souveraine à moyen terme, ce qui pourrait renchérir le coût de la dette publique française sur les marchés financiers.",
+   "titre": "France : entrée en récession technique et menace de dégradation par Standard & Poor's",
+   "resume": "Vendredi 27 novembre, l'Insee a révisé à la baisse la trajectoire économique française en annonçant un recul du PIB de 0,2 % au troisième trimestre, confirmant l'entrée du pays en récession technique. Dans la foulée, l'agence de notation S&P Global Ratings a maintenu la note souveraine de la France à A+, mais l'a assortie d'une perspective négative. L'agence américaine sanctionne ainsi l'incertitude politique et le dérapage des comptes publics, ouvrant la voie à une potentielle baisse de note à moyen terme.",
+   "pourquoi": "Une dégradation future de la note souveraine risquerait d'accroître les taux d'intérêt auxquels l'État emprunte, alourdissant le coût du remboursement de la dette dans un budget national déjà sous pression.",
    "a_retenir": [
-    "Note maintenue à A+",
-    "Perspective abaissée à négative",
-    "Annonce le 27 novembre 2026"
+    "-0,2 % de PIB au T3",
+    "Note souveraine maintenue à A+",
+    "Perspective négative par S&P"
    ],
    "notion": {
-    "terme": "Agence de notation",
-    "definition": "Entreprise privée qui évalue la solvabilité financière d'un État ou d'une entreprise et attribue une note reflétant le risque de défaut de paiement."
+    "terme": "Récession technique",
+    "definition": "Conjoncture économique définie par une contraction du produit intérieur brut (PIB) pendant au moins deux trimestres consécutifs."
    },
-   "nb_medias": 5,
+   "nb_medias": 7,
    "sources": [
     {
      "media": "Le Monde",
@@ -171,38 +171,93 @@
      "publie": "2026-11-27T21:26:10Z"
     },
     {
+     "media": "La Croix",
+     "titre": "La France en récession : le PIB a de nouveau reculé au troisième trimestre de 0,2 %",
+     "url": "https://www.la-croix.com/france-le-pib-recule-de-02-au-troisieme-trimestre-apres-revision-a-la-baisse-20261127",
+     "langue": "fr",
+     "publie": "2026-11-27T09:07:44Z"
+    },
+    {
      "media": "Libération",
      "titre": "Dette : S&P dégrade la perspective française de stable à négative, mais maintient sa note à A+",
      "url": "https://www.liberation.fr/economie/dette-sp-degrade-la-perspective-francaise-de-stable-a-negative-mais-maintient-sa-note-a-a-20261127_Z5M25BQXERGLXLJDRM5MDHTN5Q/",
      "langue": "fr",
      "publie": "2026-11-27T21:28:50Z"
-    },
-    {
-     "media": "franceinfo",
-     "titre": "Roland Lescure voit un \"avertissement\" dans la décision de S&P et maintient l'objectif d'un déficit public à 5% en 2027",
-     "url": "https://www.franceinfo.fr/economie/crise/crise-de-la-dette/roland-lescure-voit-un-avertissement-dans-la-decision-de-s-p-et-maintient-l-objectif-d-un-deficit-public-a-5-en-2027_8304339.html",
-     "langue": "fr",
-     "publie": "2026-11-28T07:47:25Z"
     }
    ]
   },
   {
    "rang": 4,
    "categorie": "France",
-   "theme": "Politique",
-   "titre": "Perquisition au RN dans l'enquête sur des fuites au ministère de l'Intérieur",
-   "resume": "Le bureau et le domicile d'Ambroise de Rancourt, coordinateur du programme présidentiel du Rassemblement national et ancien chef de cabinet de Marine Le Pen, ont été perquisitionnés par l'IGPN. Il est soupçonné d'avoir été le principal destinataire d'informations confidentielles transmises illégalement depuis le ministère de l'Intérieur. Parallèlement, Marine Le Pen a suscité un tollé en déclarant vouloir contraindre les journalistes à respecter le secret de l'instruction.",
-   "pourquoi": "Cette affaire judiciaire fragilise l'appareil du parti d'extrême droite et relance le débat sur la protection du secret des sources journalistiques ainsi que sur les fuites au sein de la haute administration.",
+   "theme": "Société",
+   "titre": "France : des dizaines de milliers de manifestants contre les violences sexistes",
+   "resume": "Samedi 28 novembre, des rassemblements se sont tenus dans plusieurs villes de France dans le cadre de la mobilisation annuelle contre les violences faites aux femmes. Selon le ministère de l'Intérieur, 44 500 personnes ont défilé sur le territoire national, dont 12 500 à Paris. Dans la capitale, les collectifs féministes, rejoints par des syndicats et des organisations de jeunesse, ont toutefois défilé en deux cortèges distincts en raison de désaccords stratégiques et politiques.",
+   "pourquoi": "Ces manifestations visent à interpeller le gouvernement sur les moyens alloués à la justice et aux structures d'aide, alors que plus d'une centaine de féminicides ont encore été dénombrés en 2025.",
    "a_retenir": [
-    "Ambroise de Rancourt visé par une perquisition",
-    "Implication de l'IGPN",
-    "Déclarations sur le secret de l'instruction"
+    "44 500 manifestants en France",
+    "12 500 personnes à Paris",
+    "Samedi 28 novembre 2026"
    ],
    "notion": {
-    "terme": "Secret de l'instruction",
-    "definition": "Principe juridique garantissant le secret des investigations menées lors d'une enquête judiciaire afin de préserver la présomption d'innocence et la sérénité de la justice."
+    "terme": "Féminicide",
+    "definition": "Homicide volontaire d'une femme ou d'une fille en raison de son genre."
    },
-   "nb_medias": 5,
+   "nb_medias": 6,
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "Manifestations partout en France contre les violences faites aux femmes",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261128-manifestations-partout-en-france-contre-les-violences-faites-aux-femmes",
+     "langue": "fr",
+     "publie": "2026-11-28T15:22:28Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Partout en France, des rassemblements contre les violences faites aux femmes",
+     "url": "https://www.france24.com/fr/france/20261128-une-nouvelle-journ%C3%A9e-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes",
+     "langue": "fr",
+     "publie": "2026-11-28T08:37:06Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "DIRECT. Manifestations : quelque 44 500 personnes ont défilé en France contre les violences faites aux femmes et la vie chère, selon le ministère de l'Intérieur",
+     "url": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-nouvelle-journee-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes_8304345.html",
+     "langue": "fr",
+     "publie": "2026-11-28T08:02:09Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "DIRECT - France: 44 500 personnes ont défilé contre les violences faites aux femmes et la vie chère, selon l'Intérieur",
+     "url": "https://www.rfi.fr/fr/france/20261128-direct-france-journ%C3%A9e-de-mobilisation-pour-un-acte-vii-ralli%C3%A9-par-la-lutte-contre-les-violences-faites-aux-femmes",
+     "langue": "fr",
+     "publie": "2026-11-28T10:53:43Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Manifestations contre les violences faites aux femmes : à Paris, plusieurs milliers de personnes défilent dans deux cortèges distincts",
+     "url": "https://www.lemonde.fr/societe/article/2026/11/28/manifestations-contre-les-violences-faites-aux-femmes-des-corteges-s-elancent-dans-plusieurs-villes-deux-defiles-distincts-a-paris_6816120_3224.html",
+     "langue": "fr",
+     "publie": "2026-11-28T15:22:41Z"
+    }
+   ]
+  },
+  {
+   "rang": 5,
+   "categorie": "France",
+   "theme": "Politique",
+   "titre": "Fuites au ministère de l'Intérieur : le domicile d'un cadre du RN perquisitionné",
+   "resume": "Dans le cadre d'une enquête judiciaire sur des fuites de documents confidentiels émanant de la place Beauvau vers le Rassemblement national, le domicile et le bureau d'Ambroise de Rancourt ont été perquisitionnés. Cet énarque de 39 ans, coordinateur du programme présidentiel de Marine Le Pen pour 2027 et ancien directeur de cabinet, est soupçonné d'avoir été le principal destinataire de ces notes secrètes. Les enquêteurs de la police nationale examinent particulièrement ses liens et échanges avec un ancien préfet.",
+   "pourquoi": "Ce dossier pose la question de l'intégrité de la haute fonction publique et des dérives potentielles liées à la transmission d'informations d'État protégées à un parti politique.",
+   "a_retenir": [
+    "Ambroise de Rancourt",
+    "Inspection générale de la police nationale (IGPN)",
+    "Ministère de l'Intérieur"
+   ],
+   "notion": {
+    "terme": "Secret professionnel",
+    "definition": "Obligation juridique interdisant à certains professionnels et dépositaires de l'autorité publique de divulguer les informations confidentielles dont ils ont connaissance dans l'exercice de leurs fonctions."
+   },
+   "nb_medias": 4,
    "sources": [
     {
      "media": "franceinfo",
@@ -212,18 +267,11 @@
      "publie": "2026-11-28T06:29:53Z"
     },
     {
-     "media": "Le Monde",
-     "titre": "Journalistes et secret de l’instruction : comprendre ce que dit le droit après les déclarations de Marine Le Pen",
-     "url": "https://www.lemonde.fr/societe/article/2026/11/27/journalistes-et-secret-de-l-instruction-comprendre-ce-que-dit-le-droit-apres-les-declarations-de-marine-le-pen_6815927_3224.html",
-     "langue": "fr",
-     "publie": "2026-11-27T19:14:46Z"
-    },
-    {
      "media": "franceinfo",
-     "titre": "Est-il possible d'obliger les journalistes à \"respecter le secret de l'instruction\", comme le souhaite Marine Le Pen ?",
-     "url": "https://www.franceinfo.fr/politique/marine-le-pen/est-il-possible-d-obliger-les-journalistes-a-respecter-le-secret-de-l-instruction-comme-le-souhaite-marine-le-pen_8303805.html",
+     "titre": "Enarque, pianiste, stratège... Qui est Ambroise de Rancourt, soupçonné d’être le principal destinataire des fuites au profit du Rassemblement national ?",
+     "url": "https://www.franceinfo.fr/politique/front-national/enarque-pianiste-stratege-qui-est-ambroise-de-rancourt-soupconne-d-etre-le-principal-destinataire-des-fuites-au-profit-du-rassemblement-national_8304378.html",
      "langue": "fr",
-     "publie": "2026-11-28T06:38:37Z"
+     "publie": "2026-11-28T14:34:56Z"
     },
     {
      "media": "France 24",
@@ -231,6 +279,13 @@
      "url": "https://www.france24.com/fr/france/20261128-rassemblement-national-fuites-minist%C3%A8re-int%C3%A9rieur-ancien-chef-cabinet-marine-le-pen-perquisition-rancourt-moutouh",
      "langue": "fr",
      "publie": "2026-11-28T15:21:54Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Fuites de Beauvau vers le RN : Ambroise de Rancourt, l’émissaire de Marine Le Pen auprès des grands patrons et de la haute fonction publique",
+     "url": "https://www.lemonde.fr/politique/article/2026/11/28/fuites-de-beauvau-vers-le-rn-ambroise-de-rancourt-le-missi-dominici-de-marine-le-pen-aupres-des-grands-patrons-et-de-la-haute-fonction-publique_6816116_823448.html",
+     "langue": "fr",
+     "publie": "2026-11-28T14:52:22Z"
     },
     {
      "media": "Le Monde",
@@ -242,185 +297,20 @@
    ]
   },
   {
-   "rang": 5,
-   "categorie": "France",
-   "theme": "Société",
-   "titre": "Des dizaines de milliers de manifestants mobilisés contre les violences faites aux femmes",
-   "resume": "Quelque 44 500 personnes ont défilé samedi 28 novembre partout en France à l'appel d'associations féministes, de syndicats et d'organisations de jeunesse. À Paris, les cortèges se sont scindés en deux rassemblements distincts en raison de divergences politiques et stratégiques. La mobilisation s'est également accompagnée de mots d'ordre contre la vie chère.",
-   "pourquoi": "Ces manifestations font suite à la Journée internationale de lutte contre les violences faites aux femmes et témoignent de la persistance de la mobilisation sociale malgré les divisions internes du mouvement féministe.",
-   "a_retenir": [
-    "44 500 manifestants en France",
-    "Deux cortèges distincts à Paris",
-    "Revendications féministes et contre la vie chère"
-   ],
-   "notion": {
-    "terme": "Féminicide",
-    "definition": "Meurtre d'une femme ou d'une jeune fille en raison de son genre, le plus souvent commis par un conjoint ou un ex-conjoint."
-   },
-   "nb_medias": 5,
-   "sources": [
-    {
-     "media": "franceinfo",
-     "titre": "DIRECT. Manifestations : quelque 44 500 personnes ont défilé en France contre les violences faites aux femmes et la vie chère, selon le ministère de l'Intérieur",
-     "url": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-nouvelle-journee-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes_8304345.html",
-     "langue": "fr",
-     "publie": "2026-11-28T08:02:09Z"
-    },
-    {
-     "media": "France 24",
-     "titre": "Partout en France, des rassemblements contre les violences faites aux femmes",
-     "url": "https://www.france24.com/fr/france/20261128-une-nouvelle-journ%C3%A9e-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes",
-     "langue": "fr",
-     "publie": "2026-11-28T08:37:06Z"
-    },
-    {
-     "media": "RFI",
-     "titre": "DIRECT - France: 44 500 personnes ont défilé contre les violences faites aux femmes et la vie chère, selon l'Intérieur",
-     "url": "https://www.rfi.fr/fr/france/20261128-direct-france-journ%C3%A9e-de-mobilisation-pour-un-acte-vii-ralli%C3%A9-par-la-lutte-contre-les-violences-faites-aux-femmes",
-     "langue": "fr",
-     "publie": "2026-11-28T10:53:43Z"
-    },
-    {
-     "media": "France 24",
-     "titre": "Manifestations partout en France contre les violences faites aux femmes",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20261128-manifestations-partout-en-france-contre-les-violences-faites-aux-femmes",
-     "langue": "fr",
-     "publie": "2026-11-28T15:22:28Z"
-    },
-    {
-     "media": "Le Monde",
-     "titre": "Manifestation du 28 novembre contre les violences faites aux femmes : à Paris, les associations féministes défileront dans deux cortèges distincts",
-     "url": "https://www.lemonde.fr/societe/article/2026/11/27/lutte-contre-les-violences-faites-aux-femmes-les-associations-feministes-defileront-dans-deux-corteges-distincts-le-28-novembre-a-paris_6815914_3224.html",
-     "langue": "fr",
-     "publie": "2026-11-27T17:21:10Z"
-    }
-   ]
-  },
-  {
    "rang": 6,
    "categorie": "International",
    "theme": "Politique",
-   "titre": "L'Espagne vote pour des élections législatives cruciales pour Pedro Sánchez",
-   "resume": "L'Espagne se rend aux urnes ce dimanche 29 novembre 2026 pour des élections législatives anticipées. Le Premier ministre socialiste Pedro Sánchez joue son maintien au pouvoir après huit ans de gouvernance, face à un Parti populaire de droite donné favori par les sondages. La campagne a été largement dominée par les questions d'immigration, le coût de la vie et la crise du logement.",
-   "pourquoi": "Ce scrutin constitue un test majeur pour l'avenir de la gauche en Europe du Sud et pourrait consacrer un retour de la droite alliée à l'extrême droite dans l'une des principales économies de l'Union européenne.",
+   "titre": "Taïwan : le Kuomintang pro-chinois conserve la mairie stratégique de Taipei",
+   "resume": "À l'issue des élections locales organisées samedi 28 novembre à Taïwan pour pourvoir près de 11 000 mandats, le maire sortant Chiang Wan-an a été réélu à Taipei. Le candidat du Kuomintang (KMT), le parti d'opposition traditionnellement favorable au dialogue avec la Chine, l'a emporté face à Puma Shen. Ce parlementaire du Parti démocrate progressiste (DPP) au pouvoir, connu pour son engagement affirmé contre les ingérences de Pékin, a reconnu sa défaite.",
+   "pourquoi": "Le contrôle de la capitale taïwanaise sert souvent de tremplin vers la présidence et renforce la position de l'opposition nationaliste à quatorze mois du prochain scrutin présidentiel.",
    "a_retenir": [
-    "Élections le 29 novembre 2026",
-    "Pedro Sánchez au pouvoir depuis 2018",
-    "Parti populaire en tête des sondages"
+    "Chiang Wan-an réélu",
+    "Puma Shen (DPP)",
+    "Taipei, capitale de Taïwan"
    ],
    "notion": {
-    "terme": "Gouvernement de coalition",
-    "definition": "Alliance de plusieurs partis politiques pour former une majorité parlementaire et exercer ensemble le pouvoir exécutif lorsque aucun parti n'obtient la majorité absolue."
-   },
-   "nb_medias": 8,
-   "sources": [
-    {
-     "media": "RFI",
-     "titre": "Législatives en Espagne: le vote des jeunes penche de plus en plus à droite",
-     "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261127-l%C3%A9gislatives-en-espagne-le-vote-des-jeunes-de-plus-en-plus-%C3%A0-droite",
-     "langue": "fr",
-     "publie": "2026-11-27T23:21:42Z"
-    },
-    {
-     "media": "RFI",
-     "titre": "À la Une: veille d'élections législatives en Espagne",
-     "url": "https://www.rfi.fr/fr/podcasts/revue-de-presse-internationale/20261128-%C3%A0-la-une-veille-d-%C3%A9lections-l%C3%A9gislatives-en-espagne",
-     "langue": "fr",
-     "publie": "2026-11-28T09:52:48Z"
-    },
-    {
-     "media": "Deutsche Welle",
-     "titre": "Spain's Sanchez makes final appeal to voters before election",
-     "url": "https://www.dw.com/en/spain-s-sanchez-makes-final-appeal-to-voters-before-election/a-80082783",
-     "langue": "en",
-     "publie": "2026-11-28T00:51:00Z"
-    },
-    {
-     "media": "Le Monde",
-     "titre": "Elections législatives en Espagne : l’ultime pari de Pedro Sanchez",
-     "url": "https://www.lemonde.fr/international/visuel/2026/11/28/elections-legislatives-en-espagne-l-ultime-pari-de-pedro-sanchez_6816122_3210.html",
-     "langue": "fr",
-     "publie": "2026-11-28T15:30:00Z"
-    },
-    {
-     "media": "franceinfo",
-     "titre": "REPORTAGE. \"Les immigrés sont instrumentalisés par les politiques\" : en Espagne, le modèle d'immigration défendu par Pedro Sanchez au cœur de la campagne des législatives",
-     "url": "https://www.franceinfo.fr/monde/espagne/reportage-les-immigres-sont-instrumentalises-par-les-politiques-en-espagne-le-modele-d-immigration-defendu-par-pedro-sanchez-au-c-ur-de-la-campagne-des-legislatives_8303004.html",
-     "langue": "fr",
-     "publie": "2026-11-28T05:57:52Z"
-    }
-   ]
-  },
-  {
-   "rang": 7,
-   "categorie": "International",
-   "theme": "Conflits & diplomatie",
-   "titre": "La rapporteure de l'ONU Francesca Albanese refoulée par le Costa Rica",
-   "resume": "La rapporteure spéciale de l'ONU pour les territoires palestiniens, Francesca Albanese, s'est vue refuser l'entrée au Costa Rica samedi 28 novembre en raison de prétendus liens avec le terrorisme, avant d'être autorisée à quitter le pays pour le Mexique. Connue pour ses critiques virulentes contre la politique israélienne à Gaza qu'elle qualifie de génocide, elle fait déjà l'objet de sanctions de la part des États-Unis.",
-   "pourquoi": "Cette décision illustre les fortes divisions diplomatiques internationales autour des enquêtes onusiennes sur le Proche-Orient et du statut des rapporteurs spéciaux de l'ONU.",
-   "a_retenir": [
-    "Francesca Albanese refoulée au Costa Rica",
-    "Départ vers le Mexique",
-    "Accusations visant sa position sur le Proche-Orient"
-   ],
-   "notion": {
-    "terme": "Rapporteur spécial",
-    "definition": "Expert indépendant mandaté par le Conseil des droits de l'homme de l'ONU pour enquêter et rendre compte d'une situation spécifique ou d'une thématique des droits humains."
-   },
-   "nb_medias": 6,
-   "sources": [
-    {
-     "media": "France 24",
-     "titre": "La rapporteure de l'ONU Francesca Albanese refoulée par le Costa Rica",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20261128-la-rapporteure-de-l-onu-francesca-albanese-refoul%C3%A9e-par-le-costa-rica",
-     "langue": "fr",
-     "publie": "2026-11-28T15:08:33Z"
-    },
-    {
-     "media": "Le Monde",
-     "titre": "La rapporteuse de l’ONU pour les Palestiniens, Francesca Albanese, part pour le Mexique, après avoir été refoulée par le Costa Rica",
-     "url": "https://www.lemonde.fr/international/article/2026/11/28/la-rapporteure-de-l-onu-pour-les-palestiniens-francesca-albanese-part-pour-le-mexique-apres-avoir-ete-refoulee-par-le-costa-rica_6816123_3210.html",
-     "langue": "fr",
-     "publie": "2026-11-28T15:31:37Z"
-    },
-    {
-     "media": "Al Jazeera",
-     "titre": "UN’s Albanese leaves Costa Rica airport after constitutional court verdict",
-     "url": "https://www.aljazeera.com/news/2026/11/28/uns-albanese-leaves-costa-rica-airport-after-constitutional-court-verdict",
-     "langue": "en",
-     "publie": "2026-11-28T08:05:18Z"
-    },
-    {
-     "media": "Le Monde",
-     "titre": "Vidéo. La rapporteuse spéciale de l’ONU pour les territoires palestiniens refoulée à son arrivée au Costa Rica",
-     "url": "https://www.lemonde.fr/international/video/2026/11/28/video-la-rapporteuse-speciale-de-l-onu-pour-les-territoires-palestiniens-refoulee-a-son-arrivee-au-costa-rica_6816109_3210.html",
-     "langue": "fr",
-     "publie": "2026-11-28T13:07:43Z"
-    },
-    {
-     "media": "The Guardian",
-     "titre": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
-     "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
-     "langue": "en",
-     "publie": "2026-11-28T14:11:53Z"
-    }
-   ]
-  },
-  {
-   "rang": 8,
-   "categorie": "International",
-   "theme": "Politique",
-   "titre": "Le Kuomintang conserve la mairie de Taipei lors des élections locales à Taïwan",
-   "resume": "Les élections locales se sont tenues samedi 28 novembre à Taïwan pour renouveler des milliers d'élus. Le parti d'opposition Kuomintang a remporté une victoire hautement symbolique en conservant la mairie de la capitale, Taipei, où son maire sortant Chiang Wan-an s'est imposé face à Puma Shen, candidat du Parti démocrate progressiste (DPP) au pouvoir et fervent critique de Pékin.",
-   "pourquoi": "Ce scrutin est considéré comme un test politique majeur avant la prochaine élection présidentielle sur l'île, dans un contexte de fortes tensions géopolitiques avec la Chine.",
-   "a_retenir": [
-    "Victoire du Kuomintang à Taipei",
-    "Échec de Puma Shen (DPP)",
-    "Scrutin local du 28 novembre 2026"
-   ],
-   "notion": {
-    "terme": "Parti politique taïwanais",
-    "definition": "Le Kuomintang (KMT) préconise traditionnellement des liens plus étroits avec Pékin, tandis que le Parti démocrate progressiste (DPP) défend l'affirmation de l'identité taïwanaise face à la Chine."
+    "terme": "Statut de Taïwan",
+    "definition": "Désaccord géopolitique concernant l'île de Taïwan, dirigée par un gouvernement démocratique autonome mais revendiquée par la Chine continentale comme l'une de ses provinces."
    },
    "nb_medias": 8,
    "sources": [
@@ -430,6 +320,13 @@
      "url": "https://www.rfi.fr/fr/asie-pacifique/20261127-ta%C3%AFwan-chiang-wan-an-et-puma-shen-au-coude-%C3%A0-coude-pour-la-mairie-de-taipei",
      "langue": "fr",
      "publie": "2026-11-27T20:56:37Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Élections locales à Taïwan: le Kuomintang conserve la mairie de Taipei",
+     "url": "https://www.rfi.fr/fr/asie-pacifique/20261128-%C3%A9lections-locales-%C3%A0-ta%C3%AFwan-le-kuomintang-conserve-la-mairie-de-taipei",
+     "langue": "fr",
+     "publie": "2026-11-28T13:13:07Z"
     },
     {
      "media": "France 24",
@@ -446,84 +343,139 @@
      "publie": "2026-11-28T02:37:00Z"
     },
     {
-     "media": "RFI",
-     "titre": "Élections locales à Taïwan: le Kuomintang conserve la mairie de Taipei",
-     "url": "https://www.rfi.fr/fr/asie-pacifique/20261128-%C3%A9lections-locales-%C3%A0-ta%C3%AFwan-le-kuomintang-conserve-la-mairie-de-taipei",
+     "media": "France 24",
+     "titre": "Élection à la mairie de Taipei : Puma Shen déçu après sa défaite",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261128-%C3%A9lection-%C3%A0-la-mairie-de-taipei-puma-shen-d%C3%A9%C3%A7u-apr%C3%A8s-sa-d%C3%A9faite",
      "langue": "fr",
-     "publie": "2026-11-28T13:13:07Z"
+     "publie": "2026-11-28T15:52:01Z"
+    }
+   ]
+  },
+  {
+   "rang": 7,
+   "categorie": "International",
+   "theme": "Europe",
+   "titre": "Législatives en Espagne : le Premier ministre Pedro Sánchez face à la droite",
+   "resume": "L'Espagne vote dimanche 29 novembre 2026 pour des élections législatives cruciales qui mettent à l'épreuve huit années de pouvoir du dirigeant socialiste Pedro Sánchez. Le Parti populaire (PP), formation d'opposition de droite, est donné favori dans les enquêtes d'opinion mais pourrait avoir besoin des voix de l'extrême droite de Vox pour forger une coalition. La campagne a été dominée par les tensions autour de l'inflation, du coût des logements et de la politique migratoire.",
+   "pourquoi": "Une défaite du Parti socialiste marquerait un tournant politique vers la droite pour l'une des principales économies de l'Union européenne et modifierait les équilibres diplomatiques à Bruxelles.",
+   "a_retenir": [
+    "Pedro Sánchez (PSOE)",
+    "Scrutin du 29 novembre 2026",
+    "Parti populaire et Vox"
+   ],
+   "notion": {
+    "terme": "Coalition parlementaire",
+    "definition": "Regroupement temporaire de plusieurs partis politiques au sein d'une assemblée pour former une majorité et soutenir un gouvernement commun."
+   },
+   "nb_medias": 8,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Législatives en Espagne: le vote des jeunes penche de plus en plus à droite",
+     "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261127-l%C3%A9gislatives-en-espagne-le-vote-des-jeunes-de-plus-en-plus-%C3%A0-droite",
+     "langue": "fr",
+     "publie": "2026-11-27T23:21:42Z"
     },
     {
-     "media": "La Croix",
-     "titre": "Élections locales à Taïwan : le candidat pro chinois conserve la mairie de Taipei",
-     "url": "https://www.la-croix.com/international/elections-locales-a-taiwan-le-candidat-pro-chinois-conserve-la-mairie-de-taipei-20261128",
+     "media": "Le Monde",
+     "titre": "Elections législatives en Espagne : l’ultime pari de Pedro Sanchez",
+     "url": "https://www.lemonde.fr/international/visuel/2026/11/28/elections-legislatives-en-espagne-l-ultime-pari-de-pedro-sanchez_6816122_3210.html",
      "langue": "fr",
-     "publie": "2026-11-28T15:09:50Z"
+     "publie": "2026-11-28T15:30:00Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Spain's Sanchez makes final appeal to voters before election",
+     "url": "https://www.dw.com/en/spain-s-sanchez-makes-final-appeal-to-voters-before-election/a-80082783",
+     "langue": "en",
+     "publie": "2026-11-28T00:51:00Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Élections législatives en Espagne: «Nous pouvons les qualifier d'historiques»",
+     "url": "https://www.rfi.fr/fr/europe/20261128-%C3%A9lections-l%C3%A9gislatives-en-espagne-nous-pouvons-les-qualifier-d-historiques",
+     "langue": "fr",
+     "publie": "2026-11-28T10:19:37Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Élections en Espagne : sous Sanchez, les salaires en hausse, les prix aussi",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261128-%C3%A9lections-en-espagne-sous-sanchez-les-salaires-en-hausse-les-prix-aussi",
+     "langue": "fr",
+     "publie": "2026-11-28T15:02:30Z"
+    }
+   ]
+  },
+  {
+   "rang": 8,
+   "categorie": "International",
+   "theme": "Europe",
+   "titre": "Allemagne : la gauche radicale du BSW assume une collaboration avec l'AfD",
+   "resume": "Samedi 28 novembre, lors d'un congrès fédéral réuni à Dresde, le parti de gauche radicale BSW a voté en faveur d'une collaboration ponctuelle avec la formation d'extrême droite AfD. Ce rapprochement concerne directement le Land de Saxe-Anhalt, où l'AfD est arrivée en tête des élections régionales de septembre sans pour autant décrocher la majorité absolue des sièges. La direction menée par Sahra Wagenknecht a repoussé une résolution interne visant à proscrire tout rapprochement avec l'extrême droite.",
+   "pourquoi": "Cette décision ébranle le principe historique du cordon sanitaire par lequel l'ensemble des partis de l'échiquier politique allemand s'engageaient jusqu'alors à exclure toute coopération avec l'AfD.",
+   "a_retenir": [
+    "BSW (Alliance Sahra Wagenknecht)",
+    "AfD (Alternative pour l'Allemagne)",
+    "Land de Saxe-Anhalt"
+   ],
+   "notion": {
+    "terme": "Cordon sanitaire",
+    "definition": "Règle tacite ou explicite par laquelle des partis républicains refusent toute alliance électorale ou accord parlementaire avec des formations politiques jugées extrémistes."
+   },
+   "nb_medias": 5,
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "En Allemagne, la gauche radicale du BSW se propose de collaborer avec l'AfD",
+     "url": "https://www.france24.com/fr/europe/20261128-allemagne-gauche-radicale-bsw-accepte-collaboration-alternative-fur-deutchland-afd-saxe-anhalt-extreme-droite",
+     "langue": "fr",
+     "publie": "2026-11-28T16:52:01Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "En Allemagne, un parti de gauche radicale assume une collaboration ponctuelle avec l’AfD",
+     "url": "https://www.lemonde.fr/international/article/2026/11/28/en-allemagne-un-parti-de-gauche-radicale-assume-une-collaboration-ponctuelle-avec-l-afd_6816119_3210.html",
+     "langue": "fr",
+     "publie": "2026-11-28T15:05:58Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "En Allemagne, un parti de gauche radicale approuve une collaboration ponctuelle avec l'extrême droite",
+     "url": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-un-parti-de-gauche-radicale-approuve-une-collaboration-ponctuelle-avec-l-extreme-droite_8304822.html",
+     "langue": "fr",
+     "publie": "2026-11-28T17:50:12Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "Allemagne : le parti de gauche radicale BSW assume une collaboration ponctuelle avec l’extrême droite",
+     "url": "https://www.liberation.fr/international/europe/allemagne-le-parti-de-gauche-radicale-bsw-assume-une-collaboration-ponctuelle-avec-lextreme-droite-20261128_I7CPNJHDLBENLP2OAHDQNDFUBM/",
+     "langue": "fr",
+     "publie": "2026-11-28T15:21:25Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Germany news: Leftist BSW rules out limiting ties with far-right AfD",
+     "url": "https://www.dw.com/en/germany-news-leftist-bsw-rules-out-limiting-ties-with-far-right-afd/live-80084280",
+     "langue": "en",
+     "publie": "2026-11-28T15:30:00Z"
     }
    ]
   },
   {
    "rang": 9,
    "categorie": "France",
-   "theme": "Justice",
-   "titre": "Le Sénat adopte une contribution financière pour les détenus",
-   "resume": "Le Sénat a voté samedi 28 novembre en faveur de l'instauration d'une « contribution forfaitaire aux frais d'incarcération » fixée à cinq euros par jour de prison. Proposée par des sénateurs Les Républicains lors des débats budgétaires, cette mesure cible les détenus exécutant une peine définitive qui travaillent ou disposent de ressources suffisantes.",
-   "pourquoi": "Cette disposition vise à faire participer les détenus aux coûts de fonctionnement de l'administration pénitentiaire, soulevant des débats sur le sens de la peine et les conditions de détention.",
-   "a_retenir": [
-    "Contribution de 5 euros par jour",
-    "Vote du Sénat fin novembre 2026",
-    "Concerne les détenus ayant des ressources"
-   ],
-   "notion": {
-    "terme": "Administration pénitentiaire",
-    "definition": "Service dépendant du ministère de la Justice chargé de l'exécution des peines privatives de liberté et de la réinsertion des personnes condamnées."
-   },
-   "nb_medias": 4,
-   "sources": [
-    {
-     "media": "Le Monde",
-     "titre": "Cinq euros par jour de prison : le Sénat vote en faveur d’une contribution pour les détenus",
-     "url": "https://www.lemonde.fr/politique/article/2026/11/28/cinq-euros-par-jour-de-prison-le-senat-vote-en-faveur-d-une-contribution-pour-les-detenus_6816114_823448.html",
-     "langue": "fr",
-     "publie": "2026-11-28T14:19:01Z"
-    },
-    {
-     "media": "franceinfo",
-     "titre": "Le Sénat vote en faveur d'une contribution journalière de cinq euros pour les détenus",
-     "url": "https://www.franceinfo.fr/societe/prisons/le-senat-vote-en-faveur-d-une-contribution-journaliere-de-cinq-euros-pour-les-detenus_8304762.html",
-     "langue": "fr",
-     "publie": "2026-11-28T15:47:54Z"
-    },
-    {
-     "media": "Le Figaro",
-     "titre": "Cinq euros par jour de prison : le Sénat vote pour taxer les détenus",
-     "url": "https://www.lefigaro.fr/conjoncture/cinq-euros-par-jour-de-prison-le-senat-vote-pour-taxer-les-detenus-20261128",
-     "langue": "fr",
-     "publie": "2026-11-28T13:53:03Z"
-    },
-    {
-     "media": "Libération",
-     "titre": "5 euros par jour de prison : le Sénat vote pour taxer les détenus",
-     "url": "https://www.liberation.fr/politique/5-euros-par-jour-de-prison-le-senat-vote-pour-taxer-les-detenus-20261128_DVB27JZ6YRDAFOZ73FCH5SAM6U/",
-     "langue": "fr",
-     "publie": "2026-11-28T17:53:40Z"
-    }
-   ]
-  },
-  {
-   "rang": 10,
-   "categorie": "France",
    "theme": "Société",
-   "titre": "Tensions et heurts à Biarritz autour d'un banquet politique",
-   "resume": "Un rassemblement de protestation contre un banquet organisé par le mouvement « Le Canon français », cofinancé par le milliardaire ultraconservateur Pierre-Édouard Stérin, a dégénéré samedi 28 novembre à Biarritz. Des heurts ont opposé les forces de l'ordre à des manifestants qualifiés d'antifascistes qui tentaient de bloquer l'accès aux 1 500 convives. L'intervention des forces de sécurité a fait plusieurs blessés, dont un policier hospitalisé.",
-   "pourquoi": "Ces incidents illustrent la radicalisation des tensions politiques autour des rassemblements et des réseaux liés aux personnalités conservatrices de droite et d'extrême droite.",
+   "titre": "Biarritz : heurts lors d'une manifestation contre un banquet du Canon français",
+   "resume": "Samedi 28 novembre, de violents affrontements ont éclaté à Biarritz en marge d'un rassemblement contre un banquet organisé par le collectif « Le Canon français ». Cet événement festif, soutenu par le milliardaire conservateur Pierre-Édouard Stérin, est accusé par ses détracteurs de propager des idées d'extrême droite. Des centaines de protestataires ont formé un rempart humain pour bloquer l'accès aux 1 500 convives, avant que des échanges de projectiles et de tirs de lacrymogènes n'entraînent plusieurs blessés parmi les forces de l'ordre.",
+   "pourquoi": "Cet incident reflète l'intensification des affrontements idéologiques locaux et pose des défis accrus aux services de sécurité pour prévenir les débordements entre factions politiques rivales.",
    "a_retenir": [
-    "Manifestation à Biarritz",
-    "Événement du 'Canon français' cofinancé par Pierre-Édouard Stérin",
-    "Plusieurs blessés parmi les forces de l'ordre"
+    "Le Canon français",
+    "Pierre-Édouard Stérin",
+    "Biarritz, Pyrénées-Atlantiques"
    ],
    "notion": {
     "terme": "Maintien de l'ordre",
-    "definition": "Ensemble des opérations de police destinées à prévenir les troubles à l'ordre public ou à rétablir la sécurité lors de manifestations ou de rassemblements tendus."
+    "definition": "Missions policières et tactiques opérationnelles coordonnées pour assurer la paix publique et prévenir les violences lors de rassemblements ou de manifestations conflictuelles."
    },
    "nb_medias": 4,
    "sources": [
@@ -533,6 +485,13 @@
      "url": "https://www.franceinfo.fr/societe/racisme/des-centaines-de-personnes-rassemblees-a-biarritz-contre-la-tenue-d-un-banquet-du-tres-controverse-canon-francais_8304570.html",
      "langue": "fr",
      "publie": "2026-11-28T11:49:14Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Banquet du «Canon français» à Biarritz : les images de la manifestation qui a dégénéré",
+     "url": "https://www.lefigaro.fr/actualite-france/des-antifas-attaquent-des-participants-a-un-banquet-du-canon-francais-a-biarritz-20261128",
+     "langue": "fr",
+     "publie": "2026-11-28T11:57:01Z"
     },
     {
      "media": "Le Monde",
@@ -549,18 +508,66 @@
      "publie": "2026-11-28T16:54:20Z"
     },
     {
-     "media": "Le Monde",
-     "titre": "A un banquet du Canon français à Biarritz, des manifestants bloquent les participants, qu’ils accusent de véhiculer des idées d’extrême droite",
-     "url": "https://www.lemonde.fr/societe/article/2026/11/28/a-un-banquet-du-canon-francais-a-biarritz-des-manifestants-bloquent-les-participants-qu-ils-accusent-de-vehiculer-des-idees-d-extreme-droite_6816103_3224.html",
+     "media": "Le Figaro",
+     "titre": "Manifestations contre le «Canon français» à Biarritz : des policiers blessés, Laurent Nuñez condamne la «violence extrême» de certains protestataires",
+     "url": "https://www.lefigaro.fr/faits-divers/banquet-du-canon-francais-a-biarritz-au-moins-8-policiers-blesses-dont-un-par-arme-blanche-20261128",
      "langue": "fr",
-     "publie": "2026-11-28T12:00:17Z"
+     "publie": "2026-11-28T16:37:06Z"
+    }
+   ]
+  },
+  {
+   "rang": 10,
+   "categorie": "France",
+   "theme": "Justice",
+   "titre": "Terrorisme : ouverture à Paris du procès de la jihadiste Émilie König",
+   "resume": "Le procès d'Émilie König s'est ouvert jeudi 26 novembre devant la cour d'assises spéciale de Paris pour association de malfaiteurs terroriste criminelle. Âgée de 41 ans, cette Française originaire de Bretagne compte parmi les premières femmes à avoir rejoint les rangs de l'organisation État islamique en Syrie dès 2012. Présentée par l'accusation comme une propagandiste et recruteuse active sur les réseaux sociaux, elle est interrogée sur sa radicalisation et sur la réalité de son désengagement idéologique.",
+   "pourquoi": "Cette procédure judiciaire majeure illustre le traitement réservé par la justice française aux personnes revenues des territoires sous contrôle jihadiste après la chute du califat territorial.",
+   "a_retenir": [
+    "Émilie König",
+    "Cour d'assises spéciale de Paris",
+    "Organisation État islamique"
+   ],
+   "notion": {
+    "terme": "Cour d'assises spéciale",
+    "definition": "Juridiction pénale française compétente pour juger les crimes terroristes, composée exclusivement de magistrats professionnels sans jury populaire."
+   },
+   "nb_medias": 4,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "France: un expert psychologue livre son analyse au procès de la jihadiste Émilie König",
+     "url": "https://www.rfi.fr/fr/france/20261128-france-un-expert-psychologue-livre-son-analyse-au-proc%C3%A8s-de-la-jihadiste-%C3%A9milie-k%C3%B6nig",
+     "langue": "fr",
+     "publie": "2026-11-28T05:44:29Z"
     },
     {
-     "media": "Libération",
-     "titre": "Heurts entre opposants et participants à un banquet du «Canon français» à Biarritz, plusieurs blessés dont un policier",
-     "url": "https://www.liberation.fr/societe/heurts-entre-opposants-et-participants-a-un-banquet-du-canon-francais-a-biarritz-20261128_ESH6BA55X5HO7KCP3AEJNJWEAU/",
+     "media": "franceinfo",
+     "titre": "\"Je ne comprenais pas ce qu'était la Syrie\" : le fils d'Emilie König raconte au tribunal l'absence de sa mère partie rejoindre l'Etat Islamique",
+     "url": "https://france3-regions.franceinfo.fr/bretagne/morbihan/lorient/je-ne-comprenais-pas-ce-qu-etait-la-syrie-a-la-barre-le-fils-d-emilie-konig-raconte-l-absence-de-sa-mere-partie-rejoindre-l-etat-islamique-3457532.html",
      "langue": "fr",
-     "publie": "2026-11-28T11:30:30Z"
+     "publie": "2026-11-28T14:51:54Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "\"Elle a besoin d’être reconnue dans le regard des autres\" : au procès d'Emilie König, un expert éclaire la psychologie de l'ex-\"égérie\" de l'EI",
+     "url": "https://www.franceinfo.fr/faits-divers/terrorisme/elle-a-besoin-d-etre-reconnue-dans-le-regard-des-autres-au-proces-d-emilie-konig-la-psychologie-de-l-ancienne-propagandiste-de-l-ei-passee-au-scalpel_8303523.html",
+     "langue": "fr",
+     "publie": "2026-11-27T20:00:26Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Le procès d'Émilie König, propagandiste du jihad, s'ouvre devant la cour d'assises spéciale de Paris",
+     "url": "https://www.france24.com/fr/france/20261126-le-proc%C3%A8s-d-%C3%A9milie-k%C3%B6nig-propagandiste-du-jihad-s-ouvre-devant-la-cour-d-assises-sp%C3%A9ciale-de-paris",
+     "langue": "fr",
+     "publie": "2026-11-26T05:31:24Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "France : le procès de l'ancienne figure jihadiste Émilie König s'est ouvert",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261126-france-le-proc%C3%A8s-de-l-ancienne-figure-jihadiste-%C3%A9milie-k%C3%B6nig-s-est-ouvert",
+     "langue": "fr",
+     "publie": "2026-11-26T17:02:54Z"
     }
    ]
   }

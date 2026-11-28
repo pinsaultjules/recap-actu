@@ -1,0 +1,448 @@
+{
+ "version": 1,
+ "rubrique": "agri",
+ "date": "2026-11-28",
+ "titre": "Édition spéciale du samedi 28 novembre 2026",
+ "jour": "samedi",
+ "speciale": true,
+ "periode": {
+  "debut": "2026-11-26T04:00:00Z",
+  "fin": "2026-11-28T18:56:06Z",
+  "texte": "du jeudi 26 novembre à 5 h au samedi 28 novembre à 19 h"
+ },
+ "generee_le": "2026-11-28T18:56:06Z",
+ "mode": "ia",
+ "modele": "gemini-3.5-flash-lite",
+ "accroche": "Entre des négociations budgétaires européennes tendues qui cristallisent les inquiétudes sur la PAC, le début houleux des relations commerciales entre supermarchés et industriels, et les tensions persistantes sur les marchés céréaliers en raison de la situation en mer Noire, l'actualité agricole et alimentaire est sous haute tension.",
+ "avertissement": null,
+ "stats": {
+  "articles": 222,
+  "medias": 23,
+  "envoyes_ia": 222
+ },
+ "infos": [
+  {
+   "rang": 1,
+   "categorie": "France",
+   "theme": "Politique agricole",
+   "titre": "Budget de l'UE et de la PAC : Macron pose un ultimatum au 31 décembre",
+   "resume": "Les dirigeants des États membres de l'Union européenne réunis en Conseil européen extraordinaire le jeudi 26 novembre 2026 n'ont pas réussi à trouver un accord sur le budget pluriannuel 2028-2034. Face aux divisions, le président français Emmanuel Macron a posé un ultimatum au 31 décembre. Pendant ce temps, des syndicats agricoles, dont la FNSEA menée par Arnaud Rousseau qui alerte sur 30 000 exploitations en situations critiques, ont manifesté à Bruxelles pour exiger la protection du budget de la Politique agricole commune.",
+   "pourquoi": "L'enjeu est crucial pour le revenu des agriculteurs français et européens qui dépendent en grande partie des aides directes de la PAC. Un échec ou une baisse du budget menacerait la viabilité de dizaines de milliers d'exploitations déjà fragilisées.",
+   "a_retenir": [
+    "Sommet extraordinaire à Bruxelles le 26 novembre 2026.",
+    "Ultimatum fixé au 31 décembre pour le budget 2028-2034.",
+    "30 000 exploitations jugées en situation critique selon la FNSEA."
+   ],
+   "notion": {
+    "terme": "Politique agricole commune (PAC)",
+    "definition": "Politique menée à l'échelle de l'Union européenne qui soutient les revenus des agriculteurs et finance le développement rural à travers un budget communautaire."
+   },
+   "nb_medias": 6,
+   "sources": [
+    {
+     "media": "Réussir",
+     "titre": "Budget de l’UE et de la PAC : pas d’accord au Conseil européen, Macron pose un « ultimatum » au 31 décembre",
+     "url": "https://www.reussir.fr/articles/budget-de-lue-et-de-la-pac-pas-daccord-au-conseil-europeen-macron-pose-un-ultimatum-au-31",
+     "langue": "fr",
+     "publie": "2026-11-27T12:20:47Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Budget de l'UE: la France hausse le ton sur la Politique agricole commune",
+     "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261126-budget-de-l-ue-la-france-hausse-le-ton-sur-la-politique-agricole-commune",
+     "langue": "fr",
+     "publie": "2026-11-26T14:44:08Z"
+    },
+    {
+     "media": "Politico Europe",
+     "titre": "5 budget battles to watch at the EU summit",
+     "url": "https://www.politico.eu/article/5-budget-battles-to-watch-at-the-eu-summit/",
+     "langue": "en",
+     "publie": "2026-11-26T03:00:00Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Les syndicats d’agriculteurs montent au créneau avant des discussions-clés sur la nouvelle politique agricole commune",
+     "url": "https://www.lemonde.fr/economie/article/2026/11/26/les-syndicats-d-agriculteurs-montent-au-creneau-avant-des-discussions-cles-sur-la-nouvelle-politique-agricole-commune_6815465_3234.html",
+     "langue": "fr",
+     "publie": "2026-11-26T04:00:20Z"
+    },
+    {
+     "media": "La Dépêche",
+     "titre": "Agriculture : \"30 000 exploitations sont dans des situations absolument critiques…\" Le président de la FNSEA Arnaud Rousseau tire le signal d'alarme avant l'ouverture des négociations sur la PAC",
+     "url": "https://www.ladepeche.fr/2026/11/26/agriculture-30-000-exploitations-sont-dans-des-situations-absolument-critiques-le-president-de-la-fnsea-arnaud-rousseau-tire-le-signal-dalarme-avant-13672497.php",
+     "langue": "fr",
+     "publie": "2026-11-26T11:24:44Z"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "categorie": "France",
+   "theme": "Prix alimentaires & distribution",
+   "titre": "Négociations commerciales sous haute tension entre supermarchés et fournisseurs",
+   "resume": "Les distributeurs et les industriels de l'agroalimentaire ont entamé officiellement mardi leurs négociations commerciales annuelles dans un climat particulièrement conflictuel. Cette période de discussions s'ouvre sur fond de hausse des coûts de l'énergie, de crise agricole et de pouvoir d'achat contraint des consommateurs. En parallèle, des actions syndicales de la FNSEA et des Jeunes Agriculteurs ont débuté, comme le blocage de supermarchés en Bretagne à l'occasion du Black Friday pour exiger une juste rémunération.",
+   "pourquoi": "Ces négociations déterminent les tarifs auxquels les supermarchés achètent les produits aux industriels, ce qui influence directement les prix payés par les consommateurs en rayon et les marges répercutées ou non sur les agriculteurs.",
+   "a_retenir": [
+    "Lancement officiel des négociations annuelles sous haute tension.",
+    "Contexte marqué par la hausse des coûts et la crise agricole.",
+    "Mobilisations d'agriculteurs devant des supermarchés pour réclamer de meilleurs prix."
+   ],
+   "notion": {
+    "terme": "Négociations commerciales",
+    "definition": "Discussions annuelles obligatoires entre la grande distribution et ses fournisseurs industriels pour fixer les prix et les conditions de vente des produits alimentaires."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Supermarchés et fournisseurs lancent des négociations sous haute tension",
+     "url": "https://www.terre-net.fr/consommation/article/906698/debut-des-negociations-commerciales-1er-decembre",
+     "langue": "fr",
+     "publie": "2026-11-27T13:58:00Z"
+    },
+    {
+     "media": "Sud Ouest",
+     "titre": "Négociations commerciales : supermarchés et fournisseurs lancent des discussions sous haute tension",
+     "url": "https://www.sudouest.fr/economie/achat/negociations-commerciales-supermarches-et-fournisseurs-lancent-des-discussions-sous-haute-tension-31694894.php",
+     "langue": "fr",
+     "publie": "2026-11-27T14:48:26Z"
+    },
+    {
+     "media": "Web-agri",
+     "titre": "Black Friday : les cadeaux remplissent les caddies, la viande attend son heure",
+     "url": "https://www.web-agri.fr/prix-en-elevage/article/906680/black-friday-les-cadeaux-remplissent-les-caddies-la-viande-attend-son-heure",
+     "langue": "fr",
+     "publie": "2026-11-27T10:11:00Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Trois supermarchés bretons bloqués par des agriculteurs pour une meilleure rémunération",
+     "url": "https://www.terre-net.fr/manifestations/article/906711/trois-supermarches-bloques-par-des-agriculteurs-pour-une-meilleure-remuneration",
+     "langue": "fr",
+     "publie": "2026-11-27T16:00:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "categorie": "International",
+   "theme": "Céréales & oléagineux",
+   "titre": "Les prix du blé soutenus par les perturbations en mer Noire",
+   "resume": "Le durcissement du conflit entre l'Ukraine et la Russie perturbe durablement les exportations de céréales de la région de la mer Noire. Cette situation provoque une hausse des cours du blé et du maïs en Europe, le blé sur Euronext franchissant la barre des 240 €/t, aidé également par la faiblesse de l'euro face au dollar. À l'inverse, les prix du colza poursuivent leur repli sur Euronext malgré le soutien temporaire de l'huile de palme et du pétrole.",
+   "pourquoi": "La mer Noire étant l'un des greniers à blé du monde, toute entrave à ses exportations réoriente les acheteurs internationaux vers l'Union européenne, faisant grimper les prix mondiaux et européens des céréales.",
+   "a_retenir": [
+    "Le blé Euronext a franchi le seuil des 240 €/t.",
+    "La mer Noire reste un point de blocage majeur pour les exportations.",
+    "Le colza, en revanche, poursuit sa tendance à la baisse."
+   ],
+   "notion": {
+    "terme": "Euronext",
+    "definition": "Bourse des produits dérivés européens où s'échangent à terme les contrats sur les matières premières agricoles comme le blé, le maïs et le colza."
+   },
+   "nb_medias": 5,
+   "sources": [
+    {
+     "media": "Réussir",
+     "titre": "Marché des oléagineux du 26 novembre 2026 : le prix du colza sur Euronext poursuit son repli malgré le raffermissement des cours de l'huile de palme et du pétrole",
+     "url": "https://www.reussir.fr/articles/marche-des-oleagineux-du-26-novembre-2026-le-prix-du-colza-sur-euronext-poursuit-son-repli",
+     "langue": "fr",
+     "publie": "2026-11-27T08:01:02Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Le colza Euronext cède encore près de 2 €/t",
+     "url": "https://www.terre-net.fr/prix-des-oleagineux/article/906642/le-colza-euronext-cede-encore-pres-de-2-t",
+     "langue": "fr",
+     "publie": "2026-11-26T13:30:00Z"
+    },
+    {
+     "media": "La France Agricole",
+     "titre": "Beaucoup d’acheteurs pour le blé européen avec le blocage de la mer Noire",
+     "url": "https://www.lafranceagricole.fr/conjoncture-cultures/article/906580/beaucoup-d-acheteurs-pour-le-ble-europeen-avec-le-blocage-de-la-mer-noire",
+     "langue": "fr",
+     "publie": "2026-11-26T04:56:00Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "Marché des céréales du 26 novembre 2026 : la demande mondiale soutient le prix du blé, tandis que le recul de la production européenne dope les cours du maïs",
+     "url": "https://www.reussir.fr/articles/marche-des-cereales-du-26-novembre-2026-la-demande-mondiale-soutient-le-prix-du-ble-tandis",
+     "langue": "fr",
+     "publie": "2026-11-27T07:57:41Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "Marché des céréales et du sucre du 18 au 25 novembre 2026 – Les cours du blé tendre ont progressé sur le marché physique français dans le sillage d’Euronext",
+     "url": "https://www.reussir.fr/articles/marche-des-cereales-et-du-sucre-du-18-au-25-novembre-2026-les-cours-du-ble-tendre-ont",
+     "langue": "fr",
+     "publie": "2026-11-27T10:01:13Z"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "categorie": "International",
+   "theme": "Sécurité alimentaire",
+   "titre": "La FAO et le PAM alertent sur de nouveaux foyers de faim liés à El Niño",
+   "resume": "La FAO et le Programme alimentaire mondial (PAM) ont publié une alerte conjointe le vendredi 27 novembre 2026 avertissant que la faim risque de s'aggraver dans les six prochains mois dans 16 régions du monde. En cause, la combinaison destructrice des conflits armés, des violences et des phénomènes climatiques extrêmes comme le phénomène El Niño. En Éthiopie, dans la région du Tigré, les précipitations ont atteint moins de 60 % de la moyenne, entraînant une récolte de céréales quasi nulle.",
+   "pourquoi": "Ces crises climatiques et géopolitiques menacent gravement la sécurité alimentaire des populations vulnérables, particulièrement en Afrique, et risquent de provoquer des vagues de famine et des déplacements de population.",
+   "a_retenir": [
+    "16 régions du monde menacées par une aggravation de la faim d'ici six mois.",
+    "Impact majeur du phénomène climatique El Niño conjugué aux conflits.",
+    "Situation dramatique au Tigré (Éthiopie) avec des récoltes presque nulles."
+   ],
+   "notion": {
+    "terme": "Sécurité alimentaire",
+    "definition": "Disponibilité pour tous les êtres humains, à tout moment, d'une nourriture suffisante, saine et nutritive leur permettant de satisfaire leurs besoins énergétiques."
+   },
+   "nb_medias": 4,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Le marché mondial va t-il bientôt devoir se priver de riz indien?",
+     "url": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261127-le-march%C3%A9-mondial-va-t-il-bient%C3%B4t-devoir-se-priver-de-riz-indien",
+     "langue": "fr",
+     "publie": "2026-11-27T00:11:56Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "En Ethiopie, le Tigré, déjà touché par la guerre, subit une sécheresse aggravée par El Niño : « Rien ou presque n’a poussé, nulle part dans la région »",
+     "url": "https://www.lemonde.fr/planete/article/2026/11/27/en-ethiopie-le-tigre-deja-touche-par-la-guerre-subit-une-secheresse-aggravee-par-el-nino-rien-ou-presque-n-a-pousse-nulle-part-dans-la-region_6815804_3244.html",
+     "langue": "fr",
+     "publie": "2026-11-27T05:00:24Z"
+    },
+    {
+     "media": "FAO",
+     "titre": "El Niño adds new hunger hotspots as conflict continues to drive risk of famine, warn FAO and WFP",
+     "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/en",
+     "langue": "en",
+     "publie": "2026-11-27T12:00:00Z"
+    },
+    {
+     "media": "ONU Info",
+     "titre": "El Niño fait apparaître de nouveaux foyers de faim dans le monde",
+     "url": "https://news.un.org/feed/view/fr/story/2026/11/1159914",
+     "langue": "fr",
+     "publie": "2026-11-27T12:00:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 5,
+   "categorie": "France",
+   "theme": "Élevage & viande",
+   "titre": "Premiers signes de rebond pour le cheptel allaitant et tensions sur l'abattage",
+   "resume": "En octobre 2026, pour la première fois depuis 2017, le cheptel allaitant français enregistre une hausse de 1,3 % sur un an, portée par un recul des abattages de vaches allaitantes et une augmentation des naissances. Néanmoins, la filière bovine fait face à un marché tendu et l'actualité est marquée par la suspension préfectorale de l'activité de l'abattoir de Luxeuil-les-Bains en Haute-Saône, suite à une plainte et des images de l'association L214 dénonçant des sévices graves.",
+   "pourquoi": "La stabilisation ou la reprise du cheptel est un enjeu vital pour l'avenir de l'élevage allaitant en France, tandis que les scandales dans les abattoirs pèsent sur l'image et la régulation de toute la filière viandes.",
+   "a_retenir": [
+    "Hausse de 1,3 % du cheptel allaitant français en octobre 2026 sur un an.",
+    "Suspension de l'abattoir de Luxeuil-les-Bains après une enquête pour mauvais traitements.",
+    "Marché globalement morose pour les bovins de boucherie."
+   ],
+   "notion": {
+    "terme": "Cheptel allaitant",
+    "definition": "Ensemble des vaches élevées principalement pour la production de veaux destinés à la viande, par opposition aux vaches laitières."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "Web-agri",
+     "titre": "L214 demande la fermeture de l'abattoir de Luxeuil-les-Bains en Haute-Saône",
+     "url": "https://www.web-agri.fr/bien-etre-animal/article/906590/plainte-de-l214-contre-un-abattoir-en-haute-saone",
+     "langue": "fr",
+     "publie": "2026-11-26T09:15:00Z"
+    },
+    {
+     "media": "Web-agri",
+     "titre": "L'activité de l'abattoir de Haute-Saône visé par une enquête suspendue",
+     "url": "https://www.web-agri.fr/actualite-agricole/article/906740/l-activite-de-l-abattoir-de-haute-saone-vise-par-une-enquete-suspendue",
+     "langue": "fr",
+     "publie": "2026-11-28T07:51:00Z"
+    },
+    {
+     "media": "La France Agricole",
+     "titre": "Un marché tendu pour la viande bovine",
+     "url": "https://www.lafranceagricole.fr/conjoncture-viandes/article/906645/un-marche-tendu-pour-la-viande-bovine",
+     "langue": "fr",
+     "publie": "2026-11-26T14:38:00Z"
+    },
+    {
+     "media": "La France Agricole",
+     "titre": "Vers la fin de la décapitalisation du cheptel allaitant français ?",
+     "url": "https://www.lafranceagricole.fr/vache-allaitante/article/906721/vers-la-fin-de-la-decapitalisation-du-cheptel-allaitant-francais",
+     "langue": "fr",
+     "publie": "2026-11-27T15:13:00Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "L'activité de l'abattoir de Haute-Saône suspendue par le préfet après avoir été visé par une enquête",
+     "url": "https://www.franceinfo.fr/environnement/biodiversite/animaux/l-activite-de-l-abattoir-de-haute-saone-suspendue-par-le-prefet-apres-avoir-ete-vise-par-une-enquete_8303862.html",
+     "langue": "fr",
+     "publie": "2026-11-27T22:43:09Z"
+    }
+   ]
+  },
+  {
+   "rang": 6,
+   "categorie": "International",
+   "theme": "Commerce international",
+   "titre": "Brasilia dénonce les propos d'Emmanuel Macron sur sa viande « dopée »",
+   "resume": "Le gouvernement brésilien a vivement déploré et qualifié de « désinformation » les déclarations du président français Emmanuel Macron, qui avait qualifié de « dopée » la viande bovine importée du pays sud-américain. Cette passe d'armes intervient alors que les importations de viande en provenance du Brésil font l'objet de suspensions par l'Union européenne pour des raisons sanitaires, et que les projections estiment que les exportations de bœuf du Mercosur pourraient atteindre 10 millions de tonnes par an d'ici dix ans.",
+   "pourquoi": "Ces tensions verbales illustrent la rivalité géopolitique et commerciale entre l'Union européenne et les pays exportateurs du Mercosur, les éleveurs européens redoutant l'arrivée massive sur leur marché de viandes aux normes environnementales et sanitaires jugées moins strictes.",
+   "a_retenir": [
+    "Le Brésil accuse Emmanuel Macron de désinformation suite à ses critiques sur sa viande.",
+    "L'Union européenne a suspendu certaines importations de viande brésilienne pour motifs sanitaires.",
+    "Le Mercosur vise les 10 millions de tonnes de bœuf exportées par an à moyen terme."
+   ],
+   "notion": {
+    "terme": "Mercosur",
+    "definition": "Bloc commercial sud-américain (comprenant le Brésil, l'Argentine, l'Uruguay et le Paraguay) avec lequel l'Union européenne discute d'accords de libre-échange très contestés par le monde agricole."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "Web-agri",
+     "titre": "Brasilia déplore les propos de Macron sur la viande brésilienne « dopée »",
+     "url": "https://www.web-agri.fr/mercosur/article/906662/brasilia-deplore-les-propos-de-macron-sur-la-viande-bresilienne-dopee",
+     "langue": "fr",
+     "publie": "2026-11-27T08:21:00Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "Des exportations annuelles de 10 millions de tonnes de bœuf à la portée du Mercosur d’ici à 10 ans",
+     "url": "https://www.reussir.fr/articles/des-exportations-annuelles-de-10-millions-de-tonnes-de-boeuf-la-portee-du-mercosur-dici-10",
+     "langue": "fr",
+     "publie": "2026-11-28T08:05:00Z"
+    },
+    {
+     "media": "Sud Ouest",
+     "titre": "Le Brésil déplore l’affirmation d’Emmanuel Macron selon laquelle la viande produite dans le pays est « dopée », des propos qualifiés de « désinformation »",
+     "url": "https://www.sudouest.fr/international/bresil/le-bresil-deplore-l-affirmation-d-emmanuel-macron-selon-laquelle-la-viande-produite-dans-le-pays-est-dopee-des-propos-qualifies-de-desinformation-31690007.php",
+     "langue": "fr",
+     "publie": "2026-11-27T06:48:19Z"
+    }
+   ]
+  },
+  {
+   "rang": 7,
+   "categorie": "France",
+   "theme": "Intrants & énergie",
+   "titre": "Le gouvernement français s'oriente vers la fin des tarifs d'achat du photovoltaïque",
+   "resume": "Le gouvernement a annoncé son intention de mettre un terme aux contrats historiques d'obligation d'achat du photovoltaïque dits S06 et S10, qui concernent la grande majorité des installations solaires situées sur les bâtiments agricoles en France. Cette décision représente un tournant brutal pour la rentabilité de nombreux projets menés par les exploitants. Par ailleurs, la filière du biométhane fait face au même type de rupture avec la fin annoncée des tarifs d'achat subventionnés par l'État.",
+   "pourquoi": "Ces contrats garantissaient aux agriculteurs un revenu complémentaire stable et sécurisé en revendant l'électricité ou le gaz vert produits sur leur exploitation. Leur suppression remet en cause le modèle économique de la transition énergétique agricole.",
+   "a_retenir": [
+    "Fin annoncée des contrats d'obligation d'achat photovoltaïque S06 et S10.",
+    "La filière méthanisation est également touchée par la fin des tarifs subventionnés.",
+    "Inquiétudes majeures pour le revenu complémentaire des agriculteurs."
+   ],
+   "notion": {
+    "terme": "Obligation d'achat",
+    "definition": "Dispositif par lequel l'État oblige un fournisseur d'énergie à racheter l'électricité ou le gaz vert produit par une installation (comme du photovoltaïque ou du biométhane) à un tarif fixe et supérieur au marché."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "La France Agricole",
+     "titre": "Le gouvernement veut enterrer le photovoltaïque agricole",
+     "url": "https://www.lafranceagricole.fr/photovoltaique/article/906648/le-gouvernement-veut-enterrer-le-photovoltaique-agricole",
+     "langue": "fr",
+     "publie": "2026-11-26T15:39:00Z"
+    },
+    {
+     "media": "Web-agri",
+     "titre": "Biométhane : un tournant brutal pour l’avenir de la filière",
+     "url": "https://www.web-agri.fr/biogaz/article/906327/biomethane-un-tournant-brutal-pour-l-avenir-de-la-filiere",
+     "langue": "fr",
+     "publie": "2026-11-26T06:00:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 8,
+   "categorie": "France",
+   "theme": "Entreprises agroalimentaires",
+   "titre": "Limagrain et Euralis négocient le rachat de la filiale semences Lidea",
+   "resume": "Le groupe coopératif auvergnat Limagrain a annoncé le jeudi 26 novembre 2026 son entrée en discussions exclusives avec le groupe béarnais Euralis en vue de l'acquisition de sa filiale de semences, Lidea. Ce projet de rapprochement stratégique vise à regrouper les forces des deux acteurs majeurs de la filière semencière française.",
+   "pourquoi": "Cette opération de concentration industrielle modifie le paysage de la recherche et de la commercialisation des semences en France et en Europe, face aux défis de l'adaptation des cultures aux changements climatiques.",
+   "a_retenir": [
+    "Négociations exclusives entre Limagrain et Euralis annoncées le 26 novembre 2026.",
+    "Objet de la cession : la filiale semences Lidea."
+   ],
+   "notion": {
+    "terme": "Négociations exclusives",
+    "definition": "Phase pendant laquelle une entreprise s'engage à négocier uniquement avec un seul repreneur potentiel, à l'exclusion de tout autre, en vue d'une acquisition."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Limagrain et Euralis en négociations exclusives pour l’acquisition de Lidea",
+     "url": "https://www.terre-net.fr/semences/article/906600/limagrain-et-euralis-en-negociations-exclusives-pour-l-acquisition-de-lidea",
+     "langue": "fr",
+     "publie": "2026-11-26T10:21:00Z"
+    },
+    {
+     "media": "Sud Ouest",
+     "titre": "Agroindustrie : le groupe béarnais Euralis pourrait céder sa filiale semencière Lidea au groupe Limagrain",
+     "url": "https://www.sudouest.fr/pyrenees-atlantiques/lescar/agroindustrie-le-groupe-bearnais-euralis-pourrait-ceder-sa-filiale-semenciere-lidea-au-groupe-limagrain-31677700.php",
+     "langue": "fr",
+     "publie": "2026-11-26T09:08:22Z"
+    }
+   ]
+  },
+  {
+   "rang": 9,
+   "categorie": "France",
+   "theme": "Fruits & légumes",
+   "titre": "Une récolte historiquement basse pour la pomme de terre de fécule",
+   "resume": "En raison d'une très faible récolte de pommes de terre de fécule, l'usine Roquette située à Vecquemont dans la Somme ne tournera que pendant 81 jours au lieu des 120 jours habituels en moyenne, selon les informations professionnelles relayées fin novembre. Les acteurs de la filière qualifient cette situation de catastrophique, s'agissant de la plus petite récolte enregistrée depuis plus de vingt-cinq ans.",
+   "pourquoi": "Cette chute drastique des volumes récoltés pénalise lourdement les producteurs locaux et perturbe l'activité industrielle de transformation de la fécule, aux usages alimentaires et non alimentaires.",
+   "a_retenir": [
+    "La plus petite récolte de pommes de terre de fécule depuis plus de 25 ans.",
+    "L'usine Roquette dans la Somme fonctionnera seulement 81 jours au lieu de 120.",
+    "Conséquences économiques lourdes pour les producteurs et l'industriel."
+   ],
+   "notion": {
+    "terme": "Fécule",
+    "definition": "Amidon extrait de la pomme de terre, largement utilisé dans l'industrie agroalimentaire comme épaississant ou dans la fabrication de produits non alimentaires."
+   },
+   "nb_medias": 1,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "« En fécule, la plus petite récolte depuis plus de vingt-cinq ans ! »",
+     "url": "https://www.terre-net.fr/pommes-de-terre/article/906576/en-fecule-la-plus-petite-recolte-depuis-plus-de-vingt-cinq-ans",
+     "langue": "fr",
+     "publie": "2026-11-27T10:53:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 10,
+   "categorie": "International",
+   "theme": "Sucre, café & cacao",
+   "titre": "Envolée des cours du sucre sur fond de craintes de taxes américaines",
+   "resume": "Les cours mondiaux du sucre ont fortement augmenté au cours de la dernière semaine de novembre 2026. Cette envolée est principalement dopée par les craintes de voir les États-Unis imposer de nouveaux droits de douane visant la production du Brésil, qui demeure incontestablement le premier exportateur mondial de cette denrée.",
+   "pourquoi": "L'instauration de barrières douanières par la première puissance économique mondiale perturberait les flux commerciaux internationaux du sucre, entraînant une volatilité accrue des prix pour les industriels et les consommateurs.",
+   "a_retenir": [
+    "Forte hausse des cours du sucre fin novembre 2026.",
+    "Risque de droits de douane américains sur le sucre du Brésil.",
+    "Le Brésil est le premier exportateur mondial de sucre."
+   ],
+   "notion": {
+    "terme": "Droits de douane",
+    "definition": "Taxe perçue sur les marchandises importées d'un pays étranger, utilisée pour protéger la production nationale ou comme instrument de négociation commerciale."
+   },
+   "nb_medias": 1,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Le cours du sucre s'envole",
+     "url": "https://www.terre-net.fr/actualite-des-marches/article/906733/l-or-se-redresse-le-cuivre-oscille-le-sucre-s-envole-revue-hebdo",
+     "langue": "fr",
+     "publie": "2026-11-27T16:45:00Z"
+    }
+   ]
+  }
+ ]
+}
