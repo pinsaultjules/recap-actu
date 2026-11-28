@@ -7,7 +7,7 @@ Les **10 infos à connaître**, chaque **mardi et jeudi matin**, en français, d
 - Pour chaque info, tu as : un résumé, **pourquoi c'est important**, les points **à retenir**, une **notion** expliquée et les **liens vers les articles** d'origine.
 - Dans l'appli, tu peux filtrer France / Monde, cocher ce que tu as lu, relire les anciennes éditions et partager une info. Elle marche aussi **hors connexion**.
 
-**Onglet Agri : les marchés agricoles et alimentaires.** Aux mêmes heures, une deuxième édition de 10 infos couvre les prix des matières premières agricoles (blé, maïs, colza, sucre, cacao, lait, viande…), les récoltes, la PAC, le commerce mondial, les crises sanitaires, l'agroalimentaire et les prix de l'alimentation. Elle s'appuie sur la presse agricole (Terre-net, La France Agricole, Web-agri, Réussir, Vitisphere, World Grain, Farm Progress, FoodNavigator, Just Food, Agriland, Grain Central), sur la FAO et sur les articles « agriculture et alimentation » des grands médias. Les flux sont listés dans `config/sources-agri.json`.
+**Deuxième appli : Récap Agri, les marchés agricoles et alimentaires.** Elle s'installe à part (icône verte « A »), depuis l'adresse de Récap Actu suivie de `agri/`, par exemple `https://ton-pseudo.github.io/recap-actu/agri/`. Aux mêmes heures, elle reçoit sa propre édition de 10 infos, qui couvre les prix des matières premières agricoles (blé, maïs, colza, sucre, cacao, lait, viande…), les récoltes, la PAC, le commerce mondial, les crises sanitaires, l'agroalimentaire et les prix de l'alimentation. Elle s'appuie sur la presse agricole (Terre-net, La France Agricole, Web-agri, Réussir, Vitisphere, World Grain, Farm Progress, FoodNavigator, Just Food, Agriland, Grain Central), sur la FAO et sur les articles « agriculture et alimentation » des grands médias. Les flux sont listés dans `config/sources-agri.json`.
 
 **Tout est gratuit** : l'hébergement et l'automatisation sur GitHub, et l'IA grâce à l'offre gratuite de Google Gemini (étape 4).
 
@@ -108,7 +108,7 @@ L'icône rouge « R » apparaît sur ton écran d'accueil, comme une appli norma
 | `recap/gemini.py` | Envoie à Gemini (offre gratuite) les 600 articles les plus mis en avant et reçoit les 10 infos au format JSON. Essaie plusieurs modèles gratuits si besoin. |
 | `recap/ia.py` | Les consignes et le format communs, et l'option payante Claude. |
 | `recap/edition.py` | Calcule la période (jeudi → mardi, mardi → jeudi) et écrit les éditions dans `docs/editions/`. Sans IA, il fait une sélection automatique (mode simple). |
-| `docs/` | L'application installable (PWA) : HTML, CSS et JavaScript sans framework, avec un service worker pour le mode hors connexion. |
+| `docs/`, `docs/agri/` | Les deux applications installables (PWA), Récap Actu et Récap Agri, qui partagent `app.js` et `app.css` : HTML, CSS et JavaScript sans framework, avec un service worker pour le mode hors connexion. |
 | `.github/workflows/recap-actu.yml` | L'automatisation : relevés, éditions, publication sur GitHub Pages. |
 
 Pour tester sur un ordinateur avec Python 3.10 ou plus récent :
