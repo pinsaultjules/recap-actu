@@ -1,0 +1,118 @@
+name: Récap Actu
+
+on:
+  schedule:
+    - cron: "47 */4 * * *"   # relevé des titres toutes les 4 heures
+    - cron: "23 4 * * 2,4"   # édition le mardi et le jeudi (vers 5 h 20 en hiver, 6 h 20 en été, heure de Paris)
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "Que faire ?"
+        type: choice
+        options:
+          - edition       # relever les titres, préparer une édition et publier l'appli
+          - collecte      # seulement relever les titres
+          - publication   # seulement republier l'appli (sans nouvelle édition)
+        default: edition
+
+concurrency:
+  group: recap-actu
+  cancel-in-progress: false
+
+jobs:
+  recap:
+    name: Titres et édition
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    env:
+      ACTION: ${{ github.event_name == 'workflow_dispatch' && inputs.action || (github.event.schedule == '23 4 * * 2,4' && 'edition' || 'collecte') }}
+    outputs:
+      publier: ${{ steps.bilan.outputs.publier }}
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v7
+
+      - name: Installer Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Relever les titres des médias
+        if: env.ACTION != 'publication'
+        run: python -m recap collecte
+
+      - name: Installer la bibliothèque Claude
+        if: env.ACTION == 'edition'
+        run: pip install --disable-pip-version-check -r requirements.txt
+
+      - name: Préparer l'édition
+        id: edition
+        if: env.ACTION == 'edition'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+          CLAUDE_EFFORT: ${{ vars.CLAUDE_EFFORT }}
+        run: python -m recap edition
+
+      - name: Enregistrer dans le dépôt
+        if: ${{ !cancelled() && env.ACTION != 'publication' }}
+        env:
+          MESSAGE: ${{ env.ACTION == 'edition' && 'Nouvelle édition' || 'Relevé des titres' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs
+          if git diff --cached --quiet; then
+            echo "Rien de nouveau à enregistrer."
+          else
+            git commit -m "$MESSAGE"
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
+
+      - name: Décider de la publication
+        id: bilan
+        if: ${{ !cancelled() }}
+        env:
+          RESULTAT: ${{ steps.edition.outcome }}
+        run: |
+          if [ "$ACTION" = "publication" ] || { [ "$ACTION" = "edition" ] && [ "$RESULTAT" = "success" ]; }; then
+            echo "publier=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "publier=false" >> "$GITHUB_OUTPUT"
+          fi
+
+  publier:
+    name: Publier l'application
+    needs: recap
+    if: ${{ !cancelled() && needs.recap.outputs.publier == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
+      - name: Récupérer la dernière version (avec la nouvelle édition)
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Configurer GitHub Pages
+        uses: actions/configure-pages@v6
+
+      - name: Préparer le site
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+
+      - name: Mettre en ligne
+        id: deploiement
+        uses: actions/deploy-pages@v5
