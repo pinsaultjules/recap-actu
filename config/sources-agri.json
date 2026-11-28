@@ -1,0 +1,41 @@
+{
+  "_aide": "Flux RSS de l'édition « Marchés agricoles ». « une » = page d'accueil d'un média spécialisé (sert à mesurer l'importance). « filtre » = flux généraliste : on ne garde que les articles qui parlent d'agriculture ou d'alimentation. « zone » = france, monde ou mixte. Mettre « actif » à false pour désactiver un flux.",
+  "sources": [
+    { "id": "terre-net", "media": "Terre-net", "rubrique": "Actualité agricole", "langue": "fr", "zone": "mixte", "une": true, "url": "https://www.terre-net.fr/rss" },
+    { "id": "france-agricole", "media": "La France Agricole", "rubrique": "Actualités", "langue": "fr", "zone": "mixte", "une": true, "url": "https://www.lafranceagricole.fr/rss" },
+    { "id": "web-agri", "media": "Web-agri", "rubrique": "Actualités", "langue": "fr", "zone": "mixte", "une": true, "url": "https://www.web-agri.fr/rss" },
+    { "id": "reussir", "media": "Réussir", "rubrique": "Actualités", "langue": "fr", "zone": "mixte", "une": true, "url": "https://www.reussir.fr/rss.xml" },
+    { "id": "vitisphere", "media": "Vitisphere", "rubrique": "Vin", "langue": "fr", "zone": "mixte", "url": "https://www.vitisphere.com/rss" },
+    { "id": "lemonde-agriculture", "media": "Le Monde", "rubrique": "Agriculture", "langue": "fr", "zone": "mixte", "url": "https://www.lemonde.fr/agriculture/rss_full.xml" },
+    { "id": "sudouest-agriculture", "media": "Sud Ouest", "rubrique": "Agriculture", "langue": "fr", "zone": "france", "url": "https://www.sudouest.fr/economie/agriculture/rss.xml" },
+    { "id": "ladepeche-agriculture", "media": "La Dépêche", "rubrique": "Agriculture", "langue": "fr", "zone": "france", "url": "https://www.ladepeche.fr/economie/agriculture/rss.xml" },
+
+    { "id": "lemonde-economie", "media": "Le Monde", "rubrique": "Économie", "langue": "fr", "zone": "mixte", "filtre": true, "url": "https://www.lemonde.fr/economie/rss_full.xml" },
+    { "id": "lemonde-planete", "media": "Le Monde", "rubrique": "Planète", "langue": "fr", "zone": "mixte", "filtre": true, "url": "https://www.lemonde.fr/planete/rss_full.xml" },
+    { "id": "franceinfo-economie", "media": "franceinfo", "rubrique": "Économie", "langue": "fr", "zone": "mixte", "filtre": true, "url": "https://www.francetvinfo.fr/economie.rss" },
+    { "id": "lefigaro-economie", "media": "Le Figaro", "rubrique": "Économie", "langue": "fr", "zone": "mixte", "filtre": true, "url": "https://www.lefigaro.fr/rss/figaro_economie.xml" },
+    { "id": "lefigaro-conso", "media": "Le Figaro", "rubrique": "Conso", "langue": "fr", "zone": "france", "filtre": true, "url": "https://www.lefigaro.fr/rss/figaro_conso.xml" },
+    { "id": "liberation", "media": "Libération", "rubrique": "Toute l'actualité", "langue": "fr", "zone": "mixte", "filtre": true, "url": "https://www.liberation.fr/arc/outboundfeeds/rss-all/?outputType=xml" },
+    { "id": "la-croix", "media": "La Croix", "rubrique": "Toute l'actualité", "langue": "fr", "zone": "mixte", "filtre": true, "url": "https://www.la-croix.com/RSS/UNIVERS" },
+    { "id": "france24-eco", "media": "France 24", "rubrique": "Éco / Tech", "langue": "fr", "zone": "mixte", "filtre": true, "url": "https://www.france24.com/fr/eco-tech/rss" },
+    { "id": "rfi-economie", "media": "RFI", "rubrique": "Économie", "langue": "fr", "zone": "monde", "filtre": true, "url": "https://www.rfi.fr/fr/economie/rss" },
+    { "id": "rfi-environnement", "media": "RFI", "rubrique": "Environnement", "langue": "fr", "zone": "monde", "filtre": true, "url": "https://www.rfi.fr/fr/environnement/rss" },
+    { "id": "onu-info", "media": "ONU Info", "rubrique": "Actualités", "langue": "fr", "zone": "monde", "filtre": true, "url": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml" },
+
+    { "id": "guardian-farming", "media": "The Guardian", "rubrique": "Farming", "langue": "en", "zone": "monde", "url": "https://www.theguardian.com/environment/farming/rss" },
+    { "id": "guardian-business", "media": "The Guardian", "rubrique": "Business", "langue": "en", "zone": "monde", "filtre": true, "url": "https://www.theguardian.com/business/rss" },
+    { "id": "nyt-business", "media": "The New York Times", "rubrique": "Business", "langue": "en", "zone": "monde", "filtre": true, "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml" },
+    { "id": "nyt-climate", "media": "The New York Times", "rubrique": "Climate", "langue": "en", "zone": "monde", "filtre": true, "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml" },
+    { "id": "bbc-business", "media": "BBC News", "rubrique": "Business", "langue": "en", "zone": "monde", "filtre": true, "url": "https://feeds.bbci.co.uk/news/business/rss.xml" },
+    { "id": "ft-agriculture", "media": "Financial Times", "rubrique": "Agriculture", "langue": "en", "zone": "monde", "url": "https://www.ft.com/agriculture?format=rss" },
+    { "id": "ft-commodities", "media": "Financial Times", "rubrique": "Commodities", "langue": "en", "zone": "monde", "filtre": true, "url": "https://www.ft.com/commodities?format=rss" },
+    { "id": "politico-agriculture", "media": "Politico Europe", "rubrique": "Agriculture", "langue": "en", "zone": "monde", "filtre": true, "url": "https://www.politico.eu/section/agriculture/feed/" },
+    { "id": "fao", "media": "FAO", "rubrique": "Newsroom", "langue": "en", "zone": "monde", "url": "https://www.fao.org/feeds/fao-newsroom-rss" },
+    { "id": "world-grain", "media": "World Grain", "rubrique": "News", "langue": "en", "zone": "monde", "une": true, "url": "https://www.world-grain.com/rss/articles" },
+    { "id": "farm-progress", "media": "Farm Progress", "rubrique": "News", "langue": "en", "zone": "monde", "une": true, "url": "https://www.farmprogress.com/rss.xml" },
+    { "id": "foodnavigator", "media": "FoodNavigator", "rubrique": "News", "langue": "en", "zone": "monde", "une": true, "url": "https://www.foodnavigator.com/Info/FoodNavigator-RSS" },
+    { "id": "just-food", "media": "Just Food", "rubrique": "News", "langue": "en", "zone": "monde", "url": "https://www.just-food.com/feed/" },
+    { "id": "agriland", "media": "Agriland", "rubrique": "News", "langue": "en", "zone": "monde", "url": "https://www.agriland.ie/feed/" },
+    { "id": "grain-central", "media": "Grain Central", "rubrique": "News", "langue": "en", "zone": "monde", "url": "https://www.graincentral.com/feed/" }
+  ]
+}
