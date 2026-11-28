@@ -589,13 +589,6 @@ async function vueInfos() {
     blocInstallation(),
 
     blocMedias("Médias surveillés", medias),
-    h("section", { class: "bloc" },
-      h("h2", null, agri ? "L'autre appli : Récap Actu" : "L'autre appli : Récap Agri"),
-      h("p", null, agri
-        ? "Les 10 infos nationales et internationales à connaître, chaque mardi et jeudi. "
-        : "Les 10 infos des marchés agricoles et alimentaires, chaque mardi et jeudi. ",
-        h("a", { href: agri ? "../" : "agri/" }, agri ? "Ouvrir Récap Actu" : "Ouvrir Récap Agri"),
-        " (puis installe-la de la même façon).")),
 
     h("section", { class: "bloc" },
       h("h2", null, "Fiabilité"),
