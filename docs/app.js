@@ -2,13 +2,20 @@
 "use strict";
 
 const CLE_LUES = "recap.lues";
-const CLE_VUE = "recap.derniere-vue";
 const CLE_ASTUCE = "recap.astuce-masquee";
 const PARIS = "Europe/Paris";
 
+/* Les deux éditions : l'actualité générale et les marchés agricoles et alimentaires. */
+const RUBRIQUES = {
+  actu: { dossier: "editions", nom: "Actu", titre: "Actualité", cleVue: "recap.derniere-vue", suffixe: "" },
+  agri: { dossier: "editions-agri", nom: "Agri", titre: "Marchés agricoles", cleVue: "recap.derniere-vue.agri", suffixe: "|agri" },
+};
+const lienRubrique = (rub, chemin = "") => (rub === "agri" ? `#/agri${chemin ? `/${chemin}` : ""}` : `#/${chemin}`);
+
 const etat = {
-  index: null,
-  indexCharge: 0,
+  indexes: { actu: null, agri: null },
+  indexCharge: { actu: 0, agri: 0 },
+  rubrique: "actu",
   depuisCache: false,
   editions: new Map(),
   filtre: "tout",
@@ -126,45 +133,57 @@ function prochaineEdition(maintenant = new Date()) {
 
 /* ---------- Infos lues ---------- */
 
-function infosLues(date) {
-  return new Set(lireStockage(CLE_LUES, {})[date] || []);
+/* Les infos lues sont rangées par édition : « 2026-12-01 » (actu) ou « 2026-12-01|agri ». */
+const cleLecture = (date, rub) => `${date}${RUBRIQUES[rub].suffixe}`;
+
+function infosLues(date, rub) {
+  return new Set(lireStockage(CLE_LUES, {})[cleLecture(date, rub)] || []);
 }
 
-function enregistrerLues(date, ensemble) {
+function enregistrerLues(date, rub, ensemble) {
   const toutes = lireStockage(CLE_LUES, {});
-  if (ensemble.size) toutes[date] = [...ensemble].sort((a, b) => a - b);
-  else delete toutes[date];
-  for (const ancienne of Object.keys(toutes).sort().reverse().slice(120)) delete toutes[ancienne];
+  const cle = cleLecture(date, rub);
+  if (ensemble.size) toutes[cle] = [...ensemble].sort((a, b) => a - b);
+  else delete toutes[cle];
+  for (const ancienne of Object.keys(toutes).sort().reverse().slice(240)) delete toutes[ancienne];
   ecrireStockage(CLE_LUES, toutes);
 }
+
+const derniereEdition = (rub) => etat.indexes[rub]?.editions?.[0];
 
 /* ---------- Données ---------- */
 
 async function chargerJSON(url) {
   const reponse = await fetch(url, { cache: "no-cache" });
-  if (!reponse.ok) throw new Error(`HTTP ${reponse.status}`);
+  if (!reponse.ok) throw Object.assign(new Error(`HTTP ${reponse.status}`), { statut: reponse.status });
   return { donnees: await reponse.json(), depuisCache: reponse.headers.get("X-Depuis-Cache") === "1" };
 }
 
-async function chargerIndex({ forcer = false } = {}) {
-  if (etat.index && !forcer && Date.now() - etat.indexCharge < 5 * 60 * 1000) return etat.index;
+async function chargerIndex(rub, { forcer = false } = {}) {
+  if (etat.indexes[rub] && !forcer && Date.now() - etat.indexCharge[rub] < 5 * 60 * 1000) return etat.indexes[rub];
   try {
-    const { donnees, depuisCache } = await chargerJSON("editions/index.json");
-    etat.index = donnees;
-    etat.indexCharge = Date.now();
+    const { donnees, depuisCache } = await chargerJSON(`${RUBRIQUES[rub].dossier}/index.json`);
+    etat.indexes[rub] = donnees;
+    etat.indexCharge[rub] = Date.now();
     etat.depuisCache = depuisCache;
-  } catch {
-    etat.depuisCache = true;
+  } catch (erreur) {
+    if (erreur.statut === 404) {
+      etat.indexes[rub] = { editions: [], medias: [] }; // pas encore d'édition publiée
+      etat.indexCharge[rub] = Date.now();
+    } else {
+      etat.depuisCache = true;
+    }
   }
   majPastilleNouveau();
-  return etat.index;
+  return etat.indexes[rub];
 }
 
-async function chargerEdition(entree) {
-  const cle = `${entree.date}|${entree.generee_le || ""}`;
+async function chargerEdition(entree, rub) {
+  const cle = `${rub}|${entree.date}|${entree.generee_le || ""}`;
   if (etat.editions.has(cle)) return etat.editions.get(cle);
-  const { donnees, depuisCache } = await chargerJSON(`editions/${encodeURIComponent(entree.fichier)}`);
+  const { donnees, depuisCache } = await chargerJSON(`${RUBRIQUES[rub].dossier}/${encodeURIComponent(entree.fichier)}`);
   if (depuisCache) etat.depuisCache = true;
+  donnees.rubrique = rub;
   etat.editions.set(cle, donnees);
   return donnees;
 }
@@ -182,7 +201,11 @@ function majOnglets(actif) {
   for (const lien of document.querySelectorAll(".onglets a")) {
     if (lien.dataset.onglet === actif) lien.setAttribute("aria-current", "page");
     else lien.removeAttribute("aria-current");
+    if (lien.dataset.onglet === "archives") lien.setAttribute("href", lienRubrique(etat.rubrique, "archives"));
   }
+  const logo = document.querySelector(".logo");
+  logo.setAttribute("href", lienRubrique(etat.rubrique));
+  logo.querySelector("span").textContent = RUBRIQUES[etat.rubrique].nom;
 }
 
 function majBarre(barre) {
@@ -195,23 +218,38 @@ function majBarre(barre) {
   }
 }
 
+const estNouvelle = (rub) => {
+  const derniere = derniereEdition(rub)?.date;
+  return Boolean(derniere && derniere > lireStockage(RUBRIQUES[rub].cleVue, ""));
+};
+
 function majPastilleNouveau() {
-  const derniere = etat.index?.editions?.[0]?.date;
-  const pastille = document.querySelector(".pastille-nouveau");
-  if (pastille) pastille.hidden = !(derniere && derniere > lireStockage(CLE_VUE, ""));
+  for (const rub of Object.keys(RUBRIQUES)) {
+    const pastille = document.querySelector(`.onglets a[data-onglet="${rub}"] .pastille-nouveau`);
+    if (pastille) pastille.hidden = !estNouvelle(rub);
+  }
 }
 
+/* Adresses : #/ et #/edition/DATE (actu), #/agri et #/agri/edition/DATE, #/archives, #/agri/archives, #/infos. */
 async function router() {
   const jeton = ++etat.navigation;
-  const [, page = "", parametre = ""] = (location.hash || "#/").match(/^#\/?([^/]*)\/?(.*)$/) || [];
-  const onglet = page === "archives" || page === "infos" ? page : "edition";
+  const segments = (location.hash || "#/").replace(/^#\/?/, "").split("/");
+  const rub = segments[0] === "agri" ? "agri" : "actu";
+  if (rub === "agri") segments.shift();
+  const [page = "", ...reste] = segments;
+  const parametre = reste.join("/");
+  if (page !== "infos") etat.rubrique = rub;
+  const onglet = page === "archives" || page === "infos" ? page : rub;
   etat.barre = null;
 
   let noeuds;
-  if (page === "archives") noeuds = await vueArchives();
+  if (page === "archives") noeuds = await vueArchives(rub);
   else if (page === "infos") noeuds = await vueInfos();
-  else noeuds = await vueEdition(page === "edition" ? decodeURIComponent(parametre) : null);
+  else noeuds = await vueEdition(rub, page === "edition" ? decodeURIComponent(parametre) : null);
   if (jeton !== etat.navigation) return; // l'utilisateur a déjà changé de page
+
+  // L'autre rubrique est chargée en arrière-plan pour afficher son point « nouveau ».
+  for (const autre of Object.keys(RUBRIQUES)) if (!etat.indexes[autre]) chargerIndex(autre);
 
   majOnglets(onglet);
   majBarre(etat.barre);
@@ -231,10 +269,10 @@ function messageVide(titre, texte, ...actions) {
     actions.length ? h("p", null, actions) : null)];
 }
 
-const lienDerniere = () => h("a", { class: "lien-retour", href: "#/" }, "← Dernière édition");
+const lienDerniere = (rub) => h("a", { class: "lien-retour", href: lienRubrique(rub) }, "← Dernière édition");
 
-async function vueEdition(date) {
-  const index = await chargerIndex();
+async function vueEdition(rub, date) {
+  const index = await chargerIndex(rub);
   if (!index) {
     return messageVide("Pas de connexion",
       "Récap Actu n'a pas encore pu télécharger d'édition. Vérifie ta connexion internet, puis réessaie.",
@@ -242,22 +280,24 @@ async function vueEdition(date) {
   }
   const liste = index.editions || [];
   if (!liste.length) {
-    return messageVide("Aucune édition pour l'instant",
-      "La première édition arrivera mardi ou jeudi matin. Reviens à ce moment-là !");
+    return messageVide(rub === "agri" ? "Marchés agricoles" : "Aucune édition pour l'instant",
+      rub === "agri"
+        ? "La première édition des marchés agricoles et alimentaires arrivera mardi ou jeudi matin. Reviens à ce moment-là !"
+        : "La première édition arrivera mardi ou jeudi matin. Reviens à ce moment-là !");
   }
   const entree = date ? liste.find((e) => e.date === date) : liste[0];
-  if (!entree) return messageVide("Édition introuvable", "Cette édition n'existe pas ou a été retirée.", lienDerniere());
+  if (!entree) return messageVide("Édition introuvable", "Cette édition n'existe pas ou a été retirée.", lienDerniere(rub));
 
   let edition;
   try {
-    edition = await chargerEdition(entree);
+    edition = await chargerEdition(entree, rub);
   } catch {
     return messageVide("Édition indisponible",
-      "Cette édition n'est pas enregistrée sur ton téléphone et tu sembles hors connexion.", lienDerniere());
+      "Cette édition n'est pas enregistrée sur ton téléphone et tu sembles hors connexion.", lienDerniere(rub));
   }
   const estDerniere = entree === liste[0];
   if (estDerniere) {
-    ecrireStockage(CLE_VUE, entree.date);
+    ecrireStockage(RUBRIQUES[rub].cleVue, entree.date);
     majPastilleNouveau();
   }
   return construireEdition(edition, estDerniere);
@@ -273,10 +313,11 @@ function minutesLecture(infos) {
 function construireEdition(ed, estDerniere) {
   const infos = ed.infos || [];
   const nbFrance = infos.filter((i) => i.categorie === "France").length;
-  etat.barre = { date: ed.date, total: infos.length, lues: infosLues(ed.date).size };
+  etat.barre = { date: ed.date, rub: ed.rubrique, total: infos.length, lues: infosLues(ed.date, ed.rubrique).size };
 
   const une = h("header", { class: "une" },
-    h("p", { class: "surtitre" }, ed.speciale ? "Édition spéciale" : `Édition du ${ed.jour}`),
+    h("p", { class: "surtitre" }, ed.rubrique === "agri" ? "Marchés agricoles · " : "",
+      ed.speciale ? "Édition spéciale" : `Édition du ${ed.jour}`),
     h("h1", null, majuscule(jourComplet(dateEdition(ed.date)))),
     ed.periode?.texte ? h("p", { class: "periode" }, majuscule(ed.periode.texte)) : null,
     ed.accroche ? h("p", { class: "accroche" }, ed.accroche) : null,
@@ -328,13 +369,13 @@ function construireEdition(ed, estDerniere) {
 
 function remplirFin(fin, ed, estDerniere) {
   const total = (ed.infos || []).length;
-  const lues = infosLues(ed.date).size;
+  const lues = infosLues(ed.date, ed.rubrique).size;
   const prochaine = estDerniere ? prochaineEdition() : null;
   const generee = new Date(ed.generee_le);
   const quand = Number.isNaN(generee.getTime()) ? "" : ` le ${jourComplet(generee)} à ${heure(generee)}`;
   fin.replaceChildren(...[
     total && lues >= total ? h("p", { class: "bravo" }, `Bravo, tu as lu les ${total} infos de cette édition !`) : null,
-    prochaine ? h("p", null, `Prochaine édition : ${jourComplet(prochaine)}, avant 7 h.`) : lienDerniere(),
+    prochaine ? h("p", null, `Prochaine édition : ${jourComplet(prochaine)}, avant 7 h.`) : lienDerniere(ed.rubrique),
     h("p", { class: "credits" }, ed.mode === "ia"
       ? `Synthèse rédigée par une IA${ed.modele ? ` (${ed.modele})` : ""}${quand}, à partir des titres et chapôs des articles. Pour un devoir, vérifie les faits dans les sources.`
       : `Sélection automatique réalisée${quand}, sans IA.`),
@@ -343,7 +384,7 @@ function remplirFin(fin, ed, estDerniere) {
 
 function carteInfo(info, ed) {
   const categorie = info.categorie === "France" ? "france" : "monde";
-  const estLue = infosLues(ed.date).has(info.rang);
+  const estLue = infosLues(ed.date, ed.rubrique).has(info.rang);
   const idTitre = `titre-${info.rang}`;
   const li = h("li", { class: `info${estLue ? " est-lue" : ""}`, "data-cat": categorie, id: `info-${info.rang}` });
 
@@ -403,27 +444,36 @@ function boutonPartager(info) {
 }
 
 function basculerLue(ed, rang, li, bouton) {
-  const lues = infosLues(ed.date);
+  const lues = infosLues(ed.date, ed.rubrique);
   const lue = !lues.has(rang);
   if (lue) lues.add(rang);
   else lues.delete(rang);
-  enregistrerLues(ed.date, lues);
+  enregistrerLues(ed.date, ed.rubrique, lues);
   li.classList.toggle("est-lue", lue);
   bouton.setAttribute("aria-pressed", String(lue));
-  if (etat.barre?.date === ed.date) {
+  if (etat.barre?.date === ed.date && etat.barre?.rub === ed.rubrique) {
     etat.barre.lues = lues.size;
     majBarre(etat.barre);
   }
   const fin = vue.querySelector(".fin");
-  if (fin) remplirFin(fin, ed, etat.index?.editions?.[0]?.date === ed.date);
+  if (fin) remplirFin(fin, ed, derniereEdition(ed.rubrique)?.date === ed.date);
 }
 
 /* ---------- Vue : archives ---------- */
 
-async function vueArchives() {
-  const index = await chargerIndex();
+function choixRubrique(actif, chemin) {
+  return h("div", { class: "filtres", role: "group", "aria-label": "Choisir l'édition" },
+    Object.entries(RUBRIQUES).map(([rub, r]) => h("button", {
+      type: "button",
+      "aria-pressed": String(rub === actif),
+      onclick: () => { location.hash = lienRubrique(rub, chemin); },
+    }, r.titre)));
+}
+
+async function vueArchives(rub) {
+  const index = await chargerIndex(rub);
   const liste = index?.editions || [];
-  const derniereVue = lireStockage(CLE_VUE, "");
+  const derniereVue = lireStockage(RUBRIQUES[rub].cleVue, "");
   const parMois = new Map();
   for (const entree of liste) {
     const p = parties(dateEdition(entree.date), { month: "long", year: "numeric" });
@@ -433,23 +483,24 @@ async function vueArchives() {
   }
   return [
     h("h1", { class: "page-titre" }, "Archives"),
+    choixRubrique(rub, "archives"),
     h("p", { class: "page-intro" }, liste.length
       ? `${liste.length} édition${liste.length > 1 ? "s" : ""}, de la plus récente à la plus ancienne.`
       : "Les éditions apparaîtront ici au fil des semaines."),
     ...[...parMois].map(([mois, entrees]) => h("section", null,
       h("h2", { class: "mois" }, mois),
-      h("ul", { class: "liste-editions" }, entrees.map((e) => ligneArchive(e, e === liste[0] && e.date > derniereVue))))),
+      h("ul", { class: "liste-editions" }, entrees.map((e) => ligneArchive(e, rub, e === liste[0] && e.date > derniereVue))))),
   ];
 }
 
-function ligneArchive(entree, nouvelle) {
+function ligneArchive(entree, rub, nouvelle) {
   const p = parties(dateEdition(entree.date), { weekday: "short", day: "numeric" });
   const total = entree.nb_infos || 10;
-  const lues = infosLues(entree.date).size;
+  const lues = infosLues(entree.date, rub).size;
   const etatLecture = nouvelle ? "Nouveau" : lues >= total ? "Tout lu" : lues ? `${lues}/${total} lues` : "";
   const titre = majuscule(jourComplet(dateEdition(entree.date)))
     + (entree.speciale ? " · spéciale" : "") + (entree.mode === "simple" ? " · simplifiée" : "");
-  return h("li", null, h("a", { href: `#/edition/${entree.date}` },
+  return h("li", null, h("a", { href: lienRubrique(rub, `edition/${entree.date}`) },
     h("span", { class: "ed-date", "aria-hidden": "true" },
       h("span", { class: "ed-jour" }, p.day),
       h("span", { class: "ed-nom" }, p.weekday.replace(".", ""))),
@@ -502,21 +553,31 @@ function blocInstallation() {
   return bloc;
 }
 
-async function vueInfos() {
-  const index = await chargerIndex();
-  const medias = index?.medias || [];
+function blocMedias(titre, medias) {
   const francais = medias.filter((m) => m.langue === "fr");
   const etrangers = medias.filter((m) => m.langue !== "fr");
+  if (!medias.length) return null;
+  return h("section", { class: "bloc" },
+    h("h2", null, titre),
+    francais.length ? h("div", { class: "plateforme" }, h("h3", null, "En français"),
+      h("ul", { class: "medias" }, francais.map((m) => h("li", null, m.nom)))) : null,
+    etrangers.length ? h("div", { class: "plateforme" }, h("h3", null, "En anglais (résumés traduits)"),
+      h("ul", { class: "medias" }, etrangers.map((m) => h("li", { lang: "en" }, m.nom)))) : null);
+}
+
+async function vueInfos() {
+  const [actu, agri] = await Promise.all([chargerIndex("actu"), chargerIndex("agri")]);
   const prochaine = prochaineEdition();
-  const maj = index?.maj ? new Date(index.maj) : null;
+  const dates = [actu?.maj, agri?.maj].filter(Boolean).sort();
+  const maj = dates.length ? new Date(dates[dates.length - 1]) : null;
 
   const boutonMaj = h("button", {
     class: "bouton secondaire", type: "button",
     onclick: async () => {
       boutonMaj.disabled = true;
       boutonMaj.textContent = "Vérification…";
-      await chargerIndex({ forcer: true });
-      location.hash = "#/";
+      await Promise.all([chargerIndex("actu", { forcer: true }), chargerIndex("agri", { forcer: true })]);
+      location.hash = lienRubrique(etat.rubrique);
       router();
     },
   }, "Vérifier les nouvelles éditions");
@@ -524,27 +585,23 @@ async function vueInfos() {
   return [
     h("h1", { class: "page-titre" }, "Infos"),
     h("p", { class: "page-intro" },
-      "Récap Actu résume l'actualité deux fois par semaine : de quoi suivre ce qui se passe en France et dans le monde, en cours comme ailleurs."),
+      "Récap Actu résume l'actualité deux fois par semaine : de quoi suivre ce qui se passe en France et dans le monde, en cours comme ailleurs. L'onglet Agri fait de même pour les marchés agricoles et alimentaires."),
 
     h("section", { class: "bloc" },
       h("h2", null, "Comment ça marche"),
       h("ol", { class: "etapes" },
         h("li", null, h("strong", null, "Toutes les 4 heures, "),
-          `les titres de ${medias.length ? `${medias.length} grands médias` : "grands médias"} sont relevés automatiquement.`),
+          "les titres des grands médias et de la presse agricole sont relevés automatiquement."),
         h("li", null, h("strong", null, "Le mardi et le jeudi, vers 6 h, "),
-          "une IA repère les sujets les plus importants depuis l'édition précédente et les résume en français."),
+          "une IA repère les sujets les plus importants depuis l'édition précédente et les résume en français : deux éditions, Actu et Agri."),
         h("li", null, h("strong", null, "Tu lis les 10 infos "),
           "avec leur contexte, les points à retenir, une notion clé et les liens vers les articles d'origine.")),
       prochaine ? h("p", null, `Prochaine édition : ${jourComplet(prochaine)}, avant 7 h.`) : null),
 
     blocInstallation(),
 
-    h("section", { class: "bloc" },
-      h("h2", null, "Médias surveillés"),
-      francais.length ? h("div", { class: "plateforme" }, h("h3", null, "En français"),
-        h("ul", { class: "medias" }, francais.map((m) => h("li", null, m.nom)))) : null,
-      etrangers.length ? h("div", { class: "plateforme" }, h("h3", null, "En anglais (résumés traduits)"),
-        h("ul", { class: "medias" }, etrangers.map((m) => h("li", { lang: "en" }, m.nom)))) : null),
+    blocMedias("Médias surveillés : Actu", actu?.medias || []),
+    blocMedias("Médias surveillés : Agri", agri?.medias || []),
 
     h("section", { class: "bloc" },
       h("h2", null, "Fiabilité"),
@@ -576,10 +633,12 @@ window.addEventListener("appinstalled", () => {
 
 document.addEventListener("visibilitychange", async () => {
   if (document.visibilityState !== "visible") return;
-  const signature = (index) => `${index?.editions?.[0]?.date}|${index?.editions?.[0]?.generee_le}`;
-  const avant = signature(etat.index);
-  await chargerIndex({ forcer: Date.now() - etat.indexCharge > 10 * 60 * 1000 });
-  if (signature(etat.index) !== avant && (location.hash === "" || location.hash === "#/")) router();
+  const rub = etat.rubrique;
+  const signature = () => `${derniereEdition(rub)?.date}|${derniereEdition(rub)?.generee_le}`;
+  const avant = signature();
+  await Promise.all(Object.keys(RUBRIQUES).map((r) => chargerIndex(r, { forcer: Date.now() - etat.indexCharge[r] > 10 * 60 * 1000 })));
+  const surDerniere = ["", "#/", "#/agri"].includes(location.hash);
+  if (signature() !== avant && surDerniere) router();
 });
 
 window.addEventListener("beforeprint", () => {

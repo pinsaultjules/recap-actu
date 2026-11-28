@@ -18,6 +18,7 @@
   ],
   "shortcuts": [
     { "name": "Dernière édition", "url": "./#/" },
+    { "name": "Marchés agricoles", "url": "./#/agri" },
     { "name": "Archives", "url": "./#/archives" }
   ]
 }

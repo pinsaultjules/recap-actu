@@ -1,5 +1,5 @@
 /* Service worker de Récap Actu : l'appli s'ouvre même sans connexion. */
-const VERSION = "recap-actu-v1";
+const VERSION = "recap-actu-v2";
 const COQUILLE = [
   "./",
   "index.html",
@@ -32,7 +32,7 @@ self.addEventListener("fetch", (evenement) => {
   const url = new URL(requete.url);
   if (url.origin !== self.location.origin) return;
 
-  if (url.pathname.includes("/editions/")) {
+  if (/\/editions(-[a-z]+)?\//.test(url.pathname)) {
     evenement.respondWith(reseauDabord(requete));            // éditions : toujours la version la plus récente
   } else if (requete.mode === "navigate") {
     evenement.respondWith(reseauDabord(requete, "index.html"));
