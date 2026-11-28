@@ -60,17 +60,17 @@ def _lire_reponse(donnees: dict) -> dict:
         raise ErreurIA("réponse illisible (JSON invalide)") from e
 
 
-def appeler_gemini(demande: str, cle: str):
+def appeler_gemini(demande: str, cle: str, consignes: str = CONSIGNES, schema_reponse: dict = SCHEMA):
     """Renvoie (données JSON, modèle utilisé, consommation), comme appeler_claude."""
     modeles = [config.env("GEMINI_MODEL")] if config.env("GEMINI_MODEL") else MODELES
     erreurs = []
     for modele in modeles:
         corps = {
-            "systemInstruction": {"parts": [{"text": CONSIGNES}]},
+            "systemInstruction": {"parts": [{"text": consignes}]},
             "contents": [{"role": "user", "parts": [{"text": demande}]}],
             "generationConfig": {
                 "responseMimeType": "application/json",
-                "responseJsonSchema": SCHEMA,
+                "responseJsonSchema": schema_reponse,
                 "maxOutputTokens": 32768,
             },
         }

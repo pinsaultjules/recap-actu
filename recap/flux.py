@@ -23,8 +23,8 @@ CARACTERES_INVALIDES = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f]")
 CARACTERES_INVISIBLES = re.compile(r"[­​-‏⁠﻿]")
 
 
-def charger_sources() -> list[dict]:
-    with open(config.FICHIER_SOURCES, encoding="utf-8") as f:
+def charger_sources(fichier=config.FICHIER_SOURCES) -> list[dict]:
+    with open(fichier, encoding="utf-8") as f:
         sources = json.load(f)["sources"]
     return [s for s in sources if s.get("actif", True)]
 
@@ -159,6 +159,8 @@ def _recuperer(source: dict):
 
 
 def recuperer_tous(sources: list[dict]):
-    """Télécharge tous les flux en parallèle. Renvoie [(source, articles, erreur)]."""
+    """Télécharge tous les flux en parallèle (une seule fois par adresse). Renvoie [(source, articles, erreur)]."""
+    adresses = list(dict.fromkeys(s["url"] for s in sources))
     with cf.ThreadPoolExecutor(max_workers=8) as pool:
-        return list(pool.map(_recuperer, sources))
+        resultats = dict(zip(adresses, pool.map(lambda url: _recuperer({"url": url})[1:], adresses)))
+    return [(s, *resultats[s["url"]]) for s in sources]

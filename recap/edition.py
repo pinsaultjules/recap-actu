@@ -10,15 +10,14 @@ from .dates import (JOURS, JOURS_EDITION, a_paris, date_courte, date_longue, dat
                     maintenant, periode_edition)
 from .flux import charger_sources, nettoyer
 from .gemini import appeler_gemini
-from .ia import ErreurIA, appeler_claude
+from .ia import ErreurIA, appeler_claude, schema
+from .rubriques import RUBRIQUES
 
 # Contenus qui ne sont pas de l'actualité : jeux, recettes, critiques, podcasts, galeries photo…
-BRUIT = re.compile(r"(?i)\b(mots croisés|mots fléchés|sudoku|énigme|horoscope|newsletter|quiz|recettes?|programme tv"
+BRUIT = re.compile(r"(?i)\b(mots croisés|mots fléchés|sudoku|énigme|horoscope|newsletter|quiz|recette|programme tv"
                    r"|bons? plans?|codes? promo|crossword|wordle|puzzle|podcast|recipes?|blind date|in pictures"
-                   r"|cocktail of the week|the guide #\d+)\b|\breview\s[–-]|\|\s*(editorial|leading questions"
+                   r"|cocktail of the week|the guide #\d+|people on the move|webinaire|webinar|sponsored|publi-?reportage)\b|\breview\s[–-]|\|\s*(editorial|leading questions"
                    r"|the sweet spot|the good mixer)\b")
-PREFERENCE_FR = ["Le Monde", "franceinfo", "France 24", "RFI", "Le Figaro", "Libération", "La Croix",
-                 "Courrier international"]
 ETRANGER = set("""
 russie ukraine etatsunis chine israel palestine gaza cisjordanie iran syrie liban turquie inde japon coree taiwan
 afghanistan pakistan soudan venezuela mexique bresil argentine canada quebec pologne groenland danemark royaumeuni
@@ -30,11 +29,13 @@ pekin washington londres moscou bruxelles berlin madrid afrique congo rdc nigeri
 def generer(args) -> None:
     t = lire_iso(args.maintenant) if args.maintenant else maintenant()
     debut, fin = periode_edition(t)
-    sources = charger_sources()
+    r = RUBRIQUES[getattr(args, "rubrique", None) or "actu"]
+    sources = charger_sources(r.fichier_sources)
     par_flux = {s["id"]: s for s in sources}
-    articles = [a for a in articles_de_la_periode(charger_titres(t), debut, fin) if not BRUIT.search(a["titre"])]
+    articles = [a for a in articles_de_la_periode(charger_titres(t, r.dossier_titres), debut, fin)
+                if not BRUIT.search(a["titre"])]
     if not articles:
-        raise SystemExit("Aucun titre collecté sur la période : lancez d'abord « python -m recap collecte ».")
+        raise SystemExit(f"[{r.nom}] Aucun titre collecté sur la période : lancez d'abord « python -m recap collecte ».")
     for i, a in enumerate(articles):
         a["_index"] = i
     liens = classement.voisins(articles)
@@ -44,9 +45,9 @@ def generer(args) -> None:
     jour_edition = paris.weekday() in JOURS_EDITION
     titre = f"Édition {'du' if jour_edition else 'spéciale du'} {date_longue(paris)}"
     periode_texte = f"du {date_moyenne(a_paris(debut))} au {date_moyenne(paris)}"
-    precedente = edition_precedente(paris.date().isoformat())
+    precedente = edition_precedente(paris.date().isoformat(), r.dossier_editions)
     demande, numeros = preparer_demande(articles, par_flux, titre, periode_texte, precedente)
-    print(f"{titre} — période {periode_texte} — {len(articles)} articles")
+    print(f"[{r.nom}] {titre} — période {periode_texte} — {len(articles)} articles")
 
     if args.prompt:
         Path(args.prompt).write_text(demande, encoding="utf-8")
@@ -65,12 +66,13 @@ def generer(args) -> None:
             pass
         elif config.env("GEMINI_API_KEY"):
             print(f"Envoi de {len(numeros)} articles à Gemini (offre gratuite)…")
-            donnees, modele, consommation = appeler_gemini(demande, config.env("GEMINI_API_KEY"))
+            donnees, modele, consommation = appeler_gemini(demande, config.env("GEMINI_API_KEY"),
+                                                           r.consignes, schema(r.themes))
             infos, accroche = infos_depuis_ia(donnees, numeros, articles, liens)
             print(f"Réponse de {modele} : {consommation}")
         elif config.env("ANTHROPIC_API_KEY"):
             print(f"Envoi de {len(numeros)} articles à {config.MODELE} (effort {config.EFFORT})…")
-            donnees, modele, consommation = appeler_claude(demande)
+            donnees, modele, consommation = appeler_claude(demande, r.consignes, schema(r.themes))
             infos, accroche = infos_depuis_ia(donnees, numeros, articles, liens)
             print(f"Réponse de {modele} : {consommation}")
         else:
@@ -81,10 +83,11 @@ def generer(args) -> None:
 
     if infos is None:
         mode, modele = "simple", None
-        infos, accroche = infos_mode_simple(articles, liens, par_flux)
+        infos, accroche = infos_mode_simple(articles, liens, par_flux, r.preference_fr)
 
     edition = {
         "version": 1,
+        "rubrique": r.cle,
         "date": paris.date().isoformat(),
         "titre": titre,
         "jour": JOURS[paris.weekday()],
@@ -102,8 +105,8 @@ def generer(args) -> None:
         },
         "infos": infos,
     }
-    chemin = ecrire_edition(edition, sources)
-    print(f"✓ {chemin.relative_to(config.RACINE)} (mode {mode}, {len(infos)} infos)")
+    chemin = ecrire_edition(edition, sources, r.dossier_editions)
+    print(f"✓ {chemin.parent.name}/{chemin.name} (mode {mode}, {len(infos)} infos)")
     for info in infos:
         print(f"  {info['rang']:>2}. [{info['categorie']}] {info['titre']}")
 
@@ -228,14 +231,14 @@ def categorie_simple(membres: list[dict], par_flux: dict) -> str:
     return "France" if france > monde else "International"
 
 
-def infos_mode_simple(articles: list[dict], liens: list[dict], par_flux: dict):
+def infos_mode_simple(articles: list[dict], liens: list[dict], par_flux: dict, preference: list[str]):
     """Sans IA : les sujets repris par le plus de médias, présentés avec le titre et le chapô d'un article français."""
     choix = {"France": [], "International": []}
     reserve = []
     for score, indices in classement.sujets(articles, liens):
         membres = [articles[j] for j in indices]
         francais = sorted((a for a in membres if a["langue"] == "fr"),
-                          key=lambda a: (PREFERENCE_FR.index(a["media"]) if a["media"] in PREFERENCE_FR else 99,
+                          key=lambda a: (preference.index(a["media"]) if a["media"] in preference else 99,
                                          -a.get("une", 0)))
         if not francais:
             continue                                   # pas de texte en français à afficher
@@ -263,19 +266,18 @@ def infos_mode_simple(articles: list[dict], liens: list[dict], par_flux: dict):
     return infos, "Les sujets les plus repris par les médias pendant la période, sélectionnés automatiquement."
 
 
-def edition_precedente(date_du_jour: str) -> dict | None:
-    index = config.DOSSIER_EDITIONS / "index.json"
+def edition_precedente(date_du_jour: str, dossier: Path = config.DOSSIER_EDITIONS) -> dict | None:
+    index = dossier / "index.json"
     if not index.exists():
         return None
     for e in json.loads(index.read_text(encoding="utf-8")).get("editions", []):
-        fichier = config.DOSSIER_EDITIONS / e["fichier"]
+        fichier = dossier / e["fichier"]
         if e["date"] < date_du_jour and fichier.exists():
             return json.loads(fichier.read_text(encoding="utf-8"))
     return None
 
 
-def ecrire_edition(edition: dict, sources: list[dict]) -> Path:
-    dossier = config.DOSSIER_EDITIONS
+def ecrire_edition(edition: dict, sources: list[dict], dossier: Path = config.DOSSIER_EDITIONS) -> Path:
     dossier.mkdir(parents=True, exist_ok=True)
     chemin = dossier / f"{edition['date']}.json"
     chemin.write_text(json.dumps(edition, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
