@@ -47,16 +47,29 @@ jobs:
         if: env.ACTION == 'edition'
         run: pip install --disable-pip-version-check -r requirements.txt
 
-      - name: Préparer l'édition
+      - name: Préparer l'édition Actu
         id: edition
         if: env.ACTION == 'edition'
+        continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
           CLAUDE_EFFORT: ${{ vars.CLAUDE_EFFORT }}
-        run: python -m recap edition
+        run: python -m recap edition --rubrique actu
+
+      - name: Préparer l'édition Agri (marchés agricoles)
+        id: edition-agri
+        if: env.ACTION == 'edition'
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+          CLAUDE_EFFORT: ${{ vars.CLAUDE_EFFORT }}
+        run: python -m recap edition --rubrique agri
 
       - name: Enregistrer dans le dépôt
         if: ${{ !cancelled() && env.ACTION != 'publication' }}
@@ -78,12 +91,18 @@ jobs:
         id: bilan
         if: ${{ !cancelled() }}
         env:
-          RESULTAT: ${{ steps.edition.outcome }}
+          ACTU: ${{ steps.edition.outcome }}
+          AGRI: ${{ steps.edition-agri.outcome }}
         run: |
-          if [ "$ACTION" = "publication" ] || { [ "$ACTION" = "edition" ] && [ "$RESULTAT" = "success" ]; }; then
+          if [ "$ACTION" = "publication" ] || { [ "$ACTION" = "edition" ] && { [ "$ACTU" = "success" ] || [ "$AGRI" = "success" ]; }; }; then
             echo "publier=true" >> "$GITHUB_OUTPUT"
           else
             echo "publier=false" >> "$GITHUB_OUTPUT"
+          fi
+          # Si une seule édition échoue, l'autre est quand même publiée (avec un avertissement).
+          if [ "$ACTION" = "edition" ] && { [ "$ACTU" != "success" ] || [ "$AGRI" != "success" ]; }; then
+            echo "::warning::Édition Actu : $ACTU — édition Agri : $AGRI"
+            if [ "$ACTU" != "success" ] && [ "$AGRI" != "success" ]; then exit 1; fi
           fi
 
   publier:
