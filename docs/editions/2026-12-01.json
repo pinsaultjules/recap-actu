@@ -1,0 +1,575 @@
+{
+ "version": 1,
+ "rubrique": "actu",
+ "date": "2026-12-01",
+ "titre": "Édition du mardi 1er décembre 2026",
+ "jour": "mardi",
+ "speciale": false,
+ "periode": {
+  "debut": "2026-11-26T04:00:00Z",
+  "fin": "2026-12-01T06:38:51Z",
+  "texte": "du jeudi 26 novembre à 5 h au mardi 1er décembre à 7 h"
+ },
+ "generee_le": "2026-12-01T06:38:51Z",
+ "mode": "ia",
+ "modele": "gemini-3.5-flash-lite",
+ "accroche": "Entre les condamnations judiciaires historiques en France, les bouleversements électoraux en Europe et les grands procès internationaux, l'actualité de cette fin novembre 2026 met en lumière la confrontation des démocraties avec leurs responsabilités politiques et sécuritaires.",
+ "avertissement": null,
+ "stats": {
+  "articles": 3096,
+  "medias": 16,
+  "envoyes_ia": 600
+ },
+ "infos": [
+  {
+   "rang": 1,
+   "categorie": "France",
+   "theme": "Justice",
+   "titre": "Nicolas Sarkozy condamné en appel à cinq ans de prison ferme",
+   "resume": "La cour d'appel de Paris a reconnu lundi 30 novembre Nicolas Sarkozy coupable d'association de malfaiteurs dans l'affaire du financement libyen de sa campagne présidentielle de 2007. L'ancien président est condamné à cinq ans de prison ferme mais échappe à l'incarcération immédiate, ses avocats ayant annoncé un pourvoi en cassation. Ses anciens ministres Claude Guéant et Brice Hortefeux ont également été reconnus coupables.",
+   "pourquoi": "Cette décision historique marque un tournant judiciaire fort sous la Ve République concernant le financement occulte d'une campagne présidentielle et les dérives au sommet de l'État.",
+   "a_retenir": [
+    "5 ans de prison ferme prononcés en appel",
+    "Infraction retenue : association de malfaiteurs",
+    "Pourvoi en cassation annoncé"
+   ],
+   "notion": {
+    "terme": "Association de malfaiteurs",
+    "definition": "Groupement formé ou entente établie en vue de la préparation d'un ou plusieurs crimes ou délits punis d'au moins cinq ans d'emprisonnement."
+   },
+   "nb_medias": 8,
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Retour en prison, peine aménageable, relaxe... Pour Nicolas Sarkozy, quatre scénarios avant la décision de la cour d'appel sur les soupçons de financement libyen lundi",
+     "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/retour-en-prison-peine-amenageable-relaxe-pour-nicolas-sarkozy-quatre-scenarios-avant-la-decision-de-la-cour-d-appel-sur-les-soupcons-de-financement-libyen_8301498.html",
+     "langue": "fr",
+     "publie": "2026-11-29T05:59:14Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Affaire du financement libyen : condamné en appel, Sarkozy va se pourvoir en cassation",
+     "url": "https://www.france24.com/fr/france/20261130-france-en-direct-nicolas-sarkozy-fixe-cour-appel-paris-dans-affaire-du-financement-libyen-de-sa-campagne-presidentielle-de-2012",
+     "langue": "fr",
+     "publie": "2026-11-30T09:48:16Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Financement libyen : Sarkozy, Hortefeux et Guéant coupables d’association de malfaiteurs",
+     "url": "https://www.france24.com/fr/france/20261130-financement-libyen-cour-appel-rend-decision-nicolas-sarkozy-joue-sa-liberte-justice-france-presidentielle-prison-kadhafi",
+     "langue": "fr",
+     "publie": "2026-11-30T00:09:04Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Financement libyen : Sarkozy condamné en appel à cinq de prison ferme, pas de mandat de dépôt",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261130-financement-libyen-sarkozy-condamn%C3%A9-en-appel-%C3%A0-cinq-de-prison-ferme-pas-de-mandat-de-d%C3%A9p%C3%B4t",
+     "langue": "fr",
+     "publie": "2026-11-30T14:58:51Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "DIRECT - Procès du financement libyen: Nicolas Sarkozy condamné à 5 ans de prison ferme",
+     "url": "https://www.rfi.fr/fr/france/20261130-direct-proc%C3%A8s-du-financement-libyen-nicolas-sarkozy-suspendu-%C3%A0-la-d%C3%A9cision-de-la-cour-d-appel",
+     "langue": "fr",
+     "publie": "2026-11-30T11:09:47Z"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "categorie": "International",
+   "theme": "Conflits & diplomatie",
+   "titre": "Législatives en Espagne : la droite l'emporte et vise une alliance avec l'extrême droite",
+   "resume": "Le Parti populaire d'Alberto Núñez Feijóo est arrivé en tête des élections législatives anticipées organisées le dimanche 29 novembre en Espagne. Devançant le Parti socialiste du Premier ministre sortant Pedro Sánchez, qui a annoncé sa démission de la tête du parti, la droite conservatrice peut atteindre la majorité absolue grâce au soutien du parti d'extrême droite Vox.",
+   "pourquoi": "Ce scrutin consacre un basculement politique majeur en Espagne et ouvre potentiellement la porte à une participation de l'extrême droite au gouvernement pour la première fois depuis la fin du franquisme.",
+   "a_retenir": [
+    "Victoire du Parti populaire (PP)",
+    "Démission de Pedro Sánchez",
+    "Majorité possible avec le parti Vox"
+   ],
+   "notion": {
+    "terme": "Gouvernement de coalition",
+    "definition": "Alliance de plusieurs partis politiques pour former une majorité parlementaire et gouverner ensemble lorsque aucun parti n'a obtenu la majorité absolue seul."
+   },
+   "nb_medias": 10,
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "Qui est Alberto Núñez Feijóo, le grand gagnant des élections en Espagne ?",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261130-qui-est-alberto-n%C3%BA%C3%B1ez-feij%C3%B3o-le-grand-gagnant-des-%C3%A9lections-en-espagne",
+     "langue": "fr",
+     "publie": "2026-11-30T19:40:14Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Législatives en Espagne: défaite de Pedro Sanchez, majorité absolue pour la droite avec l'extrême droite",
+     "url": "https://www.rfi.fr/fr/europe/20261129-direct-%E2%80%93-%C3%A9lections-l%C3%A9gislatives-en-espagne-participation-record-pour-un-scrutin-d%C3%A9cisif-pour-pedro-sanchez",
+     "langue": "fr",
+     "publie": "2026-11-29T17:25:45Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Espagne : la droite remporte les législatives et pourra obtenir la majorité absolue avec l’extrême droite",
+     "url": "https://www.lefigaro.fr/international/legislatives-en-espagne-le-parti-populaire-legerement-en-tete-devant-la-gauche-de-pedro-sanchez-20261129",
+     "langue": "fr",
+     "publie": "2026-11-29T21:22:51Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Elections en Espagne : la victoire des conservateurs ouvre les portes du pouvoir au parti d’extrême droite Vox",
+     "url": "https://www.lemonde.fr/international/article/2026/11/30/en-espagne-la-victoire-des-conservateurs-aux-legislatives-ouvre-les-portes-du-pouvoir-au-parti-d-extreme-droite-vox_6816590_3210.html",
+     "langue": "fr",
+     "publie": "2026-11-30T04:30:26Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "Victoire de la droite et l’extrême droite en Espagne : Pedro Sanchez démissionne de son poste à la tête du Parti socialiste",
+     "url": "https://www.liberation.fr/international/europe/en-direct-legislatives-en-espagne-suivez-les-resultats-de-ces-elections-importantes-pour-leurope-selon-le-premier-ministre-pedro-sanchez-20261129_PLVY5QDAZJAMRMH7TV2LF5IQ3A/",
+     "langue": "fr",
+     "publie": "2026-11-29T17:19:47Z"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "categorie": "International",
+   "theme": "Justice",
+   "titre": "Ouverture à La Haye du procès de l'ancien président philippin Rodrigo Duterte",
+   "resume": "L'ancien président des Philippines Rodrigo Duterte a comparu lundi 30 novembre devant la Cour pénale internationale (CPI) aux Pays-Bas. Il a plaidé non coupable des trois chefs d'accusation de crimes contre l'humanité qui lui sont reprochés, en lien avec les milliers de morts de sa sanglante campagne antidrogue menée entre 2011 et 2019.",
+   "pourquoi": "Il s'agit du procès le plus médiatique et de haut niveau jamais instruit par la CPI concernant des exactions commises en Asie, portant l'espoir de justice pour les familles des victimes.",
+   "a_retenir": [
+    "Première comparution devant la CPI",
+    "Trois chefs de crimes contre l'humanité",
+    "Plaidoyer de non-culpabilité"
+   ],
+   "notion": {
+    "terme": "Cour pénale internationale (CPI)",
+    "definition": "Juridiction internationale permanente chargée de juger les personnes accusées de crimes de génocide, de crimes contre l'humanité et de crimes de guerre."
+   },
+   "nb_medias": 15,
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
+     "url": "https://www.bbc.co.uk/news/videos/c6wy45jpp0gxo",
+     "langue": "en",
+     "publie": "2026-11-30T20:30:14Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Philippines: ouverture du procès de l'ex-président Duterte devant la CPI pour crimes contre l'humanité",
+     "url": "https://www.rfi.fr/fr/asie-pacifique/20261129-philippines-ouverture-du-proc%C3%A8s-de-l-ex-pr%C3%A9sident-duterte-devant-la-cpi-pour-crimes-contre-l-humanit%C3%A9",
+     "langue": "fr",
+     "publie": "2026-11-29T23:03:04Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "L’ex-président philippin Rodrigo Duterte plaide non coupable à l’ouverture de son procès devant la CPI",
+     "url": "https://www.rfi.fr/fr/asie-pacifique/20261130-l-ex-pr%C3%A9sident-philippin-rodrigo-duterte-plaide-non-coupable-%C3%A0-l-ouverture-de-son-proc%C3%A8s-devant-la-cpi",
+     "langue": "fr",
+     "publie": "2026-11-30T18:12:00Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Former Philippine President Duterte pleads not guilty at his ICC trial over killings during his war on drugs",
+     "url": "https://www.dw.com/en/former-philippine-president-duterte-pleads-not-guilty-at-his-icc-trial-over-killings-during-his-war-on-drugs/a-80094935",
+     "langue": "en",
+     "publie": "2026-11-30T08:47:00Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "L'ancien président philippin Rodrigo Duterte plaide non coupable à l'ouverture de son procès pour crimes contre l'humanité devant la Cour pénale internationale",
+     "url": "https://www.franceinfo.fr/monde/asie/l-ancien-president-philippin-rodrigo-duterte-plaide-non-coupable-a-l-ouverture-de-son-proces-pour-crimes-contre-l-humanite-devant-la-cour-penale-internationale_8306697.html",
+     "langue": "fr",
+     "publie": "2026-11-30T09:39:59Z"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "categorie": "France",
+   "theme": "Politique",
+   "titre": "Présidentielle 2027 : accord de coalition entre Les Écologistes et LFI",
+   "resume": "La secrétaire nationale des Écologistes, Marine Tondelier, a annoncé lundi 30 novembre qu'un accord de coalition programmatique et législative avait été conclu avec La France insoumise. Cet accord prévoit de soutenir la candidature de Jean-Luc Mélenchon pour l'élection présidentielle de 2027, le texte devant désormais être soumis au vote des adhérents du parti.",
+   "pourquoi": "Cette alliance redéfinit les équilibres de la gauche française à l'approche de l'élection présidentielle, tout en provoquant de vives réactions au sein des autres formations progressistes.",
+   "a_retenir": [
+    "Accord de coalition annoncé par Marine Tondelier",
+    "Soutien à la candidature de Jean-Luc Mélenchon",
+    "Soumission au vote des militants écologistes"
+   ],
+   "notion": {
+    "terme": "Coalition",
+    "definition": "Alliance temporaire ou durable entre plusieurs partis politiques ou mouvements pour mener une action commune, notamment électorale ou gouvernementale."
+   },
+   "nb_medias": 6,
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Présidentielle 2027 : \"Une très bonne nouvelle pour notre pays et notre peuple\", déclare Jean-Luc Mélenchon, après l'annonce d'un accord entre les Ecologistes et La France insoumise",
+     "url": "https://www.franceinfo.fr/elections/presidentielle/direct-election-presidentielle-les-candidats-du-centre-et-de-la-droite-se-reunissent-autour-de-gerard-larcher-pour-sortir-de-l-impasse_8306520.html",
+     "langue": "fr",
+     "publie": "2026-11-30T07:36:05Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Présidentielle 2027 : Marine Tondelier annonce qu’un «accord» a été trouvé avec les Insoumis",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-marine-tondelier-annonce-qu-un-accord-a-ete-trouve-avec-les-insoumis-20261130",
+     "langue": "fr",
+     "publie": "2026-11-30T20:26:46Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Marine Tondelier annonce que Les Ecologistes ont conclu un accord avec LFI et souhaite \"faire campagne pour que Jean-Luc Mélenchon gagne\" l'élection présidentielle",
+     "url": "https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html",
+     "langue": "fr",
+     "publie": "2026-11-30T20:55:12Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Présidentielle française : Les Écologistes annoncent avoir conclu un projet d'accord avec LFI",
+     "url": "https://www.france24.com/fr/france/20261130-presidentielle-fran%C3%A7aise-2027-ecologistes-annoncent-avoir-conclu-projet-accord-avec-france-insoumise-lfi",
+     "langue": "fr",
+     "publie": "2026-11-30T21:13:15Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Présidentielle 2027 : Marine Tondelier annonce un « accord de coalition » avec LFI qui sera soumis au vote des adhérents",
+     "url": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi-qui-sera-soumis-au-vote-des-adherents_6816687_823448.html",
+     "langue": "fr",
+     "publie": "2026-11-30T20:12:07Z"
+    }
+   ]
+  },
+  {
+   "rang": 5,
+   "categorie": "International",
+   "theme": "Conflits & diplomatie",
+   "titre": "Deux employés de Médecins sans frontières tués dans une frappe à Gaza",
+   "resume": "Deux employés de l'organisation humanitaire Médecins sans frontières (MSF), travaillant comme gardiens dans une clinique de la ville de Gaza, ont été tués vendredi 27 novembre par une frappe israélienne. L'armée israélienne a affirmé qu'ils étaient des terroristes du Hamas, tandis que l'ONG a exprimé son indignation face à ce nouveau drame.",
+   "pourquoi": "Ces décès soulignent la dangerosité persistante des opérations militaires dans l'enclave palestinienne et relancent les condamnations internationales sur la protection du personnel humanitaire.",
+   "a_retenir": [
+    "Deux morts parmi le personnel de MSF",
+    "Frappe sur une clinique de la ville de Gaza",
+    "Accusations d'appartenance au Hamas rejetées par l'ONG"
+   ],
+   "notion": {
+    "terme": "Droit international humanitaire",
+    "definition": "Ensemble de règles qui visent à limiter les effets des conflits armés en protégeant les personnes qui ne participent pas aux combats, notamment les civils et le personnel de santé."
+   },
+   "nb_medias": 12,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Deux employés de Médecins sans frontières tués par une frappe israélienne à Gaza",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20261128-deux-employ%C3%A9s-de-m%C3%A9decins-sans-fronti%C3%A8res-tu%C3%A9s-par-une-frappe-isra%C3%A9lienne-%C3%A0-gaza",
+     "langue": "fr",
+     "publie": "2026-11-28T05:02:33Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Deux employés de MSF tués par une frappe israélienne à Gaza",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261128-deux-employ%C3%A9s-de-msf-tu%C3%A9s-par-une-frappe-isra%C3%A9lienne-%C3%A0-gaza",
+     "langue": "fr",
+     "publie": "2026-11-28T10:05:27Z"
+    },
+    {
+     "media": "BBC News",
+     "titre": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o",
+     "langue": "en",
+     "publie": "2026-11-28T10:34:58Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Gaza : deux gardiens de clinique pour MSF tués dans une frappe israélienne",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261128-gaza-deux-gardiens-de-clinique-pour-msf-tu%C3%A9s-dans-une-frappe-isra%C3%A9lienne",
+     "langue": "fr",
+     "publie": "2026-11-28T17:34:45Z"
+    },
+    {
+     "media": "Financial Times",
+     "titre": "Israeli strike kills two Médecins Sans Frontières workers in Gaza",
+     "url": "https://www.ft.com/content/b50e55af-58a3-452b-a282-4d4be735229c?syn-25a6b1a6=1",
+     "langue": "en",
+     "publie": "2026-11-28T10:14:12Z"
+    }
+   ]
+  },
+  {
+   "rang": 6,
+   "categorie": "France",
+   "theme": "Justice",
+   "titre": "L'ancienne jihadiste Émilie König condamnée à seize ans de réclusion",
+   "resume": "Émilie König, figure de la propagande du groupe État islamique en Syrie entre 2013 et 2017, a été condamnée lundi 30 novembre à seize ans de réclusion criminelle par la cour d'assises spéciale de Paris. Reconnue coupable d'association de malfaiteurs terroriste, elle avait affirmé durant son procès 'j'ai été une terroriste'.",
+   "pourquoi": "Ce verdict illustre le traitement judiciaire des ressortissants français partis faire le jihad dans la zone irako-syrienne et rentrés en France pour y être jugés.",
+   "a_retenir": [
+    "16 ans de réclusion criminelle prononcés",
+    "Jugement par la cour d'assises spéciale de Paris",
+    "Reconnaissance des faits par l'accusée"
+   ],
+   "notion": {
+    "terme": "Cour d'assises spéciale",
+    "definition": "Juridiction française composée exclusivement de magistrats professionnels, sans jury populaire, compétente pour juger les crimes de terrorisme."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "L'ancienne jihadiste Emilie König est condamnée à seize ans de réclusion pour \"association de malfaiteurs terroriste\"",
+     "url": "https://www.franceinfo.fr/faits-divers/terrorisme/l-ancienne-jihadiste-emilie-konig-est-condamnee-a-seize-ans-de-reclusion-pour-association-de-malfaiteurs-terroriste_8307165.html",
+     "langue": "fr",
+     "publie": "2026-11-30T19:40:30Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "\"Elle n'a pas commis des erreurs, elle a fait des choix\" : au procès d'Emilie König, 17 ans de réclusion requis contre l'ex-figure française du jihad",
+     "url": "https://www.franceinfo.fr/faits-divers/terrorisme/sa-culpabilite-ne-fait-aucun-doute-au-proces-d-emilie-konig-17-ans-de-reclusion-requis-contre-l-ex-figure-francaise-du-jihad_8306760.html",
+     "langue": "fr",
+     "publie": "2026-11-30T12:07:13Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "\"La honte me reste dans la gorge\" : à son procès, la \"revenante\" Emilie König confrontée à ses années de radicalisation et son passé de jihadiste en Syrie",
+     "url": "https://www.franceinfo.fr/faits-divers/terrorisme/la-honte-me-reste-dans-la-gorge-a-son-proces-la-revenante-emilie-konig-confrontee-a-ses-annees-de-radicalisation-islamiste-jusqu-au-jihad-en-syrie_8305146.html",
+     "langue": "fr",
+     "publie": "2026-11-29T09:08:49Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: 16 ans de prison pour la revenante Émilie König pour association de malfaiteurs terroriste",
+     "url": "https://www.rfi.fr/fr/france/20261130-france-16-ans-de-prison-pour-la-revenante-%C3%A9milie-k%C3%B6nig-pour-association-de-malfaiteurs-terroriste",
+     "langue": "fr",
+     "publie": "2026-11-30T22:26:06Z"
+    },
+    {
+     "media": "La Croix",
+     "titre": "Procès d’Émilie König : l’ancienne djihadiste condamnée à 16 ans de réclusion criminelle",
+     "url": "https://www.la-croix.com/societe/proces-d-emilie-konig-lancienne-djihadiste-condamnee-a-16-ans-de-reclusion-criminelle-20261130",
+     "langue": "fr",
+     "publie": "2026-11-30T19:18:53Z"
+    }
+   ]
+  },
+  {
+   "rang": 7,
+   "categorie": "International",
+   "theme": "Europe",
+   "titre": "La Cour suprême du Canada valide la loi québécoise sur la laïcité",
+   "resume": "La Cour suprême du Canada a validé vendredi 27 novembre la quasi-totalité de la loi québécoise sur la laïcité adoptée en 2019. Cette législation interdit le port de signes religieux pour certains agents publics en position d'autorité, tels que les enseignants et les policiers.",
+   "pourquoi": "Cette décision consacre une spécificité juridique québécoise et met en lumière les tensions constitutionnelles entre les choix laïques de la province et le multiculturalisme fédéral canadien.",
+   "a_retenir": [
+    "Loi validée par la Cour suprême du Canada",
+    "Interdiction des signes religieux pour les fonctionnaires en position d'autorité",
+    "Mesure phare de la législation québécoise de 2019"
+   ],
+   "notion": {
+    "terme": "Laïcité",
+    "definition": "Principe de séparation de la société civile et de la sphère religieuse, l'État garantissant la neutralité religieuse des services publics."
+   },
+   "nb_medias": 10,
+   "sources": [
+    {
+     "media": "Deutsche Welle",
+     "titre": "Canada: Supreme Court largely upholds Quebec secularism bill",
+     "url": "https://www.dw.com/en/canada-supreme-court-largely-upholds-quebec-secularism-bill/a-80082571",
+     "langue": "en",
+     "publie": "2026-11-27T20:43:00Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Canada: la Cour suprême valide la loi sur la laïcité adoptée par le Québec",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261128-canada-la-cour-supr%C3%AAme-valide-la-loi-sur-la-la%C3%AFcit%C3%A9-adopt%C3%A9e-par-le-qu%C3%A9bec",
+     "langue": "fr",
+     "publie": "2026-11-28T09:04:31Z"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Canada’s top court upholds Quebec law barring public sector workers from wearing religious symbols",
+     "url": "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols",
+     "langue": "en",
+     "publie": "2026-11-27T16:13:07Z"
+    },
+    {
+     "media": "The New York Times",
+     "titre": "Quebec Can Keep Its Ban on Religious Symbols, Canada’s Top Court Rules",
+     "url": "https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html",
+     "langue": "en",
+     "publie": "2026-11-27T21:17:12Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "La Cour suprême canadienne consacre la laïcité au Québec dans une décision historique",
+     "url": "https://www.lemonde.fr/international/article/2026/11/27/la-cour-supreme-canadienne-consacre-la-laicite-au-quebec-dans-une-decision-historique_6815937_3210.html",
+     "langue": "fr",
+     "publie": "2026-11-27T22:06:52Z"
+    }
+   ]
+  },
+  {
+   "rang": 8,
+   "categorie": "International",
+   "theme": "Conflits & diplomatie",
+   "titre": "Le dirigeant nord-coréen Kim Jong-un en visite d'État en Chine",
+   "resume": "Le dirigeant nord-coréen Kim Jong-un est arrivé mardi 1er décembre à Pékin pour y effectuer sa première visite d'État à l'invitation du président chinois Xi Jinping. Cette visite intervient alors que la Chine cherche à renforcer ses partenariats économiques et géopolitiques avec Pyongyang.",
+   "pourquoi": "Ce déplacement illustre l'alignement stratégique de la Corée du Nord sur Pékin et permet à la Chine de peser dans l'équilibre des relations internationales face aux États-Unis.",
+   "a_retenir": [
+    "Première visite d'État de Kim Jong-un en Chine",
+    "Rencontre prévue avec Xi Jinping à Pékin",
+    "Volonté de renforcer les liens bilatéraux"
+   ],
+   "notion": {
+    "terme": "Visite d'État",
+    "definition": "Déplacement officiel d'un chef d'État dans un pays étranger à l'invitation de son homologue, marquant le plus haut degré de relations diplomatiques."
+   },
+   "nb_medias": 13,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Le dirigeant nord-coréen Kim Jong-un s'apprête à effectuer une nouvelle visite en Chine",
+     "url": "https://www.rfi.fr/fr/asie-pacifique/20261130-le-dirigeant-nord-cor%C3%A9en-kim-jong-un-s-appr%C3%AAte-%C3%A0-effectuer-une-nouvelle-visite-en-chine",
+     "langue": "fr",
+     "publie": "2026-11-30T05:48:51Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
+     "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243",
+     "langue": "en",
+     "publie": "2026-11-30T09:54:00Z"
+    },
+    {
+     "media": "Financial Times",
+     "titre": "North Korea’s Kim Jong Un in China for talks with Xi Jinping",
+     "url": "https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706",
+     "langue": "en",
+     "publie": "2026-12-01T00:51:07Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "Avec sa visite en Chine, Kim Jong-un nargue Donald Trump",
+     "url": "https://www.liberation.fr/international/asie-pacifique/avec-sa-visite-en-chine-kim-jong-un-nargue-donald-trump-20261201_2CQCEL5HWVDPDERPQZXNOHRZ7Q/",
+     "langue": "fr",
+     "publie": "2026-12-01T04:45:00Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Le dirigeant nord-coréen Kim Jong Un à Pékin pour sa première visite d'Etat",
+     "url": "https://www.france24.com/fr/asie-pacifique/20261201-le-dirigeant-nord-cor%C3%A9en-kim-jong-un-%C3%A0-p%C3%A9kin-pour-sa-premi%C3%A8re-visite-d-etat",
+     "langue": "fr",
+     "publie": "2026-12-01T01:25:30Z"
+    }
+   ]
+  },
+  {
+   "rang": 9,
+   "categorie": "France",
+   "theme": "Sport",
+   "titre": "Le XV de France remporte le premier Championnat des nations",
+   "resume": "Le XV de France a battu l'Afrique du Sud sur le score de 40 à 34 au terme d'une finale haletante disputée dimanche 29 novembre à Twickenham en Angleterre. Les Bleus ont arraché la victoire et le titre planétaire sur la toute dernière action du match.",
+   "pourquoi": "Ce sacre historique dans cette nouvelle compétition internationale confirme la domination et la résilience du rugby français face aux doubles champions du monde sud-africains.",
+   "a_retenir": [
+    "Victoire de la France 40-34 face à l'Afrique du Sud",
+    "Finale jouée à Twickenham",
+    "Essai de la victoire inscrit à la toute dernière minute"
+   ],
+   "notion": {
+    "terme": "Tournoi international",
+    "definition": "Compétition sportive opposant les meilleures sélections nationales d'une discipline sur une période donnée pour l'attribution d'un titre officiel."
+   },
+   "nb_medias": 8,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Rugby: la France retrouve l’Afrique du Sud en finale du premier Championnat des nations",
+     "url": "https://www.rfi.fr/fr/sports/20261128-rugby-la-france-retrouve-l-afrique-du-sud-en-finale-du-premier-championnat-des-nations",
+     "langue": "fr",
+     "publie": "2026-11-28T15:47:42Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Rugby: la France gagne son combat face à l’Afrique du Sud et remporte le premier Championnat des nations",
+     "url": "https://www.rfi.fr/fr/sports/20261129-rugby-la-france-gagne-son-combat-face-%C3%A0-l-afrique-du-sud-et-remporte-le-premier-championnat-des-nations",
+     "langue": "fr",
+     "publie": "2026-11-29T18:50:44Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "France-Afrique du Sud : revivez le premier sacre des Bleus dans le Championnat des nations",
+     "url": "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/direct-france-afrique-du-sud-qui-remportera-le-premier-championnat-des-nations-suivez-la-finale-avec-nous_8302800.html",
+     "langue": "fr",
+     "publie": "2026-11-29T17:20:39Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Championnat des nations : au bout de la folie, la France dompte l’Afrique du Sud et remporte la finale",
+     "url": "https://www.lefigaro.fr/sports/rugby/xv-de-france/championnat-des-nations-exceptionnel-xv-de-france-qui-domine-l-afrique-du-sud-a-la-derniere-seconde-20261129",
+     "langue": "fr",
+     "publie": "2026-11-29T21:12:13Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Rugby : le XV de France remporte le premier Championnat des nations de l'histoire",
+     "url": "https://www.france24.com/fr/%C3%A9missions/sports/20261130-rugby-le-xv-de-france-remporte-le-premier-championnat-des-nations-de-l-histoire",
+     "langue": "fr",
+     "publie": "2026-11-30T06:36:36Z"
+    }
+   ]
+  },
+  {
+   "rang": 10,
+   "categorie": "France",
+   "theme": "Justice",
+   "titre": "Exhumation du corps de l'ancien ministre Robert Boulin",
+   "resume": "Près de 47 ans après sa mort en 1979 dans des circonstances jamais élucidées, le corps de l'ancien ministre du Travail Robert Boulin a été exhumé pour être autopsié à la demande du pôle 'cold cases' du parquet de Nanterre. Cette nouvelle procédure vise à pratiquer des analyses toxicologiques afin de faire éclater la vérité.",
+   "pourquoi": "Cette démarche judiciaire répond à l'acharnement de la famille, qui conteste la thèse officielle du suicide et privilégie la piste d'un assassinat politique.",
+   "a_retenir": [
+    "Exhumation réalisée dans le cadre du pôle 'cold cases'",
+    "Décès survenu en octobre 1979",
+    "Nouvelles expertises médico-légales ordonnées"
+   ],
+   "notion": {
+    "terme": "Cold case",
+    "definition": "Dossier d'enquête criminelle non élucidé qui n'a pas été fermé et qui fait l'objet de nouvelles investigations suite à des avancées scientifiques ou de nouveaux témoignages."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "France: le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié",
+     "url": "https://www.rfi.fr/fr/france/20261129-france-le-corps-de-l-ancien-ministre-robert-boulin-exhum%C3%A9-pour-%C3%AAtre-autopsi%C3%A9",
+     "langue": "fr",
+     "publie": "2026-11-29T13:08:00Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Affaire Robert Boulin : le corps de l’ancien ministre, mort en 1979, exhumé pour de nouvelles analyses",
+     "url": "https://www.lemonde.fr/societe/article/2026/11/29/affaire-boulin-le-corps-de-l-ancien-ministre-mort-en-1979-exhume-pour-de-nouvelles-analyses_6816339_3224.html",
+     "langue": "fr",
+     "publie": "2026-11-29T12:22:07Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Affaire Robert Boulin : le corps de l'ancien ministre, dont la mort n'a jamais été élucidée, a été exhumé pour une nouvelle autopsie, plus de 45 ans après son décès",
+     "url": "https://www.franceinfo.fr/faits-divers/affaire-robert-boulin-le-corps-de-l-ancien-ministre-dont-la-mort-n-a-jamais-ete-elucidee-a-ete-exhume-pour-une-nouvelle-autopsie-45-ans-apres-son-deces_8305695.html",
+     "langue": "fr",
+     "publie": "2026-11-29T12:29:10Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié, 47 ans après sa mort",
+     "url": "https://www.france24.com/fr/france/20261129-corps-ancien-ministre-robert-boulin-exhum%C3%A9-pour-%C3%AAtre-autopsi%C3%A9-47-ans-apr%C3%A8s-sa-mort",
+     "langue": "fr",
+     "publie": "2026-11-29T12:38:51Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "\"On est sur la piste des tueurs\", estime Didier Seban, l'avocat de la famille de Robert Boulin, alors qu'une nouvelle autopsie a été réalisée",
+     "url": "https://www.franceinfo.fr/faits-divers/on-est-sur-la-piste-des-tueurs-estime-didier-seban-l-avocat-de-la-famille-de-robert-boulin-alors-qu-une-nouvelle-autopsie-a-ete-realisee_8305878.html",
+     "langue": "fr",
+     "publie": "2026-11-29T15:31:56Z"
+    }
+   ]
+  }
+ ]
+}

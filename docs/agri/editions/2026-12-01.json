@@ -1,0 +1,406 @@
+{
+ "version": 1,
+ "rubrique": "agri",
+ "date": "2026-12-01",
+ "titre": "Édition du mardi 1er décembre 2026",
+ "jour": "mardi",
+ "speciale": false,
+ "periode": {
+  "debut": "2026-11-26T04:00:00Z",
+  "fin": "2026-12-01T06:44:02Z",
+  "texte": "du jeudi 26 novembre à 5 h au mardi 1er décembre à 7 h"
+ },
+ "generee_le": "2026-12-01T06:44:02Z",
+ "mode": "ia",
+ "modele": "gemini-3.5-flash-lite",
+ "accroche": "Alors que les négociations commerciales s'ouvrent sous haute tension en France sur fond d'inflation alimentaire annoncée, les marchés mondiaux des céréales restent portés par les perturbations persistantes en mer Noire.",
+ "avertissement": null,
+ "stats": {
+  "articles": 419,
+  "medias": 25,
+  "envoyes_ia": 419
+ },
+ "infos": [
+  {
+   "rang": 1,
+   "categorie": "France",
+   "theme": "Prix alimentaires & distribution",
+   "titre": "Ouverture sous haute tension des négociations commerciales entre industriels et supermarchés",
+   "resume": "Les négociations commerciales annuelles entre les industriels de l'agroalimentaire et la grande distribution ont officiellement débuté le 1er décembre 2026. Dans un climat particulièrement conflictuel marqué par la hausse des coûts et la crise agricole, le gouvernement et la distribution anticipent une hausse inévitable des prix alimentaires de l'ordre de 4 % début 2027.",
+   "pourquoi": "Ces négociations annuelles vont déterminer la répartition de la valeur entre les supermarchés, les industriels et les agriculteurs. Une hausse des prix étiquettes pèsera directement sur le pouvoir d'achat des consommateurs tout en cristallisant la colère des producteurs sur leurs marges.",
+   "a_retenir": [
+    "Début des négociations : 1er décembre 2026",
+    "Hausse des prix alimentaires prévue : environ 4 % début 2027",
+    "Contexte : flambée des coûts et tensions syndicales"
+   ],
+   "notion": {
+    "terme": "Négociations commerciales",
+    "definition": "Discussions annuelles obligatoires en France entre les fournisseurs de l'agroalimentaire et la grande distribution pour fixer les tarifs et les conditions de vente des produits pour l'année à venir."
+   },
+   "nb_medias": 4,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Supermarchés et fournisseurs lancent des négociations sous haute tension",
+     "url": "https://www.terre-net.fr/consommation/article/906698/debut-des-negociations-commerciales-1er-decembre",
+     "langue": "fr",
+     "publie": "2026-11-27T13:58:00Z"
+    },
+    {
+     "media": "Web-agri",
+     "titre": "La pression monte à l’approche des négociations commerciales",
+     "url": "https://www.web-agri.fr/commercialisation/article/906415/la-pression-monte-a-l-approche-des-negociations-commerciales",
+     "langue": "fr",
+     "publie": "2026-11-30T06:00:00Z"
+    },
+    {
+     "media": "Sud Ouest",
+     "titre": "Négociations commerciales : supermarchés et fournisseurs lancent des discussions sous haute tension",
+     "url": "https://www.sudouest.fr/economie/achat/negociations-commerciales-supermarches-et-fournisseurs-lancent-des-discussions-sous-haute-tension-31694894.php",
+     "langue": "fr",
+     "publie": "2026-11-27T14:48:26Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Les négociations commerciales sur les prix alimentaires s’ouvrent en pleines crises du pouvoir d’achat et du monde agricole",
+     "url": "https://www.lemonde.fr/economie/article/2026/11/30/les-negociations-commerciales-sur-les-prix-alimentaires-s-ouvrent-en-pleines-crises-du-pouvoir-d-achat-et-du-monde-agricole_6816588_3234.html",
+     "langue": "fr",
+     "publie": "2026-11-30T04:30:06Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Le monde agricole cherche à peser dans les négociations entre distributeurs et industriels : « Nous voulons savoir qui nous ment le plus »",
+     "url": "https://www.lemonde.fr/economie/article/2026/11/29/le-monde-agricole-cherche-a-peser-dans-les-negociations-entre-distributeurs-et-industriels-nous-voulons-savoir-qui-nous-ment-le-plus_6816341_3234.html",
+     "langue": "fr",
+     "publie": "2026-11-29T13:00:06Z"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "categorie": "France",
+   "theme": "Politique agricole",
+   "titre": "Budget de l'UE et de la PAC : Emmanuel Macron pose un ultimatum au 31 décembre",
+   "resume": "Réunis en Conseil européen extraordinaire à Bruxelles, les dirigeants des États membres n'ont pas réussi à s'accorder sur le budget pluriannuel de l'Union européenne pour la période 2028-2034, notamment sur le financement de la Politique agricole commune. Face aux incertitudes et aux réductions budgétaires redoutées, le président français Emmanuel Macron a posé un ultimatum au 31 décembre.",
+   "pourquoi": "L'issue de ces arbitrages budgétaires est vitale pour les agriculteurs français et européens, dont les aides directes de la PAC et les primes environnementales dépendent directement des enveloppes votées à Bruxelles.",
+   "a_retenir": [
+    "Échéance de l'ultimatum : 31 décembre",
+    "Période budgétaire concernée : 2028-2034",
+    "Mobilisation de centaines d'agriculteurs à Bruxelles"
+   ],
+   "notion": {
+    "terme": "Politique agricole commune (PAC)",
+    "definition": "Politique menée à l'échelle de l'Union européenne qui soutient financièrement les agriculteurs à travers des aides directes et des programmes de développement rural."
+   },
+   "nb_medias": 5,
+   "sources": [
+    {
+     "media": "Réussir",
+     "titre": "Budget de l’UE et de la PAC : pas d’accord au Conseil européen, Macron pose un « ultimatum » au 31 décembre",
+     "url": "https://www.reussir.fr/articles/budget-de-lue-et-de-la-pac-pas-daccord-au-conseil-europeen-macron-pose-un-ultimatum-au-31",
+     "langue": "fr",
+     "publie": "2026-11-27T12:20:47Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Budget de l'UE: la France hausse le ton sur la Politique agricole commune",
+     "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261126-budget-de-l-ue-la-france-hausse-le-ton-sur-la-politique-agricole-commune",
+     "langue": "fr",
+     "publie": "2026-11-26T14:44:08Z"
+    },
+    {
+     "media": "Politico Europe",
+     "titre": "5 budget battles to watch at the EU summit",
+     "url": "https://www.politico.eu/article/5-budget-battles-to-watch-at-the-eu-summit/",
+     "langue": "en",
+     "publie": "2026-11-26T03:00:00Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Les syndicats d’agriculteurs montent au créneau avant des discussions-clés sur la nouvelle politique agricole commune",
+     "url": "https://www.lemonde.fr/economie/article/2026/11/26/les-syndicats-d-agriculteurs-montent-au-creneau-avant-des-discussions-cles-sur-la-nouvelle-politique-agricole-commune_6815465_3234.html",
+     "langue": "fr",
+     "publie": "2026-11-26T04:00:20Z"
+    },
+    {
+     "media": "Agriland",
+     "titre": "Farmers take to Brussels streets over CAP cuts as Taoiseach joins crunch EU budget talks",
+     "url": "https://www.agriland.ie/farming-news/farmers-take-to-brussels-streets-over-cap-cuts-as-taoiseach-joins-crunch-eu-budget-talks/",
+     "langue": "en",
+     "publie": "2026-11-26T18:45:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "categorie": "International",
+   "theme": "Céréales & oléagineux",
+   "titre": "Les prix du blé européen soutenus par la faiblesse de l'euro et la mer Noire",
+   "resume": "Sur les marchés physiques et à terme, les cours du blé tendre progressent, portés par la dépréciation de l'euro face au dollar et par la persistance des blocages et des tensions logistiques dans la zone mer Noire en raison du conflit russo-ukrainien. Le marché du maïs reste également ferme face au repli de la production européenne.",
+   "pourquoi": "La situation en mer Noire perturbe les flux d'exportation majeurs, rendant les acheteurs internationaux très dépendants des origines européennes et soutenant les cours des céréales à la production.",
+   "a_retenir": [
+    "Cours du blé Euronext : au-delà des 240 €/t",
+    "Facteurs de soutien : faiblesse de l'euro et crise en mer Noire"
+   ],
+   "notion": {
+    "terme": "Cours mondial",
+    "definition": "Prix d'équilibre d'une matière première fixé sur les marchés financiers internationaux (bourses de commerce) en fonction de l'offre et de la demande globales."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "La France Agricole",
+     "titre": "Les prix des céréales se raffermissent",
+     "url": "https://www.lafranceagricole.fr/conjoncture-cultures/article/906702/les-prix-des-cereales-se-raffermissent",
+     "langue": "fr",
+     "publie": "2026-11-27T15:03:00Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "Marché des céréales du 27 novembre 2026 : Prix du blé et du maïs en hausse, portés par la demande mondiale et les tensions en mer Noire",
+     "url": "https://www.reussir.fr/articles/marche-des-cereales-du-27-novembre-2026-prix-du-ble-et-du-mais-en-hausse-portes-par-la",
+     "langue": "fr",
+     "publie": "2026-11-30T07:23:43Z"
+    },
+    {
+     "media": "La France Agricole",
+     "titre": "Beaucoup d’acheteurs pour le blé européen avec le blocage de la mer Noire",
+     "url": "https://www.lafranceagricole.fr/conjoncture-cultures/article/906580/beaucoup-d-acheteurs-pour-le-ble-europeen-avec-le-blocage-de-la-mer-noire",
+     "langue": "fr",
+     "publie": "2026-11-26T04:56:00Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Le blé Euronext franchit les 240 €/t",
+     "url": "https://www.terre-net.fr/prix-des-cereales/article/906688/le-ble-euronext-franchit-les-240-t",
+     "langue": "fr",
+     "publie": "2026-11-27T13:00:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "categorie": "France",
+   "theme": "Élevage & viande",
+   "titre": "Inversion de tendance : le cheptel allaitant français repart à la hausse",
+   "resume": "En octobre 2026, pour la première fois depuis 2017, le cheptel de vaches allaitantes en France enregistre une progression de 1,3 % sur un an. Cette hausse s'explique principalement par un net ralentissement des abattages de mères et par une amélioration des naissances.",
+   "pourquoi": "Cette timide reprise marque un signal d'espoir pour la filière bovine française après une décennie de décapitalisation continue, même si les éleveurs restent confrontés à des marges serrées et à des coûts de production élevés.",
+   "a_retenir": [
+    "Hausse enregistrée : +1,3 % sur un an en octobre 2026",
+    "Fin d'une baisse ininterrompue amorcée en 2017"
+   ],
+   "notion": {
+    "terme": "Cheptel",
+    "definition": "Ensemble des animaux constituant le troupeau d'une exploitation agricole ou d'un pays."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "La France Agricole",
+     "titre": "Vers la fin de la décapitalisation du cheptel allaitant français ?",
+     "url": "https://www.lafranceagricole.fr/vache-allaitante/article/906721/vers-la-fin-de-la-decapitalisation-du-cheptel-allaitant-francais",
+     "langue": "fr",
+     "publie": "2026-11-27T15:13:00Z"
+    },
+    {
+     "media": "Web-agri",
+     "titre": "Après dix ans de baisse, le cheptel allaitant français repart à la hausse",
+     "url": "https://www.web-agri.fr/vaches-allaitantes-pmtva/article/906552/apres-10-ans-de-baisse-le-cheptel-allaitant-francais-repart-a-la-hausse",
+     "langue": "fr",
+     "publie": "2026-11-30T06:25:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 5,
+   "categorie": "International",
+   "theme": "Sécurité alimentaire",
+   "titre": "La FAO et le PAM alertent sur l'impact d'El Niño et des conflits sur la faim",
+   "resume": "Dans un rapport conjoint publié fin novembre 2026, l'Organisation des Nations unies pour l'alimentation et l'agriculture et le Programme alimentaire mondial avertissent que le phénomène climatique El Niño, combiné aux conflits armés en cours, fait apparaître de nouveaux foyers de faim aiguë à travers le globe, notamment en Afrique de l'Est.",
+   "pourquoi": "Ces crises climatiques et géopolitiques détruisent les récoltes locales, privent les populations vulnérables de moyens de subsistance et font exploser les besoins d'aide humanitaire internationale.",
+   "a_retenir": [
+    "Organisations alarmistes : FAO et PAM",
+    "Principaux moteurs : phénomène climatique El Niño et conflits armés"
+   ],
+   "notion": {
+    "terme": "Sécurité alimentaire",
+    "definition": "Disponibilité pour tous les êtres humains, à tout moment, d'une nourriture suffisante, saine et nutritive permettant de satisfaire leurs besoins énergétiques."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "FAO",
+     "titre": "El Niño adds new hunger hotspots as conflict continues to drive risk of famine, warn FAO and WFP",
+     "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/en",
+     "langue": "en",
+     "publie": "2026-11-27T12:00:00Z"
+    },
+    {
+     "media": "ONU Info",
+     "titre": "El Niño fait apparaître de nouveaux foyers de faim dans le monde",
+     "url": "https://news.un.org/feed/view/fr/story/2026/11/1159914",
+     "langue": "fr",
+     "publie": "2026-11-27T12:00:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 6,
+   "categorie": "France",
+   "theme": "Politique agricole",
+   "titre": "Publication au Journal officiel des montants de l'écorégime pour la campagne 2026",
+   "resume": "Un arrêté ministériel publié au Journal officiel le 27 novembre 2026 fixe officiellement les montants bonifiés et de base de l'écorégime et des aides découplées de la politique agricole commune pour la campagne 2026 en France, permettant aux exploitants de connaître leurs droits actualisés.",
+   "pourquoi": "Ces subventions conditionnées aux pratiques environnementales représentent une part importante du revenu des agriculteurs pratiquant des cultures ou des élevages durables.",
+   "a_retenir": [
+    "Date de publication : arrêté du 27 novembre 2026",
+    "Dispositif : écorégime de la PAC"
+   ],
+   "notion": {
+    "terme": "Écorégime",
+    "definition": "Aide financière annuelle de la PAC accordée aux agriculteurs qui s'engagent volontairement dans des pratiques agricoles favorables à l'environnement et au climat."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Les montants de l’écorégime 2026 sont publiés",
+     "url": "https://www.terre-net.fr/aides-pac/article/906671/les-montants-de-l-ecoregime-2026-sont-publies",
+     "langue": "fr",
+     "publie": "2026-11-27T09:26:00Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "Aides PAC 2026 : quels sont les montants réévalués pour les aides découplées, les écorégimes et les aides ovines et caprines ?",
+     "url": "https://www.reussir.fr/articles/aides-pac-2026-quels-sont-les-montants-reevalues-pour-les-aides-decouplees-les-ecoregimes",
+     "langue": "fr",
+     "publie": "2026-11-30T07:52:37Z"
+    }
+   ]
+  },
+  {
+   "rang": 7,
+   "categorie": "International",
+   "theme": "Commerce international",
+   "titre": "Tensions diplomatiques et commerciales autour des importations de viande brésilienne",
+   "resume": "Le gouvernement brésilien a officiellement déploré les déclarations du président français Emmanuel Emmanuel Macron qualifiant de « dopée » la viande bovine du pays sud-américain, dont les importations ont par ailleurs été suspendues par l'Union européenne pour des motifs sanitaires.",
+   "pourquoi": "Ces frictions illustrent les exigences strictes des normes sanitaires européennes et les désaccords persistants sur les conditions de concurrence dans le cadre des accords de libre-échange, comme celui avec le Mercosur.",
+   "a_retenir": [
+    "Pays concerné : Brésil, premier exportateur mondial",
+    "Mesure européenne : suspension des importations"
+   ],
+   "notion": {
+    "terme": "Normes sanitaires",
+    "definition": "Ensemble des règles techniques et réglementaires imposées pour garantir la sécurité sanitaire des denrées alimentaires importées ou produites localement."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "Web-agri",
+     "titre": "Brasilia déplore les propos de Macron sur la viande brésilienne « dopée »",
+     "url": "https://www.web-agri.fr/mercosur/article/906662/brasilia-deplore-les-propos-de-macron-sur-la-viande-bresilienne-dopee",
+     "langue": "fr",
+     "publie": "2026-11-27T08:21:00Z"
+    },
+    {
+     "media": "Sud Ouest",
+     "titre": "Le Brésil déplore l’affirmation d’Emmanuel Macron selon laquelle la viande produite dans le pays est « dopée », des propos qualifiés de « désinformation »",
+     "url": "https://www.sudouest.fr/international/bresil/le-bresil-deplore-l-affirmation-d-emmanuel-macron-selon-laquelle-la-viande-produite-dans-le-pays-est-dopee-des-propos-qualifies-de-desinformation-31690007.php",
+     "langue": "fr",
+     "publie": "2026-11-27T06:48:19Z"
+    }
+   ]
+  },
+  {
+   "rang": 8,
+   "categorie": "France",
+   "theme": "Entreprises agroalimentaires",
+   "titre": "Limagrain et Euralis négocient le rachat de la filiale semences Lidea",
+   "resume": "Le groupe coopératif auvergnat Limagrain est entré en négociations exclusives avec son homologue Euralis en vue de finaliser l'acquisition de leur coentreprise semencière commune, Lidea, confirmant la concentration en cours dans le secteur des intrants végétaux.",
+   "pourquoi": "Cette opération industrielle majeure redessine le paysage européen de la recherche et de la commercialisation des semences de grandes cultures, avec des enjeux de compétitivité accrus face aux géants mondiaux.",
+   "a_retenir": [
+    "Groupes impliqués : Limagrain et Euralis",
+    "Cible : filiale semences Lidea"
+   ],
+   "notion": {
+    "terme": "Coopérative agricole",
+    "definition": "Entreprise agroalimentaire et de services détenue et gérée par les agriculteurs eux-mêmes pour mettre en commun leurs moyens de production et de commercialisation."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Limagrain et Euralis en négociations exclusives pour l’acquisition de Lidea",
+     "url": "https://www.terre-net.fr/semences/article/906600/limagrain-et-euralis-en-negociations-exclusives-pour-l-acquisition-de-lidea",
+     "langue": "fr",
+     "publie": "2026-11-26T10:21:00Z"
+    },
+    {
+     "media": "Sud Ouest",
+     "titre": "Agroindustrie : le groupe béarnais Euralis pourrait céder sa filiale semencière Lidea au groupe Limagrain",
+     "url": "https://www.sudouest.fr/pyrenees-atlantiques/lescar/agroindustrie-le-groupe-bearnais-euralis-pourrait-ceder-sa-filiale-semenciere-lidea-au-groupe-limagrain-31677700.php",
+     "langue": "fr",
+     "publie": "2026-11-26T09:08:22Z"
+    }
+   ]
+  },
+  {
+   "rang": 9,
+   "categorie": "France",
+   "theme": "Climat & récoltes",
+   "titre": "Une récolte historiquement basse pour la pomme de terre de fécule",
+   "resume": "La campagne de récolte des pommes de terre destinées à la production de fécule s'achève sur un constat alarmant en France : en raison de conditions climatiques défavorables, la production s'avère la plus faible depuis plus de vingt-cinq ans, contraignant l'usine Roquette dans la Somme à tourner seulement 81 jours au lieu de 120.",
+   "pourquoi": "Cette chute drastique des volumes récoltés pénalise lourdement les revenus des producteurs spécialisés et perturbe l'approvisionnement des industriels transformant la fécule pour l'agroalimentaire et la chimie.",
+   "a_retenir": [
+    "Secteur : pomme de terre de fécule",
+    "Durée de fonctionnement de l'usine Roquette : réduite à 81 jours"
+   ],
+   "notion": {
+    "terme": "Fécule",
+    "definition": "Amidon extrait de la pomme de terre, utilisé largement dans l'industrie agroalimentaire comme texturant et dans diverses applications industrielles."
+   },
+   "nb_medias": 1,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "« En fécule, la plus petite récolte depuis plus de vingt-cinq ans ! »",
+     "url": "https://www.terre-net.fr/pommes-de-terre/article/906576/en-fecule-la-plus-petite-recolte-depuis-plus-de-vingt-cinq-ans",
+     "langue": "fr",
+     "publie": "2026-11-27T10:53:00Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Pommes de terre : « avec le retour du froid, il est envisageable que l’activité reprenne »",
+     "url": "https://www.terre-net.fr/pommes-de-terre/article/906728/avec-le-retour-du-froid-il-est-envisageable-que-l-activite-reprenne",
+     "langue": "fr",
+     "publie": "2026-11-30T06:30:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 10,
+   "categorie": "International",
+   "theme": "Sucre, café & cacao",
+   "titre": "Forte volatilité et envolée des cours mondiaux du sucre",
+   "resume": "Les cours internationaux du sucre ont enregistré une nette progression sur les marchés mondiaux, dopés principalement par la crainte de l'instauration imminente de droits de douane protecteurs par les États-Unis visant les exportations en provenance du Brésil, premier exportateur mondial.",
+   "pourquoi": "Les barrières douanières et la réduction potentielle des flux brésiliens menacent de déséquilibrer l'offre mondiale et renchérissent immédiatement le coût de cette matière première pour les industries agroalimentaires.",
+   "a_retenir": [
+    "Produit : sucre",
+    "Facteur de hausse : craintes de taxes douanières américaines"
+   ],
+   "notion": {
+    "terme": "Droits de douane",
+    "definition": "Taxe perçue par un État sur les marchandises importées de l'étranger afin de protéger sa production nationale face à la concurrence extérieure."
+   },
+   "nb_medias": 1,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Le cours du sucre s'envole",
+     "url": "https://www.terre-net.fr/actualite-des-marches/article/906733/l-or-se-redresse-le-cuivre-oscille-le-sucre-s-envole-revue-hebdo",
+     "langue": "fr",
+     "publie": "2026-11-27T16:45:00Z"
+    }
+   ]
+  }
+ ]
+}
