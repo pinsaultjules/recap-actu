@@ -1,0 +1,495 @@
+{
+ "version": 1,
+ "rubrique": "actu",
+ "date": "2026-12-03",
+ "titre": "Édition du jeudi 3 décembre 2026",
+ "jour": "jeudi",
+ "speciale": false,
+ "periode": {
+  "debut": "2026-12-01T04:00:00Z",
+  "fin": "2026-12-03T06:44:22Z",
+  "texte": "du mardi 1er décembre à 5 h au jeudi 3 décembre à 7 h"
+ },
+ "generee_le": "2026-12-03T06:44:22Z",
+ "mode": "ia",
+ "modele": "gemini-3.5-flash-lite",
+ "accroche": "Entre des rapports accablants de l'ONU sur le Proche-Orient, des auditions explosives au Congrès américain et des secousses politiques en France, cette période met en lumière les tensions géopolitiques mondiales et les fractures intérieures.",
+ "avertissement": null,
+ "stats": {
+  "articles": 2494,
+  "medias": 16,
+  "envoyes_ia": 600
+ },
+ "infos": [
+  {
+   "rang": 1,
+   "categorie": "International",
+   "theme": "Conflits & diplomatie",
+   "titre": "L'ONU accuse Israël de probables crimes de guerre et crimes contre l'humanité au Liban",
+   "resume": "Dans un rapport publié le 1er décembre par le Haut-Commissariat aux droits de l'homme à Genève, l'ONU affirme qu'il existe des motifs raisonnables de croire qu'Israël a commis des crimes de guerre et des crimes contre l'humanité au Liban. Le document détaille des attaques indiscriminées et ciblées, tout en épinglant également le Hezbollah pour des tirs de roquettes contre des civils dans le nord d'Israël.",
+   "pourquoi": "Ce rapport renforce la pression internationale sur Israël et pose la question de la fin de l'impunité pour les exactions commises dans le cadre du conflit au Proche-Orient.",
+   "a_retenir": [
+    "Rapport de 188 pages publié le 1er décembre 2026",
+    "Le document pointe la responsabilité d'Israël et du Hezbollah"
+   ],
+   "notion": {
+    "terme": "Crime contre l'humanité",
+    "definition": "Violation grave et délibérée de droits humains fondamentaux commise dans le cadre d'une attaque généralisée ou systématique lancée contre une population civile."
+   },
+   "nb_medias": 14,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Crimes de guerre dans le sud du Liban: un rapport de l'ONU met en cause Israël et le Hezbollah",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20261201-crimes-de-guerre-dans-le-sud-du-liban-un-rapport-de-l-onu-met-en-cause-isra%C3%ABl-et-le-hezbollah",
+     "langue": "fr",
+     "publie": "2026-12-01T10:25:41Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "L'ONU dénonce de probables crimes contre l'humanité commis par Israël au Liban et appelle à une action internationale pour mettre fin à l'\"impunité\"",
+     "url": "https://www.franceinfo.fr/monde/proche-orient/liban/l-onu-denonce-de-probables-crimes-contre-l-humanite-commis-par-israel-au-liban-et-appelle-a-une-action-internationale-pour-mettre-fin-a-l-impunite_8308272.html",
+     "langue": "fr",
+     "publie": "2026-12-01T10:32:19Z"
+    },
+    {
+     "media": "The New York Times",
+     "titre": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
+     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
+     "langue": "en",
+     "publie": "2026-12-01T14:33:04Z"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "UN group accuses Israel of crimes against humanity in Lebanon",
+     "url": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights",
+     "langue": "en",
+     "publie": "2026-12-01T11:33:37Z"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "categorie": "International",
+   "theme": "Conflits & diplomatie",
+   "titre": "Visite d'État de Kim Jong-un à Pékin pour resserrer les liens avec Xi Jinping",
+   "resume": "Le dirigeant nord-coréen Kim Jong-un est arrivé le 1er décembre à Pékin à bord de son train blindé pour une visite d'État en Chine. Reçu en grande pompe par le président chinois Xi Jinping, il s'agit de son premier déplacement officiel de ce type dans le pays depuis des décennies, visant à consolider l'alliance stratégique entre les deux nations.",
+   "pourquoi": "Cette visite illustre la volonté de Pékin et Pyongyang de resserrer leurs rangs et de peser sur l'échiquier géopolitique, notamment à l'approche de grands sommets internationaux et face aux pressions occidentales.",
+   "a_retenir": [
+    "Arrivée de Kim Jong-un à Pékin le 1er décembre 2026",
+    "Rencontre bilatérale avec le président chinois Xi Jinping"
+   ],
+   "notion": {
+    "terme": "Visite d'État",
+    "definition": "Visite officielle effectuée par un chef d'État dans un pays étranger à l'invitation de sonhomologue, marquant le plus haut degré de relations diplomatiques."
+   },
+   "nb_medias": 15,
+   "sources": [
+    {
+     "media": "Deutsche Welle",
+     "titre": "North Korea's Kim Jong Un meets China's Xi in Beijing",
+     "url": "https://www.dw.com/en/north-korea-s-kim-jong-un-meets-china-s-xi-in-beijing/a-80103010",
+     "langue": "en",
+     "publie": "2026-12-01T12:25:00Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Chine : Kim Jong-un à Pékin pour une visite d'État historique",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261201-chine-kim-jong-un-%C3%A0-p%C3%A9kin-pour-une-visite-d-%C3%A9tat-historique",
+     "langue": "fr",
+     "publie": "2026-12-01T14:29:35Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Chine : Xi Jinping reçoit le dirigeant nord-coréen Kim Jong Un",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261201-chine-xi-jinping-re%C3%A7oit-le-dirigeant-nord-cor%C3%A9en-kim-jong-un",
+     "langue": "fr",
+     "publie": "2026-12-01T10:22:39Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "La Chine sort le tapis rouge pour la première visite d'État du dirigeant nord-coréen Kim Jong-un",
+     "url": "https://www.rfi.fr/fr/asie-pacifique/20261201-la-chine-sort-le-tapis-rouge-pour-la-premi%C3%A8re-visite-d-%C3%A9tat-du-dirigeant-nord-cor%C3%A9en-kim-jong-un",
+     "langue": "fr",
+     "publie": "2026-12-01T12:20:36Z"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "categorie": "International",
+   "theme": "Économie",
+   "titre": "Audition tendue du PDG de Nvidia Jensen Huang devant le Congrès américain",
+   "resume": "Le patron de Nvidia, Jensen Huang, a été longuement auditionné à huis clos par des commissions de la Chambre des représentants américaine les 1er et 2 décembre. Il a dû s'expliquer sur le détournement présumé de puces électroniques vers la Chine et sur ses liens personnels avec une femme soupçonnée d'espionnage.",
+   "pourquoi": "L'affaire met en lumière les tensions géopolitiques autour des technologies de pointe et de l'intelligence artificielle, ainsi que les failles dans le contrôle des exportations stratégiques vers la Chine.",
+   "a_retenir": [
+    "Audition de près de douze heures le 1er décembre 2026",
+    "Jensen Huang a reconnu sous serment des détournements de puces vers la Chine"
+   ],
+   "notion": {
+    "terme": "Intelligence artificielle",
+    "definition": "Ensemble de techniques permettant à des machines d'imiter des capacités cognitives humaines, nécessitant des puces électroniques extrêmement puissantes."
+   },
+   "nb_medias": 13,
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "Scandale Nvidia : Jensen Huang a admis un détournement de puces vers la Chine",
+     "url": "https://www.france24.com/fr/%C3%A9co-tech/20261202-audition-jensen-huang-congres-patron-de-nvidia-juge-tres-naif-peu-transparent",
+     "langue": "fr",
+     "publie": "2026-12-02T03:46:13Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "\"Il a été très naïf\" : ce qu'il faut retenir de l'audition du PDG de Nvidia, Jensen Huang, devant le Congrès américain",
+     "url": "https://www.franceinfo.fr/internet/nvidia/il-a-ete-tres-naif-ce-qu-il-faut-retenir-de-l-audition-du-pdg-de-nvidia-jensen-huang-devant-le-congres-americain_8310798.html",
+     "langue": "fr",
+     "publie": "2026-12-02T15:18:38Z"
+    },
+    {
+     "media": "BBC News",
+     "titre": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+     "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+     "langue": "en",
+     "publie": "2026-12-01T14:47:42Z"
+    },
+    {
+     "media": "The New York Times",
+     "titre": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
+     "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
+     "langue": "en",
+     "publie": "2026-12-02T10:04:07Z"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "categorie": "International",
+   "theme": "Conflits & diplomatie",
+   "titre": "Vague de frappes russes massives en Ukraine : l'ambassade d'Allemagne touchée",
+   "resume": "Des frappes russes menées en pleine journée le 2 décembre à travers l'Ukraine ont causé la mort d'au moins 24 personnes, touchant notamment Kiev et Kharkiv. À Kiev, une attaque de drone a endommagé les locaux de l'ambassade d'Allemagne.",
+   "pourquoi": "Ces bombardements d'ampleur en journée confirment l'intensification des attaques ciblées contre les infrastructures et les zones urbaines ukrainiennes, tout en faisant planer le risque d'une extension du conflit sur le territoire de l'OTAN.",
+   "a_retenir": [
+    "Bilan d'au moins 24 morts le 2 décembre 2026",
+    "L'ambassade d'Allemagne endommagée à Kiev"
+   ],
+   "notion": {
+    "terme": "Frappe aérienne",
+    "definition": "Attaque militaire menée à l'aide de missiles, de bombes ou de drones lancés depuis des aéronefs ou le sol pour détruire des cibles stratégiques ou civiles."
+   },
+   "nb_medias": 12,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Ukraine: 24 morts dans des frappes russes, l'ambassade allemande endommagée à Kiev",
+     "url": "https://www.rfi.fr/fr/europe/20261202-ukraine-17-morts-dans-des-frappes-russes-l-ambassade-allemande-endommag%C3%A9e-%C3%A0-kiev",
+     "langue": "fr",
+     "publie": "2026-12-02T17:08:35Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Ukraine : au moins 17 personnes tuées dans des frappes russes, l'ambassade d'Allemagne endommagée",
+     "url": "https://www.france24.com/fr/europe/20261202-ukraine-17-personnes-tu%C3%A9es-dans-des-frappes-russes-l-ambassade-d-allemagne-endommag%C3%A9e",
+     "langue": "fr",
+     "publie": "2026-12-02T12:13:32Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "EN DIRECT, guerre en Ukraine : au moins 24 personnes tuées dans tout le pays dans des attaques russes, l’ambassade d’Allemagne à Kiev endommagée par un drone",
+     "url": "https://www.lemonde.fr/international/live/2026/12/02/en-direct-guerre-en-ukraine-l-ambassade-d-allemagne-a-kiev-endommagee-apres-une-attaque-de-drones-russes-au-moins-neuf-personnes-tuees-dans-la-capitale-ukrainienne_6816226_3210.html",
+     "langue": "fr",
+     "publie": "2026-12-02T17:52:38Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Ukraine: Drone strike sparks fire near German Embassy in Kyiv",
+     "url": "https://www.dw.com/en/ukraine-drone-strike-sparks-fire-near-german-embassy-in-kyiv/a-80116890",
+     "langue": "en",
+     "publie": "2026-12-02T15:14:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 5,
+   "categorie": "France",
+   "theme": "Justice",
+   "titre": "Le maire de Béziers Robert Ménard condamné à de l'inéligibilité pour un refus de mariage",
+   "resume": "Le tribunal correctionnel de Montpellier a condamné le maire de Béziers, Robert Ménard, le 1er décembre, à 10 000 euros d'amende et un an d'inéligibilité. L'édile était jugé pour avoir refusé de célébrer en 2023 le mariage d'une Française et d'un Algérien sous le coup d'une obligation de quitter le territoire français (OQTF).",
+   "pourquoi": "Cette affaire relance le débat politique et juridique sur les limites du pouvoir des maires en tant qu'officiers d'état civil et sur l'application des règles régissant le séjour des étrangers en situation irrégulière.",
+   "a_retenir": [
+    "Condamnation prononcée le 1er décembre 2026",
+    "Peine : 10 000 euros d'amende et un an d'inéligibilité (décision frappée d'appel)"
+   ],
+   "notion": {
+    "terme": "OQTF",
+    "definition": "Obligation de quitter le territoire français, mesure administrative qui enjoint à un étranger en situation irrégulière de regagner son pays d'origine."
+   },
+   "nb_medias": 6,
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Le maire de Béziers, Robert Ménard, condamné à 10 000 euros d'amende et un an d'inéligibilité pour avoir refusé de célébrer le mariage d'un étranger sous OQTF",
+     "url": "https://www.franceinfo.fr/faits-divers/justice-proces/le-maire-de-beziers-robert-menard-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-le-mariage-d-un-etranger-sous-obligation-de-quitter-le-territoire_8309523.html",
+     "langue": "fr",
+     "publie": "2026-12-01T14:25:17Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: le maire de Béziers Robert Ménard condamné pour avoir refusé de marier une personne sous OQTF",
+     "url": "https://www.rfi.fr/fr/france/20261201-france-le-maire-de-b%C3%A9ziers-robert-m%C3%A9nard-condamn%C3%A9-pour-avoir-refus%C3%A9-de-marier-une-personne-sous-oqtf",
+     "langue": "fr",
+     "publie": "2026-12-01T22:07:20Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Le maire de Béziers Robert Ménard condamné à 10.000 euros d’amende et un an d’inéligibilité pour avoir refusé de marier un Algérien sous OQTF",
+     "url": "https://www.lefigaro.fr/actualite-france/le-maire-de-beziers-robert-menard-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite-pour-avoir-refuse-de-marier-un-algerien-sous-oqtf-20261201",
+     "langue": "fr",
+     "publie": "2026-12-01T13:19:49Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "Robert Ménard condamné à 10 000 euros d’amende et un an d’inéligibilité pour avoir refusé de marier un Algérien sous OQTF",
+     "url": "https://www.liberation.fr/societe/police-justice/robert-menard-condamne-a-10-000-euros-damende-et-un-an-dineligibilite-pour-avoir-refuse-de-marier-un-algerien-sous-oqtf-20261201_EGWXFTN4I5AJ5CCOQYXEYXXYJU/",
+     "langue": "fr",
+     "publie": "2026-12-01T12:54:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 6,
+   "categorie": "France",
+   "theme": "Politique",
+   "titre": "La droite et le centre divisés sur l'organisation d'une primaire pour la présidentielle",
+   "resume": "Un dîner de travail organisé le 30 novembre au Sénat par Gérard Larcher, réunissant les candidats potentiels de la droite et du centre (Gabriel Attal, Édouard Philippe, Bruno Retailleau et David Lisnard), s'est soldé par un constat d'échec. Les participants ne sont pas parvenus à s'entendre sur un mécanisme de départage ou la mise en place d'une primaire.",
+   "pourquoi": "Ces divisions persistantes affaiblissent la position de la droite traditionnelle et du centre en vue de l'élection présidentielle de 2027, alors que les sondages montrent des dynamiques contrastées.",
+   "a_retenir": [
+    "Dîner organisé au Sénat le 30 novembre 2026",
+    "Absence d'accord sur une candidature unique ou une primaire"
+   ],
+   "notion": {
+    "terme": "Primaire",
+    "definition": "Scrutin organisé au sein d'un parti ou d'une coalition politique pour désigner un candidat unique à une élection majeure, comme la présidentielle."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Présidentielle 2027: l’impossible compromis entre les candidats de la droite et du centre",
+     "url": "https://www.rfi.fr/fr/france/20261201-pr%C3%A9sidentielle-2027-l-impossible-compromis-entre-les-candidats-de-la-droite-et-du-centre",
+     "langue": "fr",
+     "publie": "2026-12-01T16:53:57Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "\"A ce stade, les divergences demeurent\" : Gérard Larcher dresse un constat d'échec après le dîner qu'il a organisé entre les candidats du centre et de la droite à la présidentielle",
+     "url": "https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html",
+     "langue": "fr",
+     "publie": "2026-12-01T05:27:15Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Présidentielle 2027 : toujours pas d'accord sur une primaire de la droite et du centre après un dîner au Sénat",
+     "url": "https://www.franceinfo.fr/elections/presidentielle-2027-toujours-pas-d-accord-sur-une-primaire-de-la-droite-et-du-centre-apres-un-diner-au-senat_8308653.html",
+     "langue": "fr",
+     "publie": "2026-12-01T10:14:19Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Présidentielle 2027 : le dîner de la droite chez Gérard Larcher s'achève sur une impasse",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261201-pr%C3%A9sidentielle-2027-le-d%C3%AEner-de-la-droite-chez-g%C3%A9rard-larcher-s-ach%C3%A8ve-sur-une-impasse",
+     "langue": "fr",
+     "publie": "2026-12-01T10:35:43Z"
+    }
+   ]
+  },
+  {
+   "rang": 7,
+   "categorie": "International",
+   "theme": "Conflits & diplomatie",
+   "titre": "Indignation internationale après des attaques de colons contre des églises en Cisjordanie",
+   "resume": "Dans la nuit du 30 novembre au 1er décembre, des églises et des sites chrétiens ont été incendiés ou vandalisés en Cisjordanie occupée par des colons israéliens, arborant des tags de « guerre de religion ». Ces actes ont provoqué la colère de la communauté internationale, du pape Léon XIV et des diplomates américains.",
+   "pourquoi": "Ces violences aggravent les tensions religieuses et territoriales dans les territoires occupés, poussant l'armée israélienne à procéder au démantèlement de plusieurs avant-postes de colons en réponse.",
+   "a_retenir": [
+    "Attaques perpétrées dans la nuit du 30 novembre au 1er décembre 2026",
+    "Condonations unanimes du pape Léon XIV et des États-Unis"
+   ],
+   "notion": {
+    "terme": "Colonisation",
+    "definition": "Implantation de civils d'un État dans un territoire conquis ou occupé, jugée illégale au regard du droit international en Cisjordanie."
+   },
+   "nb_medias": 12,
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "\"Des actes de terrorisme\" : trois lieux de culte chrétiens de Cisjordanie occupée attaqués par des colons israéliens",
+     "url": "https://www.franceinfo.fr/monde/israel/des-actes-de-terreur-trois-lieux-de-culte-chretiens-de-cisjordanie-occupee-ont-ete-attaques-par-de-colons-israeliens_8309349.html",
+     "langue": "fr",
+     "publie": "2026-12-01T11:28:04Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Cisjordanie occupée: le pape Léon XIV dénonce des «attaques à caractère raciste» contre des églises",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20261202-cisjordanie-occup%C3%A9e-le-pape-l%C3%A9on-xiv-d%C3%A9nonce-des-attaques-%C3%A0-caract%C3%A8re-raciste-contre-des-%C3%A9glises",
+     "langue": "fr",
+     "publie": "2026-12-02T22:17:28Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Des églises attaquées par des colons israéliens en Cisjordanie",
+     "url": "https://www.franceinfo.fr/monde/palestine/des-eglises-attaquees-par-des-colons-israeliens-en-cisjordanie_8310057.html",
+     "langue": "fr",
+     "publie": "2026-12-01T21:00:02Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Pope Leo condemns 'racist' West Bank church attacks by Israeli settlers",
+     "url": "https://www.dw.com/en/pope-leo-condemns-racist-west-bank-church-attacks-by-israeli-settlers/a-80115416",
+     "langue": "en",
+     "publie": "2026-12-02T12:18:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 8,
+   "categorie": "International",
+   "theme": "Justice",
+   "titre": "L'ancien général syrien Bassam al-Hassan extradé du Liban et incarcéré en France",
+   "resume": "Recherché sous mandat d'arrêt international, l'ancien général syrien Bassam al-Hassan, conseiller de l'ex-président Bachar al-Assad, a été remis par les autorités libanaises à la justice française. Arrivé en France, il a été placé en rétention le 2 décembre pour son implication présumée dans des attaques chimiques en Syrie en 2013.",
+   "pourquoi": "Cette extradition marque une avancée judiciaire importante dans la lutte contre l'impunité des crimes de masse et l'utilisation d'armes chimiques prohibées lors du conflit syrien.",
+   "a_retenir": [
+    "Arrestation au Liban en novembre et remise à la France début décembre 2026",
+    "Poursuivi pour complicité de crimes contre l'humanité et de guerre"
+   ],
+   "notion": {
+    "terme": "Mandat d'arrêt international",
+    "definition": "Demande d'arrestation transmise par un pays à d'autres États via Interpol pour extrader un suspect recherché par la justice."
+   },
+   "nb_medias": 8,
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "Attaques chimiques en Syrie : le Liban va livrer à la France l'ex-général Bassam al-Hassan",
+     "url": "https://www.france24.com/fr/france/20261201-attaques-chimiques-syrie-liban-va-livrer-france-g%C3%A9n%C3%A9ral-bassam-al-hassan-ancien-conseiller-bachar-al-assad",
+     "langue": "fr",
+     "publie": "2026-12-01T21:02:32Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Syria general, Assad adviser extradited to France on war crime charges",
+     "url": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821",
+     "langue": "en",
+     "publie": "2026-12-02T20:23:00Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Syrie: un ancien général du régime Assad extradé vers la France depuis le Liban",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20261202-syrie-un-ancien-g%C3%A9n%C3%A9ral-du-r%C3%A9gime-assad-extrad%C3%A9-vers-la-france-depuis-le-liban",
+     "langue": "fr",
+     "publie": "2026-12-02T21:57:06Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "L'ex-général syrien Bassam al-Hassan, soupçonné de complicité de crimes contre l'humanité et de guerre, est arrivé en France et a été placé en rétention",
+     "url": "https://www.franceinfo.fr/monde/revolte-en-syrie/l-ex-general-syrien-bassam-al-hassan-soupconne-de-complicite-de-crimes-contre-l-humanite-et-de-guerre-est-arrive-en-france-et-a-ete-place-en-retention_8311794.html",
+     "langue": "fr",
+     "publie": "2026-12-02T22:56:54Z"
+    }
+   ]
+  },
+  {
+   "rang": 9,
+   "categorie": "International",
+   "theme": "Économie",
+   "titre": "Décès à 96 ans de Warren Buffett, l'« Oracle d'Omaha »",
+   "resume": "L'investisseur et philanthrope américain Warren Buffett est décédé paisiblement le 1er décembre à l'âge de 96 ans, a annoncé son entreprise Berkshire Hathaway. Surnommé l'« Oracle d'Omaha », il était considéré comme l'un des hommes les plus riches et les plus influents de la planète grâce à ses choix boursiers pragmatiques.",
+   "pourquoi": "Sa disparition tourne une page majeure de l'histoire du capitalisme moderne et de la finance mondiale, qu'il a marquée par sa vision de l'investissement à long terme.",
+   "a_retenir": [
+    "Décès annoncé le 1er décembre 2026 à l'âge de 96 ans",
+    "Ancien PDG de la holding Berkshire Hathaway"
+   ],
+   "notion": {
+    "terme": "Holding",
+    "definition": "Société financière qui détient des participations dans plusieurs autres entreprises afin d'en contrôler la gestion et d'en diversifier les activités."
+   },
+   "nb_medias": 13,
+   "sources": [
+    {
+     "media": "Le Figaro",
+     "titre": "Le milliardaire Warren Buffett, investisseur de légende, est mort à l’âge de 96 ans",
+     "url": "https://www.lefigaro.fr/flash-eco/l-investisseur-americain-warren-buffett-est-mort-a-l-age-de-96-ans-20261202",
+     "langue": "fr",
+     "publie": "2026-12-01T23:39:51Z"
+    },
+    {
+     "media": "The New York Times",
+     "titre": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+     "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
+     "langue": "en",
+     "publie": "2026-12-02T01:04:04Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Le milliardaire américain Warren Buffett, grand oracle de la finance, est mort",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261201-fortune-etats-unis-milliardaire-americain-warren-buffett-mort-berkshire-hathaway",
+     "langue": "fr",
+     "publie": "2026-12-01T23:25:26Z"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Warren Buffett, famed investor and philanthropist, dies aged 96",
+     "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
+     "langue": "en",
+     "publie": "2026-12-02T00:06:02Z"
+    }
+   ]
+  },
+  {
+   "rang": 10,
+   "categorie": "International",
+   "theme": "Culture",
+   "titre": "Disparition de l'acteur britannique Michael Caine à l'âge de 93 ans",
+   "resume": "L'acteur britannique Michael Caine est mort le 1er décembre à Londres à l'âge de 93 ans, selon une annonce de sa famille. Doublement oscarisé et figure majeure du cinéma mondial, il a joué dans plus d'une centaine de films au cours d'une carrière de plusieurs décennies.",
+   "pourquoi": "Il incarnait l'âge d'or du cinéma britannique et populaire, marquant durablement les cinéphiles par sa capacité à se réinventer dans des rôles dramatiques ou de composition.",
+   "a_retenir": [
+    "Décès le 1er décembre 2026 à Londres à l'âge de 93 ans",
+    "Lauréat de deux Oscars pour ses rôles au cinéma"
+   ],
+   "notion": {
+    "terme": "Oscar",
+    "definition": "Récompense cinématographique américaine décernée chaque année par l'Academy of Motion Picture Arts and Sciences."
+   },
+   "nb_medias": 11,
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "L'acteur britannique Michael Caine, \"géant\" du cinéma, est mort à 93 ans",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261202-l-acteur-britannique-michael-caine-g%C3%A9ant-du-cin%C3%A9ma-est-mort-%C3%A0-93-ans",
+     "langue": "fr",
+     "publie": "2026-12-02T09:18:05Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "L'acteur oscarisé Michael Caine, icône britannique du cinéma, est mort à 93 ans",
+     "url": "https://www.rfi.fr/fr/culture/20261201-l-acteur-britannique-oscaris%C3%A9-michael-caine-est-mort-%C3%A0-93-ans",
+     "langue": "fr",
+     "publie": "2026-12-01T17:23:44Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Michael Caine, icône oscarisée du cinéma britannique, est mort à l'âge de 93 ans",
+     "url": "https://www.france24.com/fr/culture/20261201-michael-caine-ic%C3%B4ne-oscaris%C3%A9e-cin%C3%A9ma-britannique-est-mort-93-ans",
+     "langue": "fr",
+     "publie": "2026-12-01T17:55:22Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Oscar winner Michael Caine dies aged 93",
+     "url": "https://www.dw.com/en/oscar-winner-michael-caine-dies-aged-93/a-80110632",
+     "langue": "en",
+     "publie": "2026-12-01T17:26:00Z"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,477 @@
+{
+ "version": 1,
+ "rubrique": "agri",
+ "date": "2026-12-03",
+ "titre": "Édition du jeudi 3 décembre 2026",
+ "jour": "jeudi",
+ "speciale": false,
+ "periode": {
+  "debut": "2026-12-01T04:00:00Z",
+  "fin": "2026-12-03T06:44:34Z",
+  "texte": "du mardi 1er décembre à 5 h au jeudi 3 décembre à 7 h"
+ },
+ "generee_le": "2026-12-03T06:44:34Z",
+ "mode": "ia",
+ "modele": "gemini-3.8-flash",
+ "accroche": "Entre blocages d'autoroutes en France pour exiger des prix rémunérateurs et récoltes céréalières records attendues en Australie, le monde agricole oscille entre tensions locales sur les revenus et pressions globales sur les marchés.",
+ "avertissement": null,
+ "stats": {
+  "articles": 336,
+  "medias": 24,
+  "envoyes_ia": 336
+ },
+ "infos": [
+  {
+   "rang": 1,
+   "categorie": "France",
+   "theme": "Politique agricole",
+   "titre": "Colère agricole : la Coordination rurale bloque l'autoroute A20 dans le Lot",
+   "resume": "Depuis le mardi 1er décembre 2026, des agriculteurs de la Coordination rurale bloquent l'autoroute A20 au niveau de Montfaucon, dans le Lot, à l'aide de leurs tracteurs. La préfecture a dû fermer cet axe stratégique reliant Toulouse à Brive dans les deux sens de circulation. Les manifestants protestent contre la faiblesse de leurs revenus, le manque de fourrage après la sécheresse et la flambée de leurs coûts d'exploitation. Ils entendent maintenir leur mouvement pour peser directement sur les négociations commerciales qui s'ouvrent avec la grande distribution.",
+   "pourquoi": "Les exploitants réclament des prix d'achat couvrant strictement leurs coûts de revient pour éviter les faillites dans les filières d'élevage. Cette action coup de poing illustre l'exaspération du monde rural face au risque de voir la grande distribution comprimer à nouveau leurs marges.",
+   "a_retenir": [
+    "Blocage de l'A20 à Montfaucon dans le Lot",
+    "Action menée par la Coordination rurale",
+    "Pression directe sur les négociations commerciales"
+   ],
+   "notion": {
+    "terme": "Prix rémunérateur",
+    "definition": "Niveau de prix payé au producteur agricole permettant de couvrir l'ensemble de ses charges d'exploitation et de lui assurer un revenu décent."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Des agriculteurs de la CR bloquent l'autoroute A20 dans le Lot",
+     "url": "https://www.terre-net.fr/manifestations/article/906869/manque-de-revenus-des-agriculteurs-de-la-cr-bloquent-l-autoroute-a20-dans-le-lot",
+     "langue": "fr",
+     "publie": "2026-12-02T12:11:00Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Des agriculteurs bloquent l'A20 pour peser sur les négociations commerciales",
+     "url": "https://www.franceinfo.fr/economie/crise/blocus-des-agriculteurs/des-agriculteurs-bloquent-l-a20-pour-peser-sur-les-negociations-commerciales_8311023.html",
+     "langue": "fr",
+     "publie": "2026-12-02T12:09:26Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "«Nous ne crèverons pas en silence !» : des agriculteurs de la Coordination rurale bloquent l’autoroute A20 dans le Lot",
+     "url": "https://www.liberation.fr/environnement/agriculture/nous-ne-creverons-pas-en-silence-des-agriculteurs-de-la-coordination-rurale-bloquent-lautoroute-a20-dans-le-lot-20261202_YHLYDGGMAFBJRM5LFY4JQ5OPVY/",
+     "langue": "fr",
+     "publie": "2026-12-02T13:03:57Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "L'autoroute A20, dans le Lot, est bloquée dans les deux sens par des agriculteurs de la Coordination rurale",
+     "url": "https://www.franceinfo.fr/economie/crise/blocus-des-agriculteurs/l-autoroute-a20-dans-le-lot-est-bloquee-dans-les-deux-sens-par-des-agriculteurs-de-la-coordination-rurale_8309610.html",
+     "langue": "fr",
+     "publie": "2026-12-01T14:12:24Z"
+    },
+    {
+     "media": "La Dépêche",
+     "titre": "\"On souhaiterait que ça serve d'exemple\" : seul syndicat à bloquer une autoroute en France, la Coordination Rurale du Lot défend son mode d'action",
+     "url": "https://www.ladepeche.fr/2026/12/02/on-souhaiterait-que-ca-serve-dexemple-seul-syndicat-a-bloquer-une-autoroute-en-france-la-coordination-rurale-du-lot-defend-son-mode-daction-13682828.php",
+     "langue": "fr",
+     "publie": "2026-12-02T16:59:02Z"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "categorie": "France",
+   "theme": "Lait",
+   "titre": "Accord Bel-APBO : le prix du lait conventionnel fixé à 510 euros",
+   "resume": "Le groupe fromager Bel et l'Association des producteurs de lait du bassin ouest (APBO) ont conclu le 1er décembre un accord prolongeant leur partenariat pour une durée de sept ans. Pour 2027, le prix moyen objectif du lait standard est revalorisé de 2 % pour atteindre 510 € pour 1 000 litres. Il s'établira à 575 € pour 1 000 litres pour les éleveurs engagés dans le cahier des charges spécifique MonBBLait, avec des volumes sous contrat en progression. Parallèlement, la FNPL a annoncé le même jour le lancement de la FNOPL pour fédérer les organisations de producteurs à l'échelle nationale.",
+   "pourquoi": "Cet accord pluriannuel offre une visibilité et une sécurité financière rares aux éleveurs engagés face à la volatilité des marchés laitiers. Il fait figure de référence de transparence contractuelle au moment où l'ensemble de la filière négocie ses tarifs avec la grande distribution.",
+   "a_retenir": [
+    "510 € pour 1 000 litres de lait conventionnel en 2027",
+    "575 € pour 1 000 litres sous le cahier des charges MonBBLait",
+    "Partenariat pluriannuel reconduit pour 7 ans entre Bel et l'APBO"
+   ],
+   "notion": {
+    "terme": "Organisation de producteurs (OP)",
+    "definition": "Regroupement d'agriculteurs habilité à négocier collectivement les volumes et les prix de vente auprès des industriels acheteurs afin de rééquilibrer le rapport de force."
+   },
+   "nb_medias": 4,
+   "sources": [
+    {
+     "media": "Réussir",
+     "titre": "Prix du lait 2027 et volume en hausse dans l’accord entre Bel et l’APBO",
+     "url": "https://www.reussir.fr/articles/prix-du-lait-2027-et-volume-en-hausse-dans-laccord-entre-bel-et-lapbo",
+     "langue": "fr",
+     "publie": "2026-12-02T09:00:00Z"
+    },
+    {
+     "media": "La France Agricole",
+     "titre": "Accord APBO-Bel : une revalorisation de 2 % du prix du lait",
+     "url": "https://www.lafranceagricole.fr/prix-du-lait/article/906841/accord-apbo-bel-une-revalorisation-de-2-du-prix-du-lait",
+     "langue": "fr",
+     "publie": "2026-12-01T15:49:00Z"
+    },
+    {
+     "media": "Web-agri",
+     "titre": "Bel et l’OP APBO, les bons élèves d’Egalim",
+     "url": "https://www.web-agri.fr/bel/article/906877/bel-et-l-op-apbo-les-bons-eleves-d-egalim",
+     "langue": "fr",
+     "publie": "2026-12-02T13:31:00Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "La FNPL lance la Fédération nationale des organisations de producteurs de lait (FNOPL)",
+     "url": "https://www.reussir.fr/articles/la-fnpl-lance-la-federation-nationale-des-organisations-de-producteurs-de-lait-fnopl",
+     "langue": "fr",
+     "publie": "2026-12-01T17:32:05Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "Prix du lait : les producteurs veulent peser sur les négociations de 2027",
+     "url": "https://www.reussir.fr/articles/prix-du-lait-les-producteurs-veulent-peser-sur-les-negociations-de-2027",
+     "langue": "fr",
+     "publie": "2026-12-01T03:00:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "categorie": "France",
+   "theme": "Vins & spiritueux",
+   "titre": "Viticulture en crise : distillation et arrachage annoncés au salon Vinitech",
+   "resume": "En visite au salon Vinitech-Sifel à Bordeaux, la ministre de l'Agriculture Annie Genevard a présenté de nouvelles mesures de soutien pour une filière vitivinicole plongée dans un marasme économique profond. Le gouvernement a confirmé le lancement d'une troisième vague de distillation de crise indemnisée à hauteur de 33 €/hl afin d'éponger les volumes invendus. L'État encourage également l'arrachage définitif de parcelles à un tarif de 4 000 €/ha et promet une garantie d'emprunt à 80 % pour les producteurs de cognac touchés par les tensions commerciales. La colère reste toutefois vive dans le Sud, où des vignerons ont bloqué l'autoroute A9 près de Montpellier.",
+   "pourquoi": "Confrontés à une baisse structurelle de la consommation et à des freins majeurs à l'exportation, les vignerons accumulent des stocks invendables qui font s'effondrer les cours. Les aides publiques visent à réduire de force le potentiel de production pour tenter de rétablir l'équilibre du marché.",
+   "a_retenir": [
+    "Distillation de crise indemnisée à 33 €/hl",
+    "Aide à l'arrachage définitif de 4 000 € par hectare",
+    "Opération escargot et blocage de l'A9 près de Montpellier"
+   ],
+   "notion": {
+    "terme": "Distillation de crise",
+    "definition": "Mesure d'urgence financée par des fonds publics consistant à transformer les excédents de vin non écoulés en alcool industriel ou bioéthanol afin d'assainir les stocks et soutenir les cours."
+   },
+   "nb_medias": 4,
+   "sources": [
+    {
+     "media": "Vitisphere",
+     "titre": "La ministre oublie-t-elle la filière vin ? \"Non, du tout !\" Annie Genevard défend son bilan, annonce une 3ème vague de distillation à 33 €/hl et appelle à arracher les vignes à 4 000 €/ha : \"il faut passer à l’acte\"",
+     "url": "https://www.vitisphere.com/actualite-107825-la-ministre-oublie-t-elle-la-filiere-vin-non-du-tout-annie-genevard-defend-son-bilan.html",
+     "langue": "fr",
+     "publie": "2026-12-01T04:00:00Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "À Vinitech, le soutien de l’État mais peu d’annonces pour la filière vin",
+     "url": "https://www.reussir.fr/articles/vinitech-le-soutien-de-letat-mais-peu-dannonces-pour-la-filiere-vin",
+     "langue": "fr",
+     "publie": "2026-12-01T14:31:13Z"
+    },
+    {
+     "media": "Sud Ouest",
+     "titre": "Salon Vinitech-Sifel : à Bordeaux, la ministre au réconfort d’une filière vitivinicole en plein « chaos »",
+     "url": "https://www.sudouest.fr/vin/salon-vinitech-sifel-a-bordeaux-la-ministre-au-reconfort-d-une-filiere-vitivinicole-en-plein-chaos-31740544.php",
+     "langue": "fr",
+     "publie": "2026-12-01T17:00:00Z"
+    },
+    {
+     "media": "Vitisphere",
+     "titre": "Poussée par Cognac, la France demande à Bruxelles de sortir de sa réserve de crise des aides à l’arrachage",
+     "url": "https://www.vitisphere.com/actualite-107829-poussee-par-cognac-la-france-demande-a-bruxelles-de-sortir-de-sa-reserve-de-crise-des-aides-a-larrachage.html",
+     "langue": "fr",
+     "publie": "2026-12-01T12:09:00Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "L'autoroute A9 est coupée près de Montpellier après une opération escargot de viticulteurs",
+     "url": "https://www.franceinfo.fr/economie/crise/blocus-des-agriculteurs/l-autoroute-a9-est-coupee-pres-de-montpellier-apres-une-operation-escargot-de-viticulteurs_8311209.html",
+     "langue": "fr",
+     "publie": "2026-12-02T14:47:25Z"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "categorie": "France",
+   "theme": "Sucre, café & cacao",
+   "titre": "Betterave sucrière : marge nette négative record pour la campagne 2026",
+   "resume": "La Confédération générale des planteurs de betteraves (CGB) dresse un bilan particulièrement alarmant de la campagne betteravière de l'année 2026 en France. Entre les canicules estivales, les attaques de jaunisse virale et la prolifération de maladies fongiques, la marge moyenne des producteurs plonge à un niveau négatif de -832 €/ha. Les dégâts aux champs sont d'une ampleur exceptionnelle, avec près de 15 000 hectares qui n'ont même pas pu être récoltés par les agriculteurs. La filière, fragilisée sur le plan agronomique comme financier, aborde les semis de 2027 avec une forte inquiétude.",
+   "pourquoi": "Les planteurs essuient de lourdes pertes nettes en raison de charges d'exploitation élevées et de rendements effondrés. Cette débâcle financière risque de détourner les agriculteurs de la culture de la betterave, menaçant à terme l'approvisionnement des usines sucrières françaises.",
+   "a_retenir": [
+    "Marge nette moyenne négative de -832 € par hectare en 2026",
+    "15 000 hectares de betteraves abandonnés et non récoltés",
+    "Pertes massives causées par la jaunisse et les canicules"
+   ],
+   "notion": {
+    "terme": "Marge nette",
+    "definition": "Solde financier obtenu en déduisant la totalité des charges opérationnelles et fixes (intrants, matériel, main-d'œuvre) du produit brut dégagé par une récolte."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "Réussir",
+     "titre": "Betterave sucrière : une marge moyenne négative de 832 €/ha et 15 000 hectares non récoltés en 2026",
+     "url": "https://www.reussir.fr/articles/betterave-sucriere-une-marge-moyenne-negative-de-832-eurha-et-15-000-hectares-non-recoltes",
+     "langue": "fr",
+     "publie": "2026-12-02T10:46:13Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Rendement, revenu... Après la catastrophe de l’été, les betteraviers misent sur 2027",
+     "url": "https://www.terre-net.fr/betterave/article/906842/rendement-revenu-apres-la-catastrophe-de-l-ete-les-betteraviers-misent-sur-2027",
+     "langue": "fr",
+     "publie": "2026-12-01T16:43:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 5,
+   "categorie": "France",
+   "theme": "Politique agricole",
+   "titre": "Un rapport parlementaire préconise de revoir la fiscalité agricole",
+   "resume": "Les députés Dominique Potier et Pascal Lecamp ont publié le 1er décembre leur rapport de mission remis au gouvernement sur les dépenses et allègements fiscaux accordés à l'agriculture. Les parlementaires soulignent que ces dispositifs coûtent très cher aux finances publiques pour des résultats jugés très mitigés en matière d'installation ou de transition écologique. Ils préconisent notamment une révision de la fiscalité sur le gazole non routier (GNR) ainsi qu'un durcissement des conditions d'application du pacte Dutreil lors des successions. Le rapport recommande de réorienter les aides publiques vers des incitations ciblées favorisant la durabilité des exploitations.",
+   "pourquoi": "En pleine recherche d'économies budgétaires, ces propositions ouvrent un débat très sensible sur la suppression d'avantages fiscaux historiques dont bénéficient les agriculteurs. Les syndicats craignent une hausse mécanique des charges pesant sur les exploitations déjà fragilisées.",
+   "a_retenir": [
+    "Rapport remis par les députés Dominique Potier et Pascal Lecamp",
+    "Mise en cause du coût et de l'efficacité des niches fiscales agricoles",
+    "Propositions de réformes sur le GNR et le pacte Dutreil"
+   ],
+   "notion": {
+    "terme": "Pacte Dutreil",
+    "definition": "Mécanisme fiscal français accordant une exonération de droits de succession de 75 % sur la valeur des entreprises et exploitations agricoles transmises, en contrepartie d'un engagement de conservation des biens."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "Réussir",
+     "titre": "Hausse des taxes sur le GNR, remise en cause du pacte Dutreil : que propose la mission gouvernementale sur la fiscalité agricole ?",
+     "url": "https://www.reussir.fr/articles/hausse-des-taxes-sur-le-gnr-remise-en-cause-du-pacte-dutreil-que-propose-la-mission",
+     "langue": "fr",
+     "publie": "2026-12-01T16:29:34Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Des pistes pour réformer une fiscalité agricole aujourd’hui trop peu efficace",
+     "url": "https://www.terre-net.fr/fiscalite/article/906849/des-pistes-pour-reformer-une-fiscalite-agricole-aujourd-hui-trop-peu-efficace",
+     "langue": "fr",
+     "publie": "2026-12-02T08:49:00Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Les dépenses fiscales pour l’agriculture doivent être mieux orientées, estime un rapport remis au premier ministre",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/02/les-depenses-fiscales-pour-l-agriculture-doivent-etre-mieux-orientees-estime-un-rapport-remis-au-premier-ministre_6817588_3234.html",
+     "langue": "fr",
+     "publie": "2026-12-02T17:10:45Z"
+    }
+   ]
+  },
+  {
+   "rang": 6,
+   "categorie": "International",
+   "theme": "Céréales & oléagineux",
+   "titre": "L'Australie révise en nette hausse ses prévisions de récoltes céréalières",
+   "resume": "Selon le dernier rapport d'ABARES publié début décembre, l'Australie se dirige vers la troisième plus grande récolte de cultures d'hiver de son histoire pour la campagne 2026-2027. L'amélioration rapide de la météo et l'arrêt des pluies excessives permettent une nette accélération des moissons dans le sud et l'est du pays. En Australie-Occidentale, les producteurs ont battu des records en livrant 3,8 millions de tonnes de grains en une seule semaine au groupe coopératif CBH, portant le cumul à 13,2 millions de tonnes. Cette perspective d'une récolte très généreuse de canola pèse d'ores et déjà sur les cours européens du colza.",
+   "pourquoi": "L'afflux massif de céréales et de graines oléagineuses australiennes sur le marché international renforce l'offre mondiale au moment où les exportations en mer Noire restent perturbées. Cette abondance limite le potentiel de hausse des cours mondiaux du blé et du colza.",
+   "a_retenir": [
+    "Troisième récolte hivernale la plus abondante de l'histoire australienne",
+    "3,8 millions de tonnes de grains livrées en 7 jours à CBH",
+    "Pression à la baisse sur les cours du colza et du canola"
+   ],
+   "notion": {
+    "terme": "ABARES",
+    "definition": "Bureau australien de l'économie et des sciences agricoles et des ressources, organisme public officiel chargé des prévisions de récoltes et des statistiques agricoles en Australie."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "World Grain",
+     "titre": "Strong yields boost Australia’s winter crop outlook",
+     "url": "https://www.world-grain.com/articles/23509-strong-yields-boost-australias-winter-crop-outlook",
+     "langue": "en",
+     "publie": "2026-12-01T14:08:39Z"
+    },
+    {
+     "media": "Grain Central",
+     "titre": "WA growers deliver 3.8Mt in a week to CBH sites",
+     "url": "https://www.graincentral.com/news/wa-growers-deliver-3-8mt-in-a-week-to-cbh-sites/",
+     "langue": "en",
+     "publie": "2026-12-01T10:21:13Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Les récoltes argentines et australiennes profitent de l’arrêt de pluies",
+     "url": "https://www.terre-net.fr/partenaire-lemarketlive/article/906861/les-recoltes-argentines-et-australiennes-profitent-de-l-arret-de-pluies",
+     "langue": "fr",
+     "publie": "2026-12-02T15:00:00Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Le colza Euronext glisse sous les 535 €/t",
+     "url": "https://www.terre-net.fr/prix-des-oleagineux/article/906832/le-colza-euronext-glisse-sous-les-535-t",
+     "langue": "fr",
+     "publie": "2026-12-01T13:00:00Z"
+    },
+    {
+     "media": "Grain Central",
+     "titre": "ABARES lifts summer-crop forecast 800,000t to 4.2Mt",
+     "url": "https://www.graincentral.com/news/abares-lifts-summer-crop-forecast-800000t-to-4-2mt/",
+     "langue": "en",
+     "publie": "2026-12-03T03:00:56Z"
+    }
+   ]
+  },
+  {
+   "rang": 7,
+   "categorie": "International",
+   "theme": "Lait",
+   "titre": "Produits laitiers mondiaux : l'indice Global Dairy Trade cède 3,6 %",
+   "resume": "L'indice de prix de la plateforme d'enchères bimensuelle Global Dairy Trade (GDT) a reculé de 3,6 % lors de son adjudication du mardi 1er décembre 2026. Cette baisse marque un coup d'arrêt notable pour le marché mondial en constituant la première diminution observée sur cet indicateur depuis le mois de septembre. Le prix moyen des transactions s'établit à 3 690 € la tonne métrique, contre 3 797 € la tonne lors de la précédente session deux semaines auparavant. La quasi-totalité des commodités proposées à l'échange, poudres de lait comme matières grasses, a contribué à ce repli.",
+   "pourquoi": "La place d'enchères néo-zélandaise donne le tempo des valorisations internationales des produits laitiers de base. Ce reflux signale une temporisation de la demande chez les grands importateurs, ce qui pourrait freiner la réévaluation du prix du lait payé aux éleveurs au niveau mondial.",
+   "a_retenir": [
+    "Recul de 3,6 % de l'indice de référence Global Dairy Trade",
+    "Prix moyen mondial à 3 690 €/t contre 3 797 €/t",
+    "Premier fléchissement de l'indice laitier depuis septembre"
+   ],
+   "notion": {
+    "terme": "Global Dairy Trade (GDT)",
+    "definition": "Plateforme néo-zélandaise de vente aux enchères de produits laitiers industriels servant de thermomètre boursier mondial pour fixer les cours du beurre et des poudres de lait."
+   },
+   "nb_medias": 1,
+   "sources": [
+    {
+     "media": "Agriland",
+     "titre": "GDT index drops by 3.6% for first decrease since September",
+     "url": "https://www.agriland.ie/farming-news/gdt-index-drops-by-3-6-for-first-decrease-since-september/",
+     "langue": "en",
+     "publie": "2026-12-01T15:15:00Z"
+    },
+    {
+     "media": "Agriland",
+     "titre": "November Ornua PPI and indicative price see slight decrease",
+     "url": "https://www.agriland.ie/farming-news/november-ornua-ppi-and-indicative-price-see-slight-decrease/",
+     "langue": "en",
+     "publie": "2026-12-02T14:29:32Z"
+    }
+   ]
+  },
+  {
+   "rang": 8,
+   "categorie": "International",
+   "theme": "Commerce international",
+   "titre": "Soja et RDUE : le Mercosur pointe les surcoûts de la traçabilité",
+   "resume": "À l'approche de la date d'application du règlement européen contre la déforestation importée (RDUE), fixée au 1er janvier 2027, les pays du Mercosur indiquent être prêts sur le plan logistique pour approvisionner le continent en soja garanti sans déforestation. Toutefois, les filières sud-américaines avertissent que les exigences poussées de géolocalisation et de conformité administrative vont considérablement renchérir le coût de la tonne de soja expédiée vers l'Europe. Parallèlement, des observateurs du commerce international alertent sur le risque d'exclusion économique des petits producteurs agricoles qui manquent de moyens pour faire auditer leurs parcelles.",
+   "pourquoi": "L'Union européenne veut éliminer la déforestation de ses importations, mais les dépenses de traçabilité risquent d'alourdir le prix des matières premières importées. Les fabricants d'aliments et les éleveurs européens pourraient ainsi voir le coût de leurs rations animales s'élever.",
+   "a_retenir": [
+    "Entrée en application du règlement déforestation (RDUE) au 1er janvier 2027",
+    "Le Mercosur opérationnel mais alerte sur des surcoûts importants",
+    "Risque d'exclusion des petits producteurs familiaux des filières d'exportation"
+   ],
+   "notion": {
+    "terme": "RDUE (Règlement déforestation de l'UE)",
+    "definition": "Législation européenne interdisant l'accès au marché de l'UE pour plusieurs matières premières (soja, bœuf, huile de palme, cacao, café, bois) si elles proviennent de terres déboisées après le 31 décembre 2020."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "Réussir",
+     "titre": "Soja non déforestant : les pays du Mercosur se disent prêts, mais la traçabilité fait grimper les coûts",
+     "url": "https://www.reussir.fr/articles/soja-non-deforestant-les-pays-du-mercosur-se-disent-prets-mais-la-tracabilite-fait-grimper",
+     "langue": "fr",
+     "publie": "2026-12-02T11:25:12Z"
+    },
+    {
+     "media": "FoodNavigator",
+     "titre": "Will the EUDR block smallholder farms from Europe?",
+     "url": "https://www.foodnavigator.com/Article/2026/12/02/will-the-eudr-block-smallholder-farms-from-europe/",
+     "langue": "en",
+     "publie": "2026-12-02T06:51:15Z"
+    }
+   ]
+  },
+  {
+   "rang": 9,
+   "categorie": "International",
+   "theme": "Sécurité alimentaire",
+   "titre": "La FAO publie son bilan sur les vulnérabilités de l'alimentation mondiale",
+   "resume": "L'Organisation des Nations unies pour l'alimentation et l'agriculture (FAO) a présenté le 1er décembre un rapport dressant le bilan de vingt-cinq années d'évolution des systèmes agroalimentaires mondiaux. L'institution note que la production agricole a fortement augmenté sur le quart de siècle écoulé, réduisant l'insécurité alimentaire aiguë globale. Néanmoins, l'allongement extrême des chaînes d'approvisionnement et leur dépendance au commerce lointain ont créé de nouvelles vulnérabilités face aux crises climatiques et géopolitiques. La FAO presse les États d'adapter leurs politiques publiques pour rendre les régimes nutritifs et diversifiés accessibles au plus grand nombre.",
+   "pourquoi": "Une production globale abondante ne garantit pas la stabilité des approvisionnements locaux en cas de conflit ou de choc climatique. Les pays les plus pauvres ou fortement dépendants des importations demeurent exposés aux ruptures logistiques et à la malnutrition.",
+   "a_retenir": [
+    "Rapport de la FAO tirant les leçons de 25 ans d'évolution agroalimentaire",
+    "Production en hausse mais vulnérabilités accrues par les chaînes longues",
+    "Appel urgent à réorienter les soutiens publics vers une alimentation saine"
+   ],
+   "notion": {
+    "terme": "Système agroalimentaire",
+    "definition": "Réseau complexe réunissant l'ensemble des acteurs, processus et infrastructures participant à la production, la transformation, l'acheminement et la consommation des denrées alimentaires."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "FAO",
+     "titre": "FAO report calls for policy shift in agriculture systems to support healthy diets",
+     "url": "https://www.fao.org/newsroom/detail/fao-report-calls-for-policy-shift-in-agriculture-systems-to-support-healthy-diets/en",
+     "langue": "en",
+     "publie": "2026-12-01T12:00:00Z"
+    },
+    {
+     "media": "Agriland",
+     "titre": "Does agri policy need to change to support healthy diets?",
+     "url": "https://www.agriland.ie/farming-news/does-agri-policy-need-to-change-to-support-healthy-diets/",
+     "langue": "en",
+     "publie": "2026-12-01T13:45:00Z"
+    },
+    {
+     "media": "FAO",
+     "titre": "More food, longer supply chains and new vulnerabilities have reshaped global agrifood systems",
+     "url": "https://www.fao.org/newsroom/detail/more-food-longer-supply-chains-and-new-vulnerabilities-have-reshaped-global-agrifood-systems/en",
+     "langue": "en",
+     "publie": "2026-12-02T12:00:00Z"
+    },
+    {
+     "media": "ONU Info",
+     "titre": "Agroalimentaire : 25 ans de progrès, mais la faim persiste",
+     "url": "https://news.un.org/feed/view/fr/story/2026/12/1159935",
+     "langue": "fr",
+     "publie": "2026-12-02T12:00:00Z"
+    },
+    {
+     "media": "ONU Info",
+     "titre": "Corne de l’Afrique : Guterres alerte sur un risque de famine imminent",
+     "url": "https://news.un.org/feed/view/fr/story/2026/12/1159938",
+     "langue": "fr",
+     "publie": "2026-12-02T12:00:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 10,
+   "categorie": "International",
+   "theme": "Commerce international",
+   "titre": "Droits de douane américains : vives craintes pour le soja et le lait",
+   "resume": "L'imposition par les États-Unis de nouveaux droits de douane visant quatorze partenaires commerciaux internationaux suscite une profonde inquiétude chez les producteurs agricoles américains. Les associations professionnelles du soja et du secteur laitier alertent sur le risque imminent de mesures de représailles tarifaires directes sur leurs ventes à l'exportation. Si des pourparlers bilatéraux se poursuivent entre Washington et Pékin pour tenter de désamorcer les tensions sur certains produits, l'incertitude pèse lourdement sur les flux maritimes au départ des ports américains.",
+   "pourquoi": "L'agriculture sert régulièrement de cible privilégiée lors des guerres commerciales, les pays taxés surtaxant en retour les denrées alimentaires américaines. Ces barrières peuvent entraîner une chute brutale des prix payés aux agriculteurs aux États-Unis et profiter à des pays concurrents comme le Brésil.",
+   "a_retenir": [
+    "Nouveaux tarifs douaniers américains appliqués à 14 partenaires commerciaux",
+    "Menaces de représailles directes sur le soja et les produits laitiers des États-Unis",
+    "Crainte d'une perte durable de débouchés au profit des concurrents sud-américains"
+   ],
+   "notion": {
+    "terme": "Représailles tarifaires",
+    "definition": "Mesures de rétorsion par lesquelles un pays applique des droits de douane ciblés sur les exportations d'un partenaire en réponse à des taxes douanières jugées pénalisantes."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "Farm Progress",
+     "titre": "New tariffs on 14 trading partners raise concerns for farm exports",
+     "url": "https://www.farmprogress.com/tv-and-radio/new-tariffs-on-14-trading-partners-raise-concerns-for-farm-exports",
+     "langue": "en",
+     "publie": "2026-12-01T13:02:04Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Les céréales plient à Chicago face à une activité portuaire décevante",
+     "url": "https://www.terre-net.fr/prix-des-cereales/article/906802/les-cereales-plient-a-chicago-face-a-une-activite-portuaire-decevante",
+     "langue": "fr",
+     "publie": "2026-12-01T08:00:00Z"
+    }
+   ]
+  }
+ ]
+}
