@@ -1,0 +1,295 @@
+{
+ "version": 1,
+ "rubrique": "agri",
+ "date": "2026-12-08",
+ "titre": "Édition du mardi 8 décembre 2026",
+ "jour": "mardi",
+ "speciale": false,
+ "periode": {
+  "debut": "2026-12-03T04:00:00Z",
+  "fin": "2026-12-08T05:24:51Z",
+  "texte": "du jeudi 3 décembre à 5 h au mardi 8 décembre à 6 h"
+ },
+ "generee_le": "2026-12-08T05:24:51Z",
+ "mode": "simple",
+ "modele": null,
+ "accroche": "Les sujets les plus repris par les médias pendant la période, sélectionnés automatiquement.",
+ "avertissement": "L'IA n'a pas pu rédiger cette édition (aucun modèle Gemini gratuit n'a répondu (gemini-3.8-flash : HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. ; gemini-3.5-flash-lite : HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. ; gemini-)).",
+ "stats": {
+  "articles": 494,
+  "medias": 26,
+  "envoyes_ia": 0
+ },
+ "infos": [
+  {
+   "categorie": "France",
+   "theme": "",
+   "titre": "Lactalis acte une hausse du prix du lait en 2027 sur une partie des volumes",
+   "resume": "Lactalis et les organisations de producteurs se sont entendus sur une augmentation de 14,3 €/1 000 l sur le prix du lait dédié aux produits de grande consommation en 2027.",
+   "pourquoi": "",
+   "a_retenir": [],
+   "notion": null,
+   "nb_medias": 5,
+   "sources": [
+    {
+     "media": "La France Agricole",
+     "titre": "Lactalis acte une hausse du prix du lait en 2027 sur une partie des volumes",
+     "url": "https://www.lafranceagricole.fr/lactalis/article/907006/lactalis-acte-une-hausse-du-prix-du-lait-en-2027-sur-une-partie-des-volumes",
+     "langue": "fr",
+     "publie": "2026-12-04T11:33:00Z"
+    },
+    {
+     "media": "Web-agri",
+     "titre": "Lactalis acte une hausse du prix du lait dédié aux Produits de grande consommation",
+     "url": "https://www.web-agri.fr/lactalis/article/907037/lactalis-acte-une-hausse-du-prix-d-une-partie-du-lait-achete-aux-eleveurs",
+     "langue": "fr",
+     "publie": "2026-12-05T07:30:00Z"
+    },
+    {
+     "media": "Sud Ouest",
+     "titre": "Lactalis acte une hausse du prix d’une partie du lait acheté aux éleveurs",
+     "url": "https://www.sudouest.fr/economie/alimentation/lactalis-acte-une-hausse-du-prix-d-une-partie-du-lait-achete-aux-eleveurs-31792735.php",
+     "langue": "fr",
+     "publie": "2026-12-05T07:10:01Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Lactalis acte une hausse du prix d'une partie du lait acheté aux éleveurs à partir de mars 2027",
+     "url": "https://www.lefigaro.fr/conjoncture/lactalis-acte-une-hausse-du-prix-d-une-partie-du-lait-achete-aux-eleveurs-20261205",
+     "langue": "fr",
+     "publie": "2026-12-05T10:29:08Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Le groupe Lactalis revalorise une partie du prix du lait payé aux éleveurs français à partir du 1er mars 2027",
+     "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/le-groupe-lactalis-revalorise-une-partie-du-prix-du-lait-paye-aux-eleveurs-francais-a-partir-du-1er-mars-2027_8315334.html",
+     "langue": "fr",
+     "publie": "2026-12-04T19:37:28Z"
+    }
+   ],
+   "rang": 1
+  },
+  {
+   "categorie": "France",
+   "theme": "",
+   "titre": "Le Sénat tente de nouveau de supprimer l'Agence Bio",
+   "resume": "Les sénateurs ont adopté vendredi soir un amendement visant à supprimer le budget de fonctionnement 2027 de l'Agence Bio malgré l'avis défavorable du gouvernement et la polémique qu'avait entraîné leur première tentative de supprimer cette agence dans le cadre du budget 2025.",
+   "pourquoi": "",
+   "a_retenir": [],
+   "notion": null,
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Le Sénat tente de nouveau de supprimer l'Agence Bio",
+     "url": "https://www.terre-net.fr/senat/article/907036/le-senat-tente-de-nouveau-de-supprimer-l-agence-bio",
+     "langue": "fr",
+     "publie": "2026-12-05T07:30:00Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "Bio : comment le Sénat tente une nouvelle fois de supprimer l’Agence bio",
+     "url": "https://www.reussir.fr/articles/bio-comment-le-senat-tente-une-nouvelle-fois-de-supprimer-lagence-bio",
+     "langue": "fr",
+     "publie": "2026-12-07T10:26:43Z"
+    },
+    {
+     "media": "Sud Ouest",
+     "titre": "Budget 2027 : le Sénat tente de nouveau de supprimer l’Agence Bio",
+     "url": "https://www.sudouest.fr/economie/agriculture/budget-2027-le-senat-tente-de-nouveau-de-supprimer-l-agence-bio-31793868.php",
+     "langue": "fr",
+     "publie": "2026-12-05T10:11:57Z"
+    }
+   ],
+   "rang": 2
+  },
+  {
+   "categorie": "France",
+   "theme": "",
+   "titre": "La Coordination rurale lève le blocage de l'autoroute A20 dans le Lot",
+   "resume": "Les agriculteurs de la Coordination rurale (CR), 2e syndicat agricole français, ont levé jeudi en fin de journée le barrage qu'ils avaient dressé 48 heures plus tôt sur l'A20, axe autoroutier entre Paris et Toulouse.",
+   "pourquoi": "",
+   "a_retenir": [],
+   "notion": null,
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "La Coordination rurale lève le blocage de l'autoroute A20 dans le Lot",
+     "url": "https://www.terre-net.fr/manifestations/article/906985/la-coordination-rurale-leve-le-blocage-de-l-autoroute-a20-dans-le-lot-",
+     "langue": "fr",
+     "publie": "2026-12-04T08:17:00Z"
+    },
+    {
+     "media": "Sud Ouest",
+     "titre": "Colère des agriculteurs : la CR lève le blocage de l’autoroute A20 dans le Lot",
+     "url": "https://www.sudouest.fr/economie/agriculture/colere-des-agriculteurs/colere-des-agriculteurs-la-cr-leve-le-blocage-de-l-autoroute-a20-dans-le-lot-31776257.php",
+     "langue": "fr",
+     "publie": "2026-12-03T21:57:36Z"
+    },
+    {
+     "media": "La Dépêche",
+     "titre": "\"On ne veut pas perdre le lien et le dialogue\" : la Coordination rurale du Lot s'apprête à lever le blocage de l'autoroute A20 dans les heures qui viennent",
+     "url": "https://www.ladepeche.fr/2026/12/03/il-y-a-eu-enormement-de-pressions-la-coordination-rurale-du-lot-sapprete-a-lever-le-blocage-de-lautoroute-a20-dans-les-heures-qui-viennent-13684549.php",
+     "langue": "fr",
+     "publie": "2026-12-03T14:31:59Z"
+    }
+   ],
+   "rang": 3
+  },
+  {
+   "categorie": "France",
+   "theme": "",
+   "titre": "Le colza Euronext perd plus de 6 €/t",
+   "resume": "Les prix du colza reculent lourdement au sein d’un complexe oléagineux mal orienté, malgré une récolte canadienne révisée à la baisse.",
+   "pourquoi": "",
+   "a_retenir": [],
+   "notion": null,
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Le colza Euronext perd plus de 6 €/t",
+     "url": "https://www.terre-net.fr/prix-des-oleagineux/article/907066/le-colza-euronext-perd-plus-de-6-t",
+     "langue": "fr",
+     "publie": "2026-12-07T13:00:00Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "Marché des oléagineux du 4 décembre 2026 : Séance de baisse pour les oléagineux dans le monde",
+     "url": "https://www.reussir.fr/articles/marche-des-oleagineux-du-4-decembre-2026-seance-de-baisse-pour-les-oleagineux-dans-le",
+     "langue": "fr",
+     "publie": "2026-12-07T07:34:03Z"
+    }
+   ],
+   "rang": 4
+  },
+  {
+   "categorie": "France",
+   "theme": "",
+   "titre": "Le Sénat s'oppose frontalement au gouvernement sur la baisse des contrats photovoltaïques S06 et S10",
+   "resume": "Le soutien au photovoltaïque va-t-il devenir un sujet budgétaire ? Les sénateurs se sont fermement opposés dimanche au gouvernement qui souhaite renégocier à la baisse des contrats anciens pour soutenir le secteur, jugés aujourd'hui excessivement rémunérateurs par l'exécutif.",
+   "pourquoi": "",
+   "a_retenir": [],
+   "notion": null,
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Le Sénat s'oppose frontalement au gouvernement sur la baisse des contrats photovoltaïques S06 et S10",
+     "url": "https://www.terre-net.fr/energies-renouvelables/article/907043/le-senat-s-oppose-frontalement-au-gouvernement-sur-la-baisse-des-contrats-photov",
+     "langue": "fr",
+     "publie": "2026-12-06T22:00:00Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "Photovoltaïques : le Sénat s’oppose, à l’unanimité, au projet gouvernemental de résiliation des contrats S06 et S10",
+     "url": "https://www.reussir.fr/articles/photovoltaiques-le-senat-soppose-lunanimite-au-projet-gouvernemental-de-resiliation-des",
+     "langue": "fr",
+     "publie": "2026-12-07T09:28:59Z"
+    }
+   ],
+   "rang": 5
+  },
+  {
+   "categorie": "International",
+   "theme": "",
+   "titre": "Le blé Euronext retrouve les 240 €/t",
+   "resume": "Les prix du blé rebondissent sous l’impulsion d’une demande dynamique. La révision à la hausse de la récolte argentine ralentit cependant le mouvement.",
+   "pourquoi": "",
+   "a_retenir": [],
+   "notion": null,
+   "nb_medias": 1,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Le blé Euronext retrouve les 240 €/t",
+     "url": "https://www.terre-net.fr/prix-des-cereales/article/907016/le-ble-euronext-retrouve-les-240-t",
+     "langue": "fr",
+     "publie": "2026-12-04T13:00:00Z"
+    }
+   ],
+   "rang": 6
+  },
+  {
+   "categorie": "International",
+   "theme": "",
+   "titre": "Les prix des céréales soutenus par le Pakistan et les blocages en mer Noire",
+   "resume": "Un gros appel d’offres du Pakistan pour du blé est venu soutenir les cours des céréales en Europe, alors que depuis des mois la Russie et l’Ukraine peinent à exporter. Ceux du soja américain bénéficient d’une reprise des achats chinois.",
+   "pourquoi": "",
+   "a_retenir": [],
+   "notion": null,
+   "nb_medias": 1,
+   "sources": [
+    {
+     "media": "La France Agricole",
+     "titre": "Les prix des céréales soutenus par le Pakistan et les blocages en mer Noire",
+     "url": "https://www.lafranceagricole.fr/conjoncture-cultures/article/906905/les-prix-des-cereales-soutenus-par-le-pakistan-et-les-blocages-en-mer-noire",
+     "langue": "fr",
+     "publie": "2026-12-03T06:33:00Z"
+    }
+   ],
+   "rang": 7
+  },
+  {
+   "categorie": "International",
+   "theme": "",
+   "titre": "Amazone renouvelle sa gamme de herses rotatives",
+   "resume": "Baptisée KE 03 Rotamix, cette gamme s’étend de 2,50 m à 6 m pour des tracteurs de 65 à 400 chevaux. Elle se couple notamment aux semoirs du constructeur allemand (Cataya, Precea, D9…) mais aussi d’autres fabricants.",
+   "pourquoi": "",
+   "a_retenir": [],
+   "notion": null,
+   "nb_medias": 1,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Amazone renouvelle sa gamme de herses rotatives",
+     "url": "https://www.terre-net.fr/amazone/article/906898/amazone-renouvelle-sa-gamme-de-herses-rotatives",
+     "langue": "fr",
+     "publie": "2026-12-03T06:43:00Z"
+    }
+   ],
+   "rang": 8
+  },
+  {
+   "categorie": "International",
+   "theme": "",
+   "titre": "Porc : les exportations espagnoles hors UE reculent de 16 %",
+   "resume": "Malgré un recul marqué de ses exportations vers les pays tiers, l'Espagne conserve une forte présence à l'international. Le…",
+   "pourquoi": "",
+   "a_retenir": [],
+   "notion": null,
+   "nb_medias": 1,
+   "sources": [
+    {
+     "media": "Réussir",
+     "titre": "Porc : les exportations espagnoles hors UE reculent de 16 %",
+     "url": "https://www.reussir.fr/articles/porc-les-exportations-espagnoles-hors-ue-reculent-de-16",
+     "langue": "fr",
+     "publie": "2026-12-03T08:30:00Z"
+    }
+   ],
+   "rang": 9
+  },
+  {
+   "categorie": "International",
+   "theme": "",
+   "titre": "Mise en demeure du groupe Roullier pour ses activités en Tunisie",
+   "resume": "Trois associations ont mis en demeure le groupe agro-industriel français Roullier pour ses manquements face aux risques environnementaux et sanitaires liés à ses activités dans la région de Gabès, dans le sud-est de la Tunisie, ouvrant la voie à une possible action en justice à Paris.",
+   "pourquoi": "",
+   "a_retenir": [],
+   "notion": null,
+   "nb_medias": 1,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Mise en demeure du groupe Roullier pour ses activités en Tunisie",
+     "url": "https://www.terre-net.fr/engrais/article/906917/mise-en-demeure-du-groupe-roullier-pour-ses-activites-en-tunisie",
+     "langue": "fr",
+     "publie": "2026-12-03T09:26:00Z"
+    }
+   ],
+   "rang": 10
+  }
+ ]
+}

@@ -1,0 +1,505 @@
+{
+ "version": 1,
+ "rubrique": "actu",
+ "date": "2026-12-08",
+ "titre": "Édition du mardi 8 décembre 2026",
+ "jour": "mardi",
+ "speciale": false,
+ "periode": {
+  "debut": "2026-12-03T04:00:00Z",
+  "fin": "2026-12-08T05:24:45Z",
+  "texte": "du jeudi 3 décembre à 5 h au mardi 8 décembre à 6 h"
+ },
+ "generee_le": "2026-12-08T05:24:45Z",
+ "mode": "simple",
+ "modele": null,
+ "accroche": "Les sujets les plus repris par les médias pendant la période, sélectionnés automatiquement.",
+ "avertissement": "L'IA n'a pas pu rédiger cette édition (aucun modèle Gemini gratuit n'a répondu (gemini-3.8-flash : HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. ; gemini-3.5-flash-lite : HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. ; gemini-)).",
+ "stats": {
+  "articles": 4916,
+  "medias": 16,
+  "envoyes_ia": 0
+ },
+ "infos": [
+  {
+   "categorie": "International",
+   "theme": "",
+   "titre": "En Israël, Gadi Eisenkot réussit à former un gouvernement pour succéder à Benyamin Nétanyahou",
+   "resume": "Si l’ancien chef d’état-major obtient un vote de confiance à la Knesset, il deviendra officiellement le quinzième premier ministre de l’Etat d’Israël, à la suite de Benyamin Nétanyahou, en poste depuis décembre 2022 et qui cumule dix-neuf années à ce poste depuis 1996.",
+   "pourquoi": "",
+   "a_retenir": [],
+   "notion": null,
+   "nb_medias": 13,
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "En Israël, Gadi Eisenkot réussit à former un gouvernement pour succéder à Benyamin Nétanyahou",
+     "url": "https://www.lemonde.fr/international/article/2026/12/06/en-israel-gadi-eisenkot-reussit-a-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_6818857_3210.html",
+     "langue": "fr",
+     "publie": "2026-12-06T19:16:28Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "🔴 Israël : Gadi Eisenkot annonce être en mesure de former un gouvernement",
+     "url": "https://www.france24.com/fr/moyen-orient/20261206-en-isra%C3%ABl-eisenkot-doit-trancher-sur-la-formation-du-gouvernement",
+     "langue": "fr",
+     "publie": "2026-12-06T11:15:29Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Israël: Gadi Eisenkot annonce être en mesure de former un gouvernement pour évincer Benyamin Netanyahu",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20261206-isra%C3%ABl-le-centriste-gadi-eisenkot-annonce-%C3%AAtre-en-mesure-de-former-un-gouvernement",
+     "langue": "fr",
+     "publie": "2026-12-06T19:31:08Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Quels partis soutiennent Gadi Eisenkot pour succéder au Premier ministre israélien, Benyamin Nétanyahou ?",
+     "url": "https://www.franceinfo.fr/monde/israel/quels-partis-soutiennent-gadi-eisenkot-pour-succeder-au-premier-ministre-israelien-benyamin-netanyahou_8317890.html",
+     "langue": "fr",
+     "publie": "2026-12-07T15:34:46Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Israël : Gadi Eisenkot annonce un gouvernement « d’urgence » pour évincer Benyamin Netanyahou",
+     "url": "https://www.lefigaro.fr/international/israel-gadi-eisenkot-a-annonce-etre-en-mesure-de-former-un-gouvernement-20261206",
+     "langue": "fr",
+     "publie": "2026-12-06T21:10:00Z"
+    }
+   ],
+   "rang": 1
+  },
+  {
+   "categorie": "International",
+   "theme": "",
+   "titre": "Donald Trump nomme Mike Waltz porte-parole de la Maison Blanche",
+   "resume": "L’actuel ambassadeur des Etats-Unis auprès des Nations unies prendra ses fonctions de porte-parole le 1ᵉʳ janvier, a annoncé le président américain, vendredi soir. Il avait quitté son poste de conseiller à la sécurité nationale en mai 2025 après avoir diffusé par inadvertance des informations…",
+   "pourquoi": "",
+   "a_retenir": [],
+   "notion": null,
+   "nb_medias": 13,
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Donald Trump nomme Mike Waltz porte-parole de la Maison Blanche",
+     "url": "https://www.lemonde.fr/international/article/2026/12/05/donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche_6818504_3210.html",
+     "langue": "fr",
+     "publie": "2026-12-05T04:48:21Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "États-Unis: Donald Trump nomme Mike Waltz nouveau porte-parole de la Maison Blanche",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261205-%C3%A9tats-unis-donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche",
+     "langue": "fr",
+     "publie": "2026-12-05T05:58:05Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Trump nomme Mike Waltz nouveau porte-parole de la Maison Blanche",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche",
+     "langue": "fr",
+     "publie": "2026-12-05T10:39:50Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Donald Trump nomme Mike Waltz comme nouveau porte-parole de la Maison Blanche",
+     "url": "https://www.franceinfo.fr/monde/usa/donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche_8315850.html",
+     "langue": "fr",
+     "publie": "2026-12-05T06:42:06Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Donald Trump nomme Mike Waltz nouveau porte-parole de la Maison-Blanche",
+     "url": "https://www.lefigaro.fr/flash-actu/donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche-20261205",
+     "langue": "fr",
+     "publie": "2026-12-05T06:16:14Z"
+    }
+   ],
+   "rang": 2
+  },
+  {
+   "categorie": "International",
+   "theme": "",
+   "titre": "John Bolton, ex-conseiller de Donald Trump, condamné à six mois de prison pour rétention de documents relevant de la défense nationale",
+   "resume": "La condamnation de John Bolton marque un tournant dans la lutte judiciaire menée par Donald Trump contre ses anciens collaborateurs devenus critiques de sa présidence.",
+   "pourquoi": "",
+   "a_retenir": [],
+   "notion": null,
+   "nb_medias": 12,
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "John Bolton, ex-conseiller de Donald Trump, condamné à six mois de prison pour rétention de documents relevant de la défense nationale",
+     "url": "https://www.lemonde.fr/international/article/2026/12/04/john-bolton-ex-conseiller-de-donald-trump-condamne-a-six-mois-de-prison-pour-retention-de-documents-relevant-de-la-defense-nationale_6818301_3210.html",
+     "langue": "fr",
+     "publie": "2026-12-04T19:58:22Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "États-Unis: John Bolton, ex-conseiller de Donald Trump devenu son adversaire, condamné à six mois de prison ferme",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261204-%C3%A9tats-unis-john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamn%C3%A9-%C3%A0-six-mois-de-prison-ferme",
+     "langue": "fr",
+     "publie": "2026-12-04T22:57:16Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "John Bolton, ex-conseiller de Donald Trump devenu son adversaire, condamné à six mois de prison",
+     "url": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamne-a-six-mois-de-prison_8315325.html",
+     "langue": "fr",
+     "publie": "2026-12-04T19:57:07Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "«Une parfaite raclure» : Donald Trump se félicite de la condamnation de John Bolton, son ex-conseiller devenu adversaire politique",
+     "url": "https://www.lefigaro.fr/international/john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamne-a-six-mois-de-prison-20261204",
+     "langue": "fr",
+     "publie": "2026-12-04T19:14:39Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Donald Trump se félicite de la condamnation de John Bolton, son ex-conseiller, qualifié de \"raclure\"",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261204-donald-trump-se-f%C3%A9licite-de-la-condamnation-de-john-bolton-son-ex-conseiller-qualifi%C3%A9-de-raclure",
+     "langue": "fr",
+     "publie": "2026-12-04T19:07:33Z"
+    }
+   ],
+   "rang": 3
+  },
+  {
+   "categorie": "International",
+   "theme": "",
+   "titre": "Gaza : un bombardement israélien tue cinq Palestiniens et Nafiz Sobahe, chef militaire du Hamas",
+   "resume": "Dans un communiqué du cabinet du premier ministre sortant, Benyamin Nétanyahou, Israël affirme qu’il s’agit du cinquième dirigeant de la branche militaire du Hamas tué depuis l’attaque du 7-Octobre.",
+   "pourquoi": "",
+   "a_retenir": [],
+   "notion": null,
+   "nb_medias": 11,
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Gaza : un bombardement israélien tue cinq Palestiniens et Nafiz Sobahe, chef militaire du Hamas",
+     "url": "https://www.lemonde.fr/international/article/2026/12/06/israel-annonce-avoir-tue-nafaz-sabih-le-chef-militaire-du-hamas-a-gaza_6818789_3210.html",
+     "langue": "fr",
+     "publie": "2026-12-06T07:32:57Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "🔴 En direct : la tour emblématique Al-Faisaliah à Riyad touchée par un drone",
+     "url": "https://www.france24.com/fr/moyen-orient/20261206-en-direct-israel-annonce-avoir-tue-chef-militaire-hamas-dans-frappe-gaza-guerre",
+     "langue": "fr",
+     "publie": "2026-12-06T06:14:58Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Israël annonce avoir tué le chef militaire du Hamas à Gaza",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20261206-isra%C3%ABl-annonce-avoir-tu%C3%A9-le-chef-militaire-du-hamas-%C3%A0-gaza",
+     "langue": "fr",
+     "publie": "2026-12-06T06:21:22Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Israël annonce avoir tué le chef militaire du Hamas dans la bande de Gaza",
+     "url": "https://www.franceinfo.fr/monde/palestine/gaza/israel-annonce-avoir-tue-le-chef-militaire-du-hamas-a-gaza_8316819.html",
+     "langue": "fr",
+     "publie": "2026-12-06T06:33:20Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Israël annonce avoir tué le chef militaire du Hamas à Gaza",
+     "url": "https://www.lefigaro.fr/international/israel-annonce-avoir-tue-le-chef-militaire-du-hamas-a-gaza-20261206",
+     "langue": "fr",
+     "publie": "2026-12-06T07:40:59Z"
+    }
+   ],
+   "rang": 4
+  },
+  {
+   "categorie": "International",
+   "theme": "",
+   "titre": "Venezuela : l’ex-candidat de l’opposition à la présidentielle, Edmundo Gonzalez Urrutia, de retour, après deux ans d’exil",
+   "resume": "L’ancien diplomate s’était réfugié en Espagne après le scrutin de 2024, lors duquel le président d’alors, Nicolas Maduro, avait été déclaré vainqueur. A son arrivée à Caracas, jeudi, il a été accueilli par la cheffe de file de l’opposition et Prix Nobel de la paix, Maria Corina Machado.",
+   "pourquoi": "",
+   "a_retenir": [],
+   "notion": null,
+   "nb_medias": 11,
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Venezuela : l’ex-candidat de l’opposition à la présidentielle, Edmundo Gonzalez Urrutia, de retour, après deux ans d’exil",
+     "url": "https://www.lemonde.fr/international/article/2026/12/04/venezuela-l-ex-candidat-de-l-opposition-a-la-presidentielle-edmundo-gonzalez-urrutia-de-retour-apres-deux-ans-d-exil_6818176_3210.html",
+     "langue": "fr",
+     "publie": "2026-12-04T04:37:23Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Edmundo Gonzalez Urrutia, ex-candidat de l'opposition au Venezuela, est de retour d'exil",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261204-venezuela-edmundo-gonzalez-urrutia-ex-candidat-opposition-de-retour-d-exil",
+     "langue": "fr",
+     "publie": "2026-12-04T03:24:36Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Edmundo Gonzalez Urrutia de retour au Venezuela, accueilli en «président» par ses partisans",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261204-edmundo-gonzalez-urrutia-de-retour-au-venezuela-accueilli-en-pr%C3%A9sident-par-ses-partisans",
+     "langue": "fr",
+     "publie": "2026-12-04T14:01:02Z"
+    },
+    {
+     "media": "La Croix",
+     "titre": "Venezuela : l'ex-candidat de l'opposition Gonzalez Urrutia de retour après deux ans d’exil",
+     "url": "https://www.la-croix.com/l-ex-candidat-de-l-opposition-gonzalez-urrutia-de-retour-au-venezuela-20261204",
+     "langue": "fr",
+     "publie": "2026-12-04T07:21:18Z"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "Avec le retour d’Edmundo González, combien de présidents y a-t-il au Venezuela ?",
+     "url": "https://www.courrierinternational.com/article/politique-avec-le-retour-d-edmundo-gonzalez-combien-de-presidents-y-a-t-il-au-venezuela_292714",
+     "langue": "fr",
+     "publie": "2026-12-04T15:02:15Z"
+    }
+   ],
+   "rang": 5
+  },
+  {
+   "categorie": "France",
+   "theme": "",
+   "titre": "L’hommage du gouvernement aux victimes de l’attentat raciste de Trappes, aux Invalides : « Aimer la France oblige à regarder en face le racisme qui tue »",
+   "resume": "Sébastien Lecornu a présidé la cérémonie d’hommage à Pengo Bossio Wangi, jeune homme de 26 ans tué le 23 octobre par un homme qui a revendiqué une attaque raciste, ainsi qu’aux sept personnes blessées. La présence du RN a fait polémique.",
+   "pourquoi": "",
+   "a_retenir": [],
+   "notion": null,
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "L’hommage du gouvernement aux victimes de l’attentat raciste de Trappes, aux Invalides : « Aimer la France oblige à regarder en face le racisme qui tue »",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/04/aux-invalides-l-hommage-du-gouvernement-aux-victimes-de-l-attentat-raciste-de-trappes-aimer-la-france-oblige-a-regarder-en-face-le-racisme-qui-tue_6818236_3224.html",
+     "langue": "fr",
+     "publie": "2026-12-04T12:45:18Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Pengo Bossio Wangi, Samba Coulibaly… Qui sont les victimes de l'attentat raciste de Trappes et La Verrière, auxquelles Sébastien Lecornu rend hommage ?",
+     "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/pengo-bossio-wangi-samba-coulibaly-qui-sont-les-victimes-de-l-attentat-raciste-de-trappes-et-la-verriere-auxquelles-sebastien-lecornu-rend-hommage_8309586.html",
+     "langue": "fr",
+     "publie": "2026-12-04T04:49:00Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Attentat raciste en France: «La Terre n’appartient à personne», rappelle la mère de Pengo Bossio Wangi",
+     "url": "https://www.rfi.fr/fr/france/20261204-attentat-raciste-en-france-suivez-en-direct-la-c%C3%A9r%C3%A9monie-d-hommage-aux-victimes",
+     "langue": "fr",
+     "publie": "2026-12-04T08:52:07Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Attentat raciste à Trappes : la soeur de Pengo Bossio Wangi témoigne",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261204-attentat-raciste-%C3%A0-trappes-la-soeur-de-pengo-bossio-wangi-t%C3%A9moigne",
+     "langue": "fr",
+     "publie": "2026-12-04T16:32:14Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Attentat raciste à Trappes : «On n’invite pas les bourreaux» à l’hommage national, s’indigne Ali Rabeh",
+     "url": "https://www.lefigaro.fr/politique/attentat-raciste-a-trappes-on-n-invite-pas-les-bourreaux-a-l-hommage-national-s-indigne-ali-rabeh-20261204",
+     "langue": "fr",
+     "publie": "2026-12-04T12:00:35Z"
+    }
+   ],
+   "rang": 6
+  },
+  {
+   "categorie": "France",
+   "theme": "",
+   "titre": "Vincent Bolloré giflé juste avant son procès pour corruption présumée du président du Togo",
+   "resume": "« Vous êtes un voleur. Vous avez volé Michel Rocard », a déclaré, lundi 7 décembre, Michel Bosio, l’auteur de la gifle.",
+   "pourquoi": "",
+   "a_retenir": [],
+   "notion": null,
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Vincent Bolloré giflé juste avant son procès pour corruption présumée du président du Togo",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/07/vincent-bollore-gifle-juste-avant-son-proces-pour-corruption-presumee-du-president-du-togo_6819115_3224.html",
+     "langue": "fr",
+     "publie": "2026-12-07T13:24:53Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Vincent Bolloré comparaît devant la justice française pour des soupçons de corruption au Togo",
+     "url": "https://www.rfi.fr/fr/france/20261207-vincent-bollor%C3%A9-comparait-devant-la-justice-fran%C3%A7aise-pour-des-soup%C3%A7ons-de-corruption-au-togo",
+     "langue": "fr",
+     "publie": "2026-12-07T05:08:50Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "\"Vous avez volé Michel Rocard\" : le milliardaire Vincent Bolloré giflé à son arrivée au tribunal de Paris pour son procès pour corruption au Togo, une enquête ouverte",
+     "url": "https://www.franceinfo.fr/economie/vincent-bollore/vous-avez-vole-michel-rocard-le-milliardaire-vincent-bollore-gifle-a-son-arrivee-au-tribunal-de-paris-pour-son-proces-pour-corruption-au-togo_8318328.html",
+     "langue": "fr",
+     "publie": "2026-12-07T13:49:55Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Afrique : Vincent Bolloré devant la justice pour l’affaire dite des « ports africains »",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-afrique-vincent-bollor%C3%A9-devant-la-justice-pour-l-affaire-dite-des-ports-africains",
+     "langue": "fr",
+     "publie": "2026-12-07T17:31:14Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Affaire des «ports africains» : Vincent Bolloré giflé dans l’enceinte du Palais de justice de Paris",
+     "url": "https://www.lefigaro.fr/actualite-france/affaire-des-ports-africains-vincent-bollore-gifle-dans-l-enceinte-du-palais-de-justice-de-paris-20261207",
+     "langue": "fr",
+     "publie": "2026-12-07T12:28:33Z"
+    }
+   ],
+   "rang": 7
+  },
+  {
+   "categorie": "France",
+   "theme": "",
+   "titre": "Emmanuel Macron inaugure les nouveaux vitraux de la cathédrale Notre-Dame ; les premières images",
+   "resume": "Les imposants vitraux représentent chacun un verset de la Bible consacré à la Pentecôte. Le projet est né, après l’incendie, d’une « volonté commune » du chef de l’Etat et de l’archevêque de Paris, Laurent Ulrich.",
+   "pourquoi": "",
+   "a_retenir": [],
+   "notion": null,
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Emmanuel Macron inaugure les nouveaux vitraux de la cathédrale Notre-Dame ; les premières images",
+     "url": "https://www.lemonde.fr/incendie-de-notre-dame/article/2026/12/07/notre-dame-de-paris-emmanuel-macron-inaugure-les-nouveaux-vitraux-de-la-cathedrale-voulus-par-l-eglise-mais-critiques-par-les-defenseurs-du-patrimoine_6819077_5450561.html",
+     "langue": "fr",
+     "publie": "2026-12-07T06:28:25Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Notre-Dame : six vitraux controversés dévoilés en présence de Macron",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-notre-dame-six-vitraux-controvers%C3%A9s-d%C3%A9voil%C3%A9s-en-pr%C3%A9sence-de-macron",
+     "langue": "fr",
+     "publie": "2026-12-07T16:16:19Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: les six nouveaux vitraux controversés de Notre-Dame de Paris dévoilés",
+     "url": "https://www.rfi.fr/fr/france/20261207-france-les-six-nouveaux-vitraux-controvers%C3%A9s-de-notre-dame-de-paris-d%C3%A9voil%C3%A9s-ce-lundi",
+     "langue": "fr",
+     "publie": "2026-12-07T08:01:12Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Emmanuel Macron inaugure les nouveaux vitraux de Notre-Dame de Paris",
+     "url": "https://www.franceinfo.fr/culture/patrimoine/emmanuel-macron-inaugure-les-nouveaux-vitraux-de-notre-dame-de-paris_8318517.html",
+     "langue": "fr",
+     "publie": "2026-12-07T15:11:38Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Appréciez-vous les nouveaux vitraux de Notre-Dame de Paris ?",
+     "url": "https://www.lefigaro.fr/culture/appreciez-vous-les-nouveaux-vitraux-de-notre-dame-de-paris-20261207",
+     "langue": "fr",
+     "publie": "2026-12-07T09:32:14Z"
+    }
+   ],
+   "rang": 8
+  },
+  {
+   "categorie": "France",
+   "theme": "",
+   "titre": "Présidentielle 2027 : Jean-Luc Mélenchon et Raphaël Glucksmann, deux meetings, deux dynamiques, dans un match à distance",
+   "resume": "Entre Le Havre, Paris et Avion, les candidats de gauche, dont le communiste Fabien Roussel, s’affrontent. Si La France insoumise affiche une forme d’assurance, le candidat du Parti socialiste et de Place publique cherche à franchir un cap pour s’imposer comme le troisième homme de la campagne.",
+   "pourquoi": "",
+   "a_retenir": [],
+   "notion": null,
+   "nb_medias": 6,
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Présidentielle 2027 : Jean-Luc Mélenchon et Raphaël Glucksmann, deux meetings, deux dynamiques, dans un match à distance",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/05/deux-meetings-deux-dynamiques-le-match-a-distance-entre-jean-luc-melenchon-et-raphael-glucksmann_6818514_823448.html",
+     "langue": "fr",
+     "publie": "2026-12-05T05:00:51Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Jean-Luc Mélenchon au Havre, Raphaël Glucksmann à Paris : un week-end de duel à distance pour la gauche",
+     "url": "https://www.franceinfo.fr/elections/jean-luc-melenchon-au-havre-raphael-glucksmann-a-paris-un-week-end-de-duel-a-distance-pour-la-gauche_8313990.html",
+     "langue": "fr",
+     "publie": "2026-12-05T06:00:53Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Présidentielle en France: en meeting au Havre, Jean-Luc Mélenchon s'attaque aux polémiques et à David Lisnard",
+     "url": "https://www.rfi.fr/fr/france/20261205-pr%C3%A9sidentielle-en-france-en-meeting-au-havre-jean-luc-m%C3%A9lenchon-s-attaque-aux-pol%C3%A9miques-et-%C3%A0-david-lisnard",
+     "langue": "fr",
+     "publie": "2026-12-05T21:49:09Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Présidentielle 2027 : Mélenchon-Glucksmann, le match des meetings pour s’imposer à gauche",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-melenchon-glucksmann-le-match-des-meetings-pour-s-imposer-a-gauche-20261204",
+     "langue": "fr",
+     "publie": "2026-12-04T18:00:00Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon appelle à \"élargir\" sa base électorale",
+     "url": "https://www.france24.com/fr/europe/20261205-pr%C3%A9sidentielle-2027-au-havre-jean-luc-m%C3%A9lenchon-appelle-%C3%A0-%C3%A9largir-sa-base-%C3%A9lectorale",
+     "langue": "fr",
+     "publie": "2026-12-05T18:52:56Z"
+    }
+   ],
+   "rang": 9
+  },
+  {
+   "categorie": "France",
+   "theme": "",
+   "titre": "La Ville de Paris veut débaptiser l’avenue Lamoricière pour la renommer Malik-Oussekine",
+   "resume": "Le maire, Emmanuel Grégoire, souhaite poursuivre un « travail de mémoire et de réappropriation de l’espace public » en rendant ainsi hommage au jeune homme tué par deux policiers dans la nuit du 5 au 6 décembre 1986.",
+   "pourquoi": "",
+   "a_retenir": [],
+   "notion": null,
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "La Ville de Paris veut débaptiser l’avenue Lamoricière pour la renommer Malik-Oussekine",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/05/la-ville-de-paris-veut-debaptiser-l-avenue-lamoriciere-pour-la-renommer-malik-oussekine_6818591_823448.html",
+     "langue": "fr",
+     "publie": "2026-12-05T20:38:50Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: 40 ans après la mort de Malik Oussekine, Paris rend hommage à l’étudiant «victime du racisme»",
+     "url": "https://www.rfi.fr/fr/france/20261206-france-40-ans-apr%C3%A8s-la-mort-de-malik-oussekine-paris-rend-hommage-%C3%A0-l-%C3%A9tudiant-victime-du-racisme",
+     "langue": "fr",
+     "publie": "2026-12-06T06:17:52Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Paris va donner le nom de Malik Oussekine à une avenue de la capitale, 40 ans après la mort de l'étudiant tué par la police",
+     "url": "https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html",
+     "langue": "fr",
+     "publie": "2026-12-06T11:27:42Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Quarante ans après sa mort, Malik Oussekine va donner son nom à une avenue parisienne",
+     "url": "https://www.france24.com/fr/france/20261206-quarante-ans-apres-mort-malik-oussekine-donne-nom-avenue-parisienne-lamoriciere",
+     "langue": "fr",
+     "publie": "2026-12-06T10:55:31Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Paris : 40 ans après, un hommage à Malik Oussekine va être organisé sur les lieux de sa mort",
+     "url": "https://www.lefigaro.fr/actualite-france/paris-40-ans-apres-un-hommage-a-malik-oussekine-va-etre-organise-sur-les-lieux-de-sa-mort-20261204",
+     "langue": "fr",
+     "publie": "2026-12-04T13:16:34Z"
+    }
+   ],
+   "rang": 10
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-03T06:44:22Z",
+ "maj": "2026-12-08T05:24:45Z",
  "medias": [
   {
    "nom": "Le Monde",
@@ -67,6 +67,16 @@
   }
  ],
  "editions": [
+  {
+   "date": "2026-12-08",
+   "fichier": "2026-12-08.json",
+   "titre": "Édition du mardi 8 décembre 2026",
+   "speciale": false,
+   "accroche": "Les sujets les plus repris par les médias pendant la période, sélectionnés automatiquement.",
+   "mode": "simple",
+   "nb_infos": 10,
+   "generee_le": "2026-12-08T05:24:45Z"
+  },
   {
    "date": "2026-12-03",
    "fichier": "2026-12-03.json",
