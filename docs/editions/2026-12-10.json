@@ -1,0 +1,575 @@
+{
+ "version": 1,
+ "rubrique": "actu",
+ "date": "2026-12-10",
+ "titre": "Édition du jeudi 10 décembre 2026",
+ "jour": "jeudi",
+ "speciale": false,
+ "periode": {
+  "debut": "2026-12-08T04:00:00Z",
+  "fin": "2026-12-10T06:03:21Z",
+  "texte": "du mardi 8 décembre à 5 h au jeudi 10 décembre à 7 h"
+ },
+ "generee_le": "2026-12-10T06:03:21Z",
+ "mode": "ia",
+ "modele": "gemini-3.8-flash",
+ "accroche": "Entre bascule politique historique en Saxe-Anhalt et passage en force sur le budget à Paris, cette période est marquée par de vifs soubresauts démocratiques et institutionnels de part et d'autre de l'Atlantique.",
+ "avertissement": null,
+ "stats": {
+  "articles": 2450,
+  "medias": 16,
+  "envoyes_ia": 600
+ },
+ "infos": [
+  {
+   "rang": 1,
+   "categorie": "International",
+   "theme": "Europe",
+   "titre": "Allemagne : l'AfD prend la tête de la Saxe-Anhalt, première depuis 1945",
+   "resume": "Ulrich Siegmund, candidat du parti d’extrême droite Alternative pour l’Allemagne (AfD), a été élu mardi 8 décembre ministre-président du Land de Saxe-Anhalt. Après avoir échoué d’une voix au premier tour, le responsable de 36 ans a obtenu 44 voix au second tour, soit la majorité absolue. Cette investiture a été rendue possible grâce au vote à bulletin secret de voix dissidentes d'autres formations. L'élection rompt le principe du cordon sanitaire politique respecté dans le pays depuis la Seconde Guerre mondiale.",
+   "pourquoi": "Cette élection historique confie pour la première fois les rênes d'un gouvernement régional à l'extrême droite en Allemagne, fragilisant au passage le chancelier Friedrich Merz.",
+   "a_retenir": [
+    "Ulrich Siegmund (AfD) élu ministre-président de Saxe-Anhalt",
+    "Majorité absolue obtenue au second tour avec 44 voix",
+    "Premier exécutif régional allemand dirigé par l'extrême droite depuis 1945"
+   ],
+   "notion": {
+    "terme": "Cordon sanitaire",
+    "definition": "En science politique, pratique consistant pour les partis démocratiques traditionnels à refuser toute alliance électorale ou coalition avec des partis extrémistes pour leur barrer l'accès au pouvoir."
+   },
+   "nb_medias": 15,
+   "sources": [
+    {
+     "media": "Deutsche Welle",
+     "titre": "Who is Ulrich Siegmund, Germany's first AfD premier?",
+     "url": "https://www.dw.com/en/who-is-ulrich-siegmund-germany-s-first-afd-premier/a-80164823",
+     "langue": "en",
+     "publie": "2026-12-08T11:35:00Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Saxe-Anhalt : Ulrich Siegmund, candidat du parti d’extrême droite AfD, élu à la tête du Land ; une première en Allemagne depuis 1945",
+     "url": "https://www.lemonde.fr/international/article/2026/12/08/saxe-anhalt-ulrich-siegmund-candidat-du-parti-d-extreme-droite-afd-elu-a-la-tete-du-land-une-premiere-en-allemagne-depuis-1945_6819455_3211.html",
+     "langue": "fr",
+     "publie": "2026-12-08T11:54:39Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "En Allemagne, le candidat de l'AfD Ulrich Siegmund élu à la tête de la Saxe-Anhalt, l'extrême droite dirigera une région pour la première fois depuis 1945",
+     "url": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-le-candidat-de-l-afd-ulrich-siegmund-elu-a-la-tete-de-la-saxe-anhalt-l-extreme-droite-dirigera-une-region-pour-la-premiere-fois-depuis-1945_8320014.html",
+     "langue": "fr",
+     "publie": "2026-12-08T13:15:50Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "En Allemagne, Ulrich Siegmund élu ministre-président de Saxe-Anhalt",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-l-afd-prend-la-t%C3%AAte-de-la-saxe-anhalt-une-premi%C3%A8re-dans-l-allemagne-d-apr%C3%A8s-guerre",
+     "langue": "fr",
+     "publie": "2026-12-08T15:12:42Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "«Une rupture pour l’Allemagne» : en Saxe-Anhalt, Ulrich Siegmund de l’AfD élu ministre-président",
+     "url": "https://www.lefigaro.fr/international/une-rupture-pour-l-allemagne-en-saxe-anhalt-ulrich-siegmund-de-l-afd-elu-ministre-president-20261208",
+     "langue": "fr",
+     "publie": "2026-12-08T12:30:29Z"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "categorie": "France",
+   "theme": "Politique",
+   "titre": "Budget de la Sécurité sociale : Sébastien Lecornu engage l’article 49.3",
+   "resume": "Faute de majorité à l’Assemblée nationale, le Premier ministre Sébastien Lecornu a engagé mardi 8 décembre la responsabilité de son gouvernement sur le budget de la Sécurité sociale pour 2027. En réaction immédiate, les groupes de gauche ont annoncé le dépôt de deux motions de censure distinctes, l'une par le Parti socialiste et l'autre par La France insoumise, les écologistes et les communistes. De son côté, le Rassemblement national a fait savoir qu'il ne voterait pas ces motions de censure vendredi matin. Cette décision accorde un sursis décisif au chef du gouvernement.",
+   "pourquoi": "Ce passage en force souligne la précarité politique du gouvernement de coalition, suspendu aux arbitrages des oppositions pour faire adopter les textes budgétaires.",
+   "a_retenir": [
+    "Engagement du 49.3 sur le volet recettes du budget de la Sécurité sociale",
+    "Deux motions de censure déposées par la gauche",
+    "Refus du Rassemblement national de voter la censure à ce stade"
+   ],
+   "notion": {
+    "terme": "Article 49.3 de la Constitution",
+    "definition": "Règle de procédure permettant au gouvernement de faire adopter un texte sans vote de l'Assemblée nationale, sous réserve qu'aucune motion de censure ne vienne le renverser."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "Budget de la sécu : Lecornu engage un 49.3, l'opposition de gauche dépose des motions de censure",
+     "url": "https://www.france24.com/fr/france/20261208-france-premier-49-3-attendu-assemblee-nationale-sur-budget-securite-sociale",
+     "langue": "fr",
+     "publie": "2026-12-08T09:47:49Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Budget de la Sécu : Sébastien Lecornu dégaine le 49.3, la gauche dépose deux motions de censure",
+     "url": "https://www.rfi.fr/fr/france/20261208-budget-de-la-s%C3%A9cu-s%C3%A9bastien-lecornu-d%C3%A9gaine-le-49-3-la-gauche-d%C3%A9pose-deux-motions-de-censure",
+     "langue": "fr",
+     "publie": "2026-12-08T16:57:16Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Budget de la Sécu : Sébastien Lecornu déclenche un premier 49.3, LFI et le PS annoncent le dépôt de deux motions de censure",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/budget-de-la-secu-sebastien-lecornu-declenche-un-premier-49-3-lfi-annonce-le-depot-d-une-motion-de-censure-20261208",
+     "langue": "fr",
+     "publie": "2026-12-08T17:17:16Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Sébastien Lecornu déclenche le 49.3 sur la première partie du projet de loi de financement de la Sécurité sociale, les groupes de gauche ont déposé deux motions de censure",
+     "url": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-declenche-le-49-3-sur-la-premiere-partie-du-projet-de-loi-de-financement-de-la-securite-sociale-les-groupes-de-gauche-vont-deposer-deux-motions-de-censure_8320377.html",
+     "langue": "fr",
+     "publie": "2026-12-08T16:17:56Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Budget de la Sécurité sociale : le RN ne déposera pas de motion de censure contre le gouvernement et ne votera pas celles déposées par la gauche",
+     "url": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-le-rn-ne-deposera-pas-de-motion-de-censure-contre-le-gouvernement-et-ne-votera-pas-celles-deposees-par-la-gauche_8322234.html",
+     "langue": "fr",
+     "publie": "2026-12-09T18:31:27Z"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "categorie": "France",
+   "theme": "Société",
+   "titre": "Mort à 101 ans de Ginette Kolinka, rescapée et voix de la Shoah",
+   "resume": "Ginette Kolinka, l’une des dernières survivantes françaises du camp d’Auschwitz-Birkenau, est morte mercredi 9 décembre à Paris à l’âge de 101 ans. Déportée en avril 1944 alors qu'elle n'avait que 19 ans, elle avait survécu à trois camps nazis avant de regagner la France. Après s'être tue durant un demi-siècle, elle s'était consacrée corps et âme à témoigner auprès de la jeunesse dans les collèges et lycées. De nombreux hommages politiques et associatifs ont salué la mémoire d'une infatigable passeuse d'histoire.",
+   "pourquoi": "Sa disparition rappelle la fragilité de la mémoire vivante face à la disparition progressive des derniers témoins oculaires de l'extermination nazie.",
+   "a_retenir": [
+    "Décès le 9 décembre à l'âge de 101 ans",
+    "Déportée à Auschwitz en 1944 à l'âge de 19 ans",
+    "Grande voix de la transmission de la mémoire de la Shoah en milieu scolaire"
+   ],
+   "notion": {
+    "terme": "Devoir de mémoire",
+    "definition": "Obligation morale collective entretenue par une société pour préserver le souvenir des persécutions historiques et prévenir leur reproduction."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "La passeuse de mémoire Ginette Kolinka, l'une des dernières survivantes d'Auschwitz, est morte",
+     "url": "https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans",
+     "langue": "fr",
+     "publie": "2026-12-09T19:48:29Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Rescapée d’Auschwitz et passeuse de mémoire, Ginette Kolinka est morte à 101 ans",
+     "url": "https://www.rfi.fr/fr/france/20261209-rescap%C3%A9e-d-auschwitz-et-passeuse-de-m%C3%A9moire-ginette-kolinka-est-morte-%C3%A0-101-ans",
+     "langue": "fr",
+     "publie": "2026-12-09T19:53:18Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Ginette Kolinka, rescapée d'Auschwitz devenue passeuse de la mémoire de la Shoah, est morte à l'âge de 101 ans",
+     "url": "https://www.franceinfo.fr/societe/antisemitisme/ginette-kolinka-rescapee-d-auschwitz-devenue-passeuse-de-la-memoire-de-la-shoah-est-morte-a-l-age-de-101-ans_8322267.html",
+     "langue": "fr",
+     "publie": "2026-12-09T20:07:21Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Ginette Kolinka, rescapée d’Auschwitz-Birkenau, est morte à 101 ans",
+     "url": "https://www.lefigaro.fr/actualite-france/ginette-kolinka-rescapee-d-auschwitz-birkenau-est-morte-a-101-ans-20261209",
+     "langue": "fr",
+     "publie": "2026-12-09T21:15:44Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Ginette Kolinka, survivante du camp d’extermination d’Auschwitz-Birkenau, est morte",
+     "url": "https://www.lemonde.fr/disparitions/article/2026/12/09/ginette-kolinka-survivante-du-camp-d-extermination-d-auschwitz-birkenau-est-morte_6819839_3383.html",
+     "langue": "fr",
+     "publie": "2026-12-09T19:47:43Z"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "categorie": "International",
+   "theme": "Culture",
+   "titre": "Mort de Frank Miller, figure révolutionnaire de la bande dessinée américaine",
+   "resume": "Le dessinateur et scénariste de comics Frank Miller est mort dimanche 6 décembre à New York à l'âge de 69 ans, a annoncé sa société de production. Figure incontournable de la culture populaire, il a révolutionné la bande dessinée américaine dans les années 1980 en imposant une tonalité sombre, urbaine et violente aux super-héros traditionnels. Il est notamment le créateur des romans graphiques cultes « Sin City » et « 300 », et l'artisan du renouveau de Batman avec « The Dark Knight Returns ». Ses créations ont été largement adaptées au cinéma et ont influencé toute une génération d'auteurs.",
+   "pourquoi": "Frank Miller a transformé le statut du comic book en le faisant évoluer du divertissement pour adolescents vers une forme littéraire complexe et adulte.",
+   "a_retenir": [
+    "Mort à l'âge de 69 ans à New York",
+    "Auteur de « The Dark Knight Returns », « Sin City » et « 300 »",
+    "Pionnier du virage sombre et mature de l'industrie des comics"
+   ],
+   "notion": {
+    "terme": "Roman graphique",
+    "definition": "Format de bande dessinée longue et structurée à destination d'un public averti, qui privilégie une ambition littéraire et artistique supérieure aux formats sériels classiques."
+   },
+   "nb_medias": 11,
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Frank Miller, auteur culte des comics « Batman » et « Sin City », est mort à l’âge de 69 ans",
+     "url": "https://www.lemonde.fr/disparitions/article/2026/12/08/frank-miller-auteur-culte-des-comics-batman-et-sin-city-est-mort-a-l-age-de-69-ans_6819523_3382.html",
+     "langue": "fr",
+     "publie": "2026-12-08T16:51:06Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "L'auteur de bandes dessinées américain Frank Miller, notamment connu pour \"Batman : The Dark Knight\" et \"Sin City\", est mort à l'âge de 69 ans",
+     "url": "https://www.franceinfo.fr/culture/l-auteur-de-bandes-dessinees-americain-frank-miller-notamment-connu-pour-batman-the-dark-knight-et-sin-city-est-mort-a-l-age-de-69-ans_8320428.html",
+     "langue": "fr",
+     "publie": "2026-12-08T16:51:27Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Le géant de la BD américaine Frank Miller, père de \"Sin City\", est mort à 69 ans",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261208-mort-du-g%C3%A9ant-de-la-bd-am%C3%A9ricaine-frank-miller-p%C3%A8re-de-sin-city",
+     "langue": "fr",
+     "publie": "2026-12-08T18:13:33Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Frank Miller, l'auteur de «Sin City» et de «The Dark Knight Returns», est mort à 69 ans",
+     "url": "https://www.rfi.fr/fr/culture/20261208-frank-miller-l-auteur-de-sin-city-et-de-the-dark-knight-returns-est-mort-%C3%A0-69-ans",
+     "langue": "fr",
+     "publie": "2026-12-08T18:30:27Z"
+    },
+    {
+     "media": "BBC News",
+     "titre": "Batman and Daredevil comic book author Frank Miller dies at 69",
+     "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo",
+     "langue": "en",
+     "publie": "2026-12-08T17:28:31Z"
+    }
+   ]
+  },
+  {
+   "rang": 5,
+   "categorie": "France",
+   "theme": "Économie",
+   "titre": "Nucléaire : Emmanuel Macron désigne les sites pour huit nouveaux EPR2",
+   "resume": "Emmanuel Macron a réuni mardi 8 décembre un Conseil de politique nucléaire à l’Élysée pour acter la relance du parc énergétique français. Le chef de l'État a confirmé le lancement officiel de huit nouveaux réacteurs de technologie EPR2, qui s'ajoutent aux six premières tranches déjà prévues. Les réacteurs seront implantés sur quatre sites existants : Chinon en Indre-et-Loire, Nogent-sur-Seine dans l'Aube, Le Blayais en Gironde et Creys-Mépieu en Isère. Le président a également précisé avoir obtenu l'aval de Bruxelles pour le financement de ce programme.",
+   "pourquoi": "Ces chantiers industriels massifs visent à sécuriser l'approvisionnement électrique de la France sur le long terme tout en soutenant la décarbonation de son économie.",
+   "a_retenir": [
+    "Huit nouveaux réacteurs EPR2 annoncés en sus des six premiers",
+    "Sites choisis : Chinon, Nogent-sur-Seine, Le Blayais et Creys-Mépieu",
+    "Validation européenne obtenue pour le modèle de financement"
+   ],
+   "notion": {
+    "terme": "EPR2",
+    "definition": "Modèle perfectionné du réacteur pressurisé européen, conçu pour être plus simple à assembler, standardisé et moins onéreux que la première génération de l'EPR."
+   },
+   "nb_medias": 8,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Nucléaire : Emmanuel Macron lance le nouveau programme et désigne les sites de huit EPR2 supplémentaires",
+     "url": "https://www.rfi.fr/fr/environnement/20261208-nucl%C3%A9aire-emmanuel-macron-lance-le-nouveau-programme-et-d%C3%A9signe-les-sites-de-huit-epr2-suppl%C3%A9mentaires",
+     "langue": "fr",
+     "publie": "2026-12-08T16:26:15Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Nucléaire : Emmanuel Macron annonce huit réacteurs EPR2 supplémentaires et dévoile les sites retenus",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/08/nucleaire-emmanuel-macron-annonce-huit-reacteurs-epr2-supplementaires-et-devoile-les-sites-retenus_6819474_823448.html",
+     "langue": "fr",
+     "publie": "2026-12-08T12:10:30Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Chinon, Nogent-sur-Seine… Emmanuel Macron dévoile les sites choisis pour 8 réacteurs nucléaires supplémentaires",
+     "url": "https://www.lefigaro.fr/societes/chinon-nogent-sur-seine-emmanuel-macron-devoile-les-sites-choisis-pour-8-reacteurs-nucleaires-supplementaires-20261208",
+     "langue": "fr",
+     "publie": "2026-12-08T12:05:14Z"
+    },
+    {
+     "media": "La Croix",
+     "titre": "Nucléaire : Macron annonce où seront installés les huit nouveaux réacteurs EPR2",
+     "url": "https://www.la-croix.com/economie/nucleaire-ou-seront-installes-les-huit-nouveaux-reacteurs-epr2-20261208",
+     "langue": "fr",
+     "publie": "2026-12-08T12:26:12Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Nucléaire : les sites choisis pour huit futurs chantiers d’EPR2 annoncés par Emmanuel Macron, coup d’accélérateur à la relance du secteur",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-les-sites-choisis-pour-huit-futurs-chantiers-d-epr2-annonces-par-emmanuel-macron-coup-d-accelerateur-a-la-relance-du-secteur_6819490_3234.html",
+     "langue": "fr",
+     "publie": "2026-12-08T14:06:55Z"
+    }
+   ]
+  },
+  {
+   "rang": 6,
+   "categorie": "International",
+   "theme": "Politique",
+   "titre": "États-Unis : Alexandria Ocasio-Cortez renonce à 2028 et vise le Sénat",
+   "resume": "Alexandria Ocasio-Cortez, députée de New York et figure dominante de l'aile gauche du Parti démocrate, a annoncé mardi sa candidature au Sénat américain pour 2028. L'élue souhaite succéder au sénateur et chef de groupe démocrate Chuck Schumer, âgé de 76 ans, qui a annoncé son prochain départ en retraite. Cette décision met fin aux rumeurs qui lui prêtaient l'ambition de se présenter à l'élection présidentielle de 2028. Elle privilégie ainsi une stratégie d'ancrage législatif au Congrès sur le long terme.",
+   "pourquoi": "Ce choix redistribute les cartes au sein du camp progressiste américain, laissant le champ libre à de nouveaux prétendants pour la prochaine primaire présidentielle.",
+   "a_retenir": [
+    "Candidature annoncée pour le Sénat américain à New York en 2028",
+    "Succession du sénateur sortant Chuck Schumer",
+    "Renoncement explicite à la présidentielle américaine de 2028"
+   ],
+   "notion": {
+    "terme": "Sénat des États-Unis",
+    "definition": "Chambre haute du Congrès américain réunissant deux sénateurs par État pour un mandat de six ans, dotée de pouvoirs exclusifs de validation des traités et des nominations exécutives."
+   },
+   "nb_medias": 11,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "États-Unis: la démocrate Alexandria Ocasio-Cortez annonce sa candidature au Sénat en 2028",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261209-%C3%A9tats-unis-la-d%C3%A9mocrate-alexandria-ocasio-cortez-annonce-sa-candidature-au-s%C3%A9nat-en-2028",
+     "langue": "fr",
+     "publie": "2026-12-09T05:25:25Z"
+    },
+    {
+     "media": "BBC News",
+     "titre": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+     "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo",
+     "langue": "en",
+     "publie": "2026-12-08T13:55:00Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Aux Etats-Unis, la démocrate Alexandria Ocasio-Cortez renonce à l’élection présidentielle et vise le Sénat",
+     "url": "https://www.lemonde.fr/international/article/2026/12/09/aux-etats-unis-la-democrate-alexandria-ocasio-cortez-renonce-a-l-election-presidentielle-et-vise-le-senat_6819725_3210.html",
+     "langue": "fr",
+     "publie": "2026-12-09T04:39:27Z"
+    },
+    {
+     "media": "The New York Times",
+     "titre": "Ocasio-Cortez Won’t Run for President in 2028. Where Will Progressives Turn?",
+     "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-progressive-democrats.html",
+     "langue": "en",
+     "publie": "2026-12-08T13:42:24Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Alexandria Ocasio-Cortez, figure majeure de la gauche américaine, annonce sa candidature au Sénat en 2028",
+     "url": "https://www.lemonde.fr/international/article/2026/12/08/etats-unis-alexandria-ocasio-cortez-annonce-sa-candidature-au-senat-en-2028_6819495_3210.html",
+     "langue": "fr",
+     "publie": "2026-12-08T14:26:28Z"
+    }
+   ]
+  },
+  {
+   "rang": 7,
+   "categorie": "France",
+   "theme": "Éducation",
+   "titre": "Mouvement lycéen : plus de 1 000 exclusions définitives pour violences",
+   "resume": "Le ministre de l’Éducation nationale, Édouard Geffray, a annoncé mercredi 9 décembre au Sénat que plus de 1 000 élèves ont été exclus définitivement de leur lycée depuis le début de la mobilisation lycéenne. Ce chiffre marque une très nette accélération par rapport au bilan de la fin novembre, qui faisait état d'environ 400 exclusions. Le ministre a indiqué que ces mesures visaient des élèves ayant commis des actes de violence ou des destructions matérielles contre des établissements. Il a également recensé le dépôt de plus de 1 000 plaintes.",
+   "pourquoi": "Cette sévérité administrative sans précédent suscite des critiques chez plusieurs organisations syndicales, qui dénoncent une politique disciplinaire punitive disproportionnée.",
+   "a_retenir": [
+    "Plus de 1 000 élèves exclus définitivement des lycées",
+    "Plus de 1 000 plaintes déposées pour dégradations et violences",
+    "Chiffres officialisés au Sénat par le ministre Édouard Geffray"
+   ],
+   "notion": {
+    "terme": "Conseil de discipline",
+    "definition": "Organe réuni au sein des établissements scolaires pour sanctionner les fautes graves des élèves, seul habilité à prononcer une exclusion définitive."
+   },
+   "nb_medias": 6,
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "Mouvement lycéen : 1 000 élèves exclus définitivement de leur établissement, selon Édouard Geffray",
+     "url": "https://www.france24.com/fr/france/20261209-mouvement-lyc%C3%A9en-un-millier-eleves-exclus-definitivement-de-leur-etablissement-selon-edouard-geffray-ministre",
+     "langue": "fr",
+     "publie": "2026-12-09T17:05:41Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Mouvement lycéen en France: plus de 1000 élèves exclus définitivement de leurs établissements",
+     "url": "https://www.rfi.fr/fr/france/20261209-mouvement-lyc%C3%A9en-en-france-plus-de-1000-%C3%A9l%C3%A8ves-exclus-d%C3%A9finitivement-de-leurs-%C3%A9tablissements",
+     "langue": "fr",
+     "publie": "2026-12-09T17:41:32Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Depuis le début du mouvement lycéen, plus de 1 000 élèves ont été exclus définitivement en raison d'actes de violences, selon Edouard Geffray",
+     "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/plus-de-1-000-eleves-ont-ete-exclus-definitivement-de-leur-etablissement-en-raison-d-actes-de-violences-depuis-le-debut-du-mouvement-lyceen-selon-edouard-geffray_8322033.html",
+     "langue": "fr",
+     "publie": "2026-12-09T16:37:57Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Mouvement lycéen : plus de 1 000 élèves exclus définitivement de leur établissement, annonce Édouard Geffray",
+     "url": "https://www.lefigaro.fr/actualite-france/mouvement-lyceen-plus-de-1-000-eleves-exclus-definitivement-de-leur-etablissement-annonce-edouard-geffray-20261209",
+     "langue": "fr",
+     "publie": "2026-12-09T17:24:38Z"
+    },
+    {
+     "media": "La Croix",
+     "titre": "Mouvement lycéen : plus de 1 000 élèves exclus définitivement de leur établissement",
+     "url": "https://www.la-croix.com/societe/mouvement-lyceen-plus-de-1-000-eleves-exclus-definitivement-de-leur-etablissement-20261209",
+     "langue": "fr",
+     "publie": "2026-12-09T17:05:24Z"
+    }
+   ]
+  },
+  {
+   "rang": 8,
+   "categorie": "International",
+   "theme": "Conflits & diplomatie",
+   "titre": "Riyad : un gratte-ciel emblématique touché par une frappe des Houthis",
+   "resume": "Le gratte-ciel Kingdom Centre, édifice emblématique haut de 300 mètres situé au centre de la capitale saoudienne Riyad, a été frappé dans la nuit de mardi à mercredi. L'attaque de projectile a endommagé la tour et provoqué au moins 13 blessés, selon les autorités de la protection civile saoudienne. Les rebelles houthis du Yémen ont revendiqué le tir, affirmant cibler les symboles économiques du royaume en représailles à des bombardements saoudiens récents. Il s'agit de la seconde attaque contre une tour de Riyad en l'espace de quelques jours.",
+   "pourquoi": "Cette frappe aérienne contre un symbole urbain saoudien témoigne de l'intensification des capacités militaires houthies et menace la sécurité économique régionale.",
+   "a_retenir": [
+    "13 blessés dans la frappe contre la tour Kingdom Centre à Riyad",
+    "Attaque revendiquée par les rebelles houthis du Yémen",
+    "Multiplication des frappes de représailles entre Riyad et les rebelles"
+   ],
+   "notion": {
+    "terme": "Houthis",
+    "definition": "Mouvement politico-militaire issu de la minorité zaïdite du Yémen, soutenu par Téhéran, qui contrôle de larges territoires yéménites et affronte la coalition menée par l'Arabie saoudite."
+   },
+   "nb_medias": 14,
+   "sources": [
+    {
+     "media": "The New York Times",
+     "titre": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+     "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+     "langue": "en",
+     "publie": "2026-12-09T02:32:45Z"
+    },
+    {
+     "media": "BBC News",
+     "titre": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+     "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
+     "langue": "en",
+     "publie": "2026-12-09T05:46:52Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Arabie saoudite: un gratte-ciel emblématique de Riyad touché par une frappe houthie",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20261209-arabie-saoudite-un-gratte-ciel-embl%C3%A9matique-de-riyad-touch%C3%A9-par-une-frappe-houthie",
+     "langue": "fr",
+     "publie": "2026-12-09T06:19:43Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Arabie saoudite : le Kingdom Center endommagé par une frappe houthie",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-arabie-saoudite-kingdom-center-endommag%C3%A9-par-frappe-houthie-riyad",
+     "langue": "fr",
+     "publie": "2026-12-09T10:55:04Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Les houthistes ciblent la tour Kingdom Centre, au cœur de Riyad, en réaction à des frappes saoudiennes meurtrières au Yémen",
+     "url": "https://www.lemonde.fr/international/article/2026/12/09/les-houthistes-ciblent-la-tour-kingdom-center-au-c-ur-de-riyad-apres-des-frappes-saoudiennes-meurtrieres-au-yemen_6819652_3210.html",
+     "langue": "fr",
+     "publie": "2026-12-09T01:17:20Z"
+    }
+   ]
+  },
+  {
+   "rang": 9,
+   "categorie": "International",
+   "theme": "Économie",
+   "titre": "États-Unis : la Fed remonte ses taux d'intérêt malgré Trump",
+   "resume": "La Réserve fédérale américaine (Fed) a décidé mercredi 9 décembre de relever ses taux directeurs d'un quart de point lors de son ultime réunion annuelle pour juguler l'inflation. L'institution monétaire a également prévenu que d'autres hausses de taux étaient probables au cours de l'année 2027. Ce durcissement monétaire intervient en opposition frontale aux déclarations publiques et aux courriers directs de Donald Trump réclamant une baisse rapide des taux. Le président élu a qualifié cette décision de très injuste.",
+   "pourquoi": "Cette mesure illustre la volonté de la banque centrale de réaffirmer son indépendance face aux pressions politiques directes de la future administration Trump.",
+   "a_retenir": [
+    "Hausse d'un quart de point des taux directeurs votée par la Fed",
+    "Nouvelles hausses annoncées comme probables pour 2027",
+    "Opposition explicite aux injonctions publiques de Donald Trump"
+   ],
+   "notion": {
+    "terme": "Taux directeur",
+    "definition": "Taux d'intérêt fixé par une banque centrale pour prêter des liquidités aux banques commerciales, utilisé comme instrument principal pour piloter l'inflation et le crédit."
+   },
+   "nb_medias": 6,
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+     "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
+     "langue": "en",
+     "publie": "2026-12-09T21:02:37Z"
+    },
+    {
+     "media": "BBC News",
+     "titre": "US Federal Reserve expected to raise rates as Trump demands a cut - here's what it means",
+     "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o",
+     "langue": "en",
+     "publie": "2026-12-09T16:08:33Z"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+     "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+     "langue": "en",
+     "publie": "2026-12-09T21:24:10Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Trump lashes out at Fed after US interest rate hike",
+     "url": "https://www.dw.com/en/trump-lashes-out-at-fed-after-us-interest-rate-hike/a-80185881",
+     "langue": "en",
+     "publie": "2026-12-10T00:39:00Z"
+    },
+    {
+     "media": "The New York Times",
+     "titre": "Fed Raises Rates as Officials Signal More Increases Ahead",
+     "url": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html",
+     "langue": "en",
+     "publie": "2026-12-10T00:44:30Z"
+    }
+   ]
+  },
+  {
+   "rang": 10,
+   "categorie": "France",
+   "theme": "Politique",
+   "titre": "Présidentielle 2027 : Emmanuel Macron rouvre les consultations sur les dates",
+   "resume": "Devant la contestation montante de plusieurs candidats et du président du Sénat Gérard Larcher, Emmanuel Macron a demandé mercredi 9 décembre à son ministre de l'Intérieur, Laurent Nuñez, de mener de nouvelles consultations sur le calendrier de la présidentielle 2027. Les dates initialement retenues prévoyaient un premier tour le 18 avril et un second tour le 2 mai. De nombreuses forces politiques réclament d'avancer le vote d'une semaine pour éviter la proximité directe avec le défilé syndical du 1er mai. Les dates définitives seront fixées d'ici la fin janvier ou début février.",
+   "pourquoi": "Le positionnement des dates d'une présidentielle est stratégique pour préserver la neutralité institutionnelle de la campagne et limiter les risques d'abstention.",
+   "a_retenir": [
+    "Nouvelles consultations demandées par Emmanuel Macron à Laurent Nuñez",
+    "Contestation des dates du 18 avril et du 2 mai en raison du 1er-Mai",
+    "Fixation définitive attendue au plus tard entre fin janvier et début février"
+   ],
+   "notion": {
+    "terme": "Calendrier électoral",
+    "definition": "Ensemble des dates et des délais fixés par décret gouvernemental pour organiser les différentes phases de vote et le déroulement formel d'un scrutin public."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Emmanuel Macron a demandé au ministre de l'Intérieur de \"nouvelles consultations\" sur les dates de la présidentielle",
+     "url": "https://www.franceinfo.fr/elections/emmanuel-macron-a-demande-au-ministre-de-l-interieur-de-nouvelles-consultations-sur-les-dates-de-la-presidentielle_8321592.html",
+     "langue": "fr",
+     "publie": "2026-12-09T11:36:43Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Présidentielle 2027 : sous pression, Emmanuel Macron ouvre la porte à un changement des dates controversées du scrutin",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/09/presidentielle-2027-sous-pression-emmanuel-macron-ouvre-la-porte-a-un-changement-des-dates-controversees-du-scrutin_6819826_823448.html",
+     "langue": "fr",
+     "publie": "2026-12-09T17:37:16Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Présidentielle 2027 : les dates de l'élection seront fixées \"au plus tard\" fin janvier ou début février, annonce le ministre de l'Intérieur",
+     "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html",
+     "langue": "fr",
+     "publie": "2026-12-09T09:35:43Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Le 1er-Mai dans la campagne: pourquoi les dates de la présidentielle font polémique en France",
+     "url": "https://www.rfi.fr/fr/france/20261209-le-1er-mai-dans-la-campagne-pourquoi-les-dates-de-la-pr%C3%A9sidentielle-font-pol%C3%A9mique-en-france",
+     "langue": "fr",
+     "publie": "2026-12-09T16:55:23Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Présidentielle 2027 : Emmanuel Macron demande à Laurent Nuñez de «nouvelles consultations» sur le calendrier du scrutin",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-emmanuel-macron-demande-a-laurent-nunez-de-nouvelles-consultations-sur-le-calendrier-du-scrutin-20261209",
+     "langue": "fr",
+     "publie": "2026-12-09T14:29:21Z"
+    }
+   ]
+  }
+ ]
+}

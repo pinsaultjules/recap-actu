@@ -1,0 +1,484 @@
+{
+ "version": 1,
+ "rubrique": "agri",
+ "date": "2026-12-10",
+ "titre": "Édition du jeudi 10 décembre 2026",
+ "jour": "jeudi",
+ "speciale": false,
+ "periode": {
+  "debut": "2026-12-08T04:00:00Z",
+  "fin": "2026-12-10T06:04:43Z",
+  "texte": "du mardi 8 décembre à 5 h au jeudi 10 décembre à 7 h"
+ },
+ "generee_le": "2026-12-10T06:04:43Z",
+ "mode": "ia",
+ "modele": "gemini-3.5-flash-lite",
+ "accroche": "Entre la pression persistante des récoltes mondiales sur les prix des céréales, les tensions sur les exportations de bétail vers l'Espagne et les annonces européennes sur le bien-être animal, les marchés agricoles et agroalimentaires font face à de multiples défis de régulation et de compétitivité.",
+ "avertissement": null,
+ "stats": {
+  "articles": 320,
+  "medias": 23,
+  "envoyes_ia": 320
+ },
+ "infos": [
+  {
+   "rang": 1,
+   "categorie": "France",
+   "theme": "Santé animale & végétale",
+   "titre": "L'Espagne impose de nouvelles règles sanitaires sur les bovins",
+   "resume": "Déclarée indemne de la maladie hémorragique épizootique de sérotype 8, l'Espagne exige désormais une désinsectisation suivie d'un test PCR négatif ou la vaccination pour importer les bovins français. Cette décision entraîne un quasi-blocage des exportations de broutards à court terme et pénalise les éleveurs. La Fédération française des commerçants en bestiaux appelle à retrouver des conditions normales d'échange.",
+   "pourquoi": "Ces contraintes sanitaires pèsent lourdement sur la filière bovine française en bloquant ses débouchés vers l'un de ses principaux acheteurs, ce qui risque de faire chuter le prix des jeunes veaux.",
+   "a_retenir": [
+    "L'Espagne est redevenue indemne du sérotype 8 de la MHE.",
+    "Un test PCR négatif ou la vaccination sont désormais exigés.",
+    "Les exportations françaises de broutards sont fortement perturbées."
+   ],
+   "notion": {
+    "terme": "Maladie hémorragique épizootique (MHE)",
+    "definition": "Maladie vectorielle virale touchant les ruminants, transmise par des moucherons, dont le statut sanitaire réglemente les flux commerciaux internationaux."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "La France Agricole",
+     "titre": "Les exigences sanitaires espagnoles bloquent les exportations de bovins",
+     "url": "https://www.lafranceagricole.fr/sante-et-bien-etre-animal/article/907129/les-exigences-sanitaires-espagnoles-bloquent-les-exportations-de-bovins",
+     "langue": "fr",
+     "publie": "2026-12-08T15:59:00Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "MHE : l’Espagne déclarée indemne du sérotype 8, la FFCB appelle à retrouver des « conditions normales d’exportation »",
+     "url": "https://www.reussir.fr/articles/mhe-lespagne-declaree-indemne-du-serotype-8-la-ffcb-appelle-retrouver-des-conditions",
+     "langue": "fr",
+     "publie": "2026-12-08T15:40:36Z"
+    },
+    {
+     "media": "Web-agri",
+     "titre": "Le retour du statut indemne MHE-8 en Espagne complique l’export de broutards",
+     "url": "https://www.web-agri.fr/vaches-allaitantes-pmtva/article/907143/le-retour-du-statut-indemne-mhe-8-en-espagne-complique-l-export-de-broutards",
+     "langue": "fr",
+     "publie": "2026-12-08T16:33:00Z"
+    },
+    {
+     "media": "Web-agri",
+     "titre": "MHE-8 : le retour des contraintes sanitaires espagnoles pèse sur les broutards",
+     "url": "https://www.web-agri.fr/prix-en-elevage/article/907136/retour-des-pcr-et-de-la-desinsectisation-pour-l-export-de-broutards-vers-l-espag",
+     "langue": "fr",
+     "publie": "2026-12-09T08:32:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "categorie": "France",
+   "theme": "Prix alimentaires & distribution",
+   "titre": "Un tiers des industriels de l'agroalimentaire dans le rouge en 2025",
+   "resume": "Selon une étude de la Banque de France réalisée pour l'Ania et dévoilée en décembre 2026, 30 % des entreprises agro-industrielles françaises affichaient des pertes l'année dernière. Alors que s'ouvrent les négociations commerciales 2027, le secteur tire la sonnette d'alarme face au décrochage de sa rentabilité et demande un allègement des charges ainsi qu'un rééquilibrage des relations avec la grande distribution.",
+   "pourquoi": "Les difficultés financières des industriels risquent d'impacter leur capacité à investir et à rémunérer correctement les producteurs agricoles en amont lors des négociations de prix.",
+   "a_retenir": [
+    "30 % des entreprises agro-industrielles étaient en perte en 2025.",
+    "L'Ania alerte sur le décrochage de la compétitivité du secteur.",
+    "Les négociations commerciales 2027 se déroulent dans un climat très tendu."
+   ],
+   "notion": {
+    "terme": "Négociations commerciales",
+    "definition": "Discussions annuelles obligatoires entre les industriels de l'agroalimentaire et la grande distribution pour fixer les prix et les conditions de vente des produits."
+   },
+   "nb_medias": 4,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Négociations commerciales, présidentielle : l'agroalimentaire tire la sonnette d'alarme",
+     "url": "https://www.terre-net.fr/agroalimentaire/article/907151/negociations-commerciales-presidentielle-l-agroalimentaire-tire-la-sonnette-d-alarme",
+     "langue": "fr",
+     "publie": "2026-12-09T08:33:00Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "« On est à un point de bascule » : un tiers des industriels français de l’alimentaire dans le rouge en 2025",
+     "url": "https://www.lefigaro.fr/societes/on-est-a-un-point-de-bascule-un-tiers-des-industriels-francais-de-l-alimentaire-dans-le-rouge-en-2025-20261209",
+     "langue": "fr",
+     "publie": "2026-12-09T06:00:00Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "Agroindustrie : le lobby alerte sur la mauvaise santé du secteur et présente ses propositions pour la présidentielle",
+     "url": "https://www.liberation.fr/economie/agroindustrie-le-lobby-alerte-sur-la-mauvaise-sante-du-secteur-et-presente-ses-propositions-pour-la-presidentielle-20261209_IFWX3TK2N5DQVEAWERM3YASRXM/",
+     "langue": "fr",
+     "publie": "2026-12-09T17:09:27Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Négociations commerciales : les industriels de l’agroalimentaire inquiets face aux premières offres des distributeurs",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/09/negociations-commerciales-les-industriels-de-l-agroalimentaire-inquiets-face-aux-premieres-offres-des-distributeurs_6819838_3234.html",
+     "langue": "fr",
+     "publie": "2026-12-09T19:02:58Z"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "categorie": "International",
+   "theme": "Politique agricole",
+   "titre": "L'UE propose d'interdire l'élevage de volailles en cage",
+   "resume": "La Commission européenne a présenté le 9 décembre 2026 un train de mesures sur le bien-être animal prévoyant notamment l'interdiction de l'élevage en cage des volailles d'ici douze ans. Si cette avancée historique est saluée par les associations de protection animale, elle est jugée insuffisante sur la question des densités d'élevage, tandis que les producteurs devront s'adapter à de nouvelles normes d'investissement.",
+   "pourquoi": "Cette décision va contraindre l'ensemble des éleveurs européens à modifier profondément leurs modes de production, entraînant des coûts de restructuration importants pour la filière avicole.",
+   "a_retenir": [
+    "L'interdiction des cages pour les volailles est programmée d'ici 12 ans.",
+    "La proposition a été officialisée par Bruxelles le 9 décembre 2026.",
+    "Les associations regrettent l'absence de mesures sur les densités."
+   ],
+   "notion": {
+    "terme": "Bien-être animal",
+    "definition": "Ensemble des réglementations visant à garantir de meilleures conditions de vie et d'abattage aux animaux d'élevage."
+   },
+   "nb_medias": 4,
+   "sources": [
+    {
+     "media": "La Croix",
+     "titre": "Poules en cage, fourrure… Ce que l’UE propose pour le bien-être animal",
+     "url": "https://www.la-croix.com/economie/poules-en-cage-fourrure-ce-que-l-ue-propose-pour-le-bien-etre-animal-20261209",
+     "langue": "fr",
+     "publie": "2026-12-09T15:49:11Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "L’Union européenne veut interdire l’élevage en cage des volailles et le broyage des poussins",
+     "url": "https://www.liberation.fr/environnement/alimentation/lunion-europeenne-veut-interdire-lelevage-en-cage-des-volailles-et-le-broyage-des-poussins-20261209_R2IUJYUVHJH4PA56AG2BWSK6AY/",
+     "langue": "fr",
+     "publie": "2026-12-09T17:09:10Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Bien-être animal : la Commission européenne engage une interdiction historique des cages pour les volailles mais ne s’attaque pas aux densités des élevages",
+     "url": "https://www.lemonde.fr/planete/article/2026/12/09/bien-etre-animal-la-commission-europeenne-engage-une-interdiction-historique-des-cages-pour-les-volailles-mais-ne-s-attaque-pas-aux-densites-des-elevages_6819850_3244.html",
+     "langue": "fr",
+     "publie": "2026-12-09T21:30:08Z"
+    },
+    {
+     "media": "Agriland",
+     "titre": "EU proposes ban on poultry cages and killing of day-old chicks",
+     "url": "https://www.agriland.ie/farming-news/eu-proposes-ban-on-poultry-cages-and-killing-of-day-old-chicks/",
+     "langue": "en",
+     "publie": "2026-12-09T17:30:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "categorie": "International",
+   "theme": "Céréales & oléagineux",
+   "titre": "Les cours du blé sous la pression des récoltes de l'hémisphère Sud",
+   "resume": "Les prix du blé continuent de reculer sur les marchés mondiaux et européens, le contrat Euronext se rapprochant des 235 €/t. Cette baisse est accentuée par l'arrivée massive des moissons en provenance de l'hémisphère Sud, notamment en Australie et en Argentine, dont les productions s'avèrent plus abondantes qu'anticipé, compensant largement le déficit des récoltes de l'hémisphère Nord.",
+   "pourquoi": "L'afflux de volumes concurrents sur le marché mondial pèse sur les revenus des cerealiculteurs européens et américains à l'approche de l'hiver.",
+   "a_retenir": [
+    "Le blé Euronext a reculé sous les 235-240 €/t.",
+    "L'Argentine et l'Australie affichent de très bonnes récoltes.",
+    "Les marchés restent prudents dans l'attente du prochain rapport de l'USDA."
+   ],
+   "notion": {
+    "terme": "Marché à terme",
+    "definition": "Marché financier où l'on négocie des contrats standardisés de matières premières pour livraison future, servant de référence mondiale pour la formation des prix."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "Réussir",
+     "titre": "Les prix du blé, de l’orge et du maïs ont reculé la semaine dernière en France",
+     "url": "https://www.reussir.fr/articles/les-prix-du-ble-de-lorge-et-du-mais-ont-recule-la-semaine-derniere-en-france",
+     "langue": "fr",
+     "publie": "2026-12-08T13:58:04Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Le blé US reste dans le rouge à Chicago",
+     "url": "https://www.terre-net.fr/prix-des-cereales/article/907089/le-ble-us-reste-dans-le-rouge-a-chicago",
+     "langue": "fr",
+     "publie": "2026-12-08T08:00:00Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Le blé Euronext retombe sur les 235 €/t",
+     "url": "https://www.terre-net.fr/prix-des-cereales/article/907114/le-ble-euronext-retombe-sur-les-235-t",
+     "langue": "fr",
+     "publie": "2026-12-08T13:00:00Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Les prix du blé ont perdu 10 €/t sur Euronext depuis début décembre",
+     "url": "https://www.terre-net.fr/prix-des-cereales/article/907194/les-prix-du-ble-ont-perdu-dix-euros-tonne-sur-euronext-depuis-debut-decembre",
+     "langue": "fr",
+     "publie": "2026-12-09T17:00:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 5,
+   "categorie": "France",
+   "theme": "Prix alimentaires & distribution",
+   "titre": "Alerte sanitaire sur des contaminants chimiques alimentaires",
+   "resume": "Deux études françaises publiées le 8 décembre 2026, basées notamment sur la cohorte NutriNet-Santé, révèlent que l'exposition aux contaminants chimiques issus des emballages et aux colorants alimentaires est associée à des risques accrus d'hypertension et de maladies chroniques. Les chercheurs et associations demandent un renforcement de l'encadrement réglementaire de ces substances dans l'alimentation.",
+   "pourquoi": "Ces révélations renforcent la pression sur les industriels de l'agroalimentaire pour modifier leurs emballages et formulations, avec des surcoûts potentiels à la clé.",
+   "a_retenir": [
+    "Deux études majeures ont été publiées le 8 décembre 2026.",
+    "Les contaminants d'emballages et colorants sont mis en cause.",
+    "Un risque accru de maladies cardiovasculaires et d'hypertension est pointé."
+   ],
+   "notion": {
+    "terme": "Contaminant chimique",
+    "definition": "Substance non intentionnellement ajoutée aux denrées alimentaires, pouvant migrer depuis les emballages ou résulter des procédés de fabrication."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "La Croix",
+     "titre": "Alimentation : contaminants et colorants peuvent favoriser certaines maladies chroniques",
+     "url": "https://www.la-croix.com/sante/alimentation-contaminants-et-colorants-pourraient-favoriser-certaines-maladies-chroniques-20261208",
+     "langue": "fr",
+     "publie": "2026-12-08T07:17:04Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Contaminants chimiques dans l’alimentation : une nouvelle étude confirme les risques pour la santé",
+     "url": "https://www.lemonde.fr/planete/article/2026/12/08/contaminants-chimiques-dans-l-alimentation-une-nouvelle-etude-confirme-les-risques-pour-la-sante_6819324_3244.html",
+     "langue": "fr",
+     "publie": "2026-12-08T04:00:15Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "Colorants et contaminants alimentaires : l’Inserm pointe des «associations» inquiétantes avec l’hypertension et les maladies cardiovasculaires",
+     "url": "https://www.liberation.fr/societe/sante/colorants-et-contaminants-alimentaires-linserm-pointe-des-associations-inquietantes-avec-lhypertension-et-les-maladies-cardiovasculaires-20261208_BS7X7FSFFBB6TKWBFXJQKWHPGU/",
+     "langue": "fr",
+     "publie": "2026-12-08T04:30:00Z"
+    },
+    {
+     "media": "La Croix",
+     "titre": "Environnement, alimentation, « juste soin »… les nouveaux horizons du Comité d’éthique",
+     "url": "https://www.la-croix.com/societe/environnement-alimentation-juste-soin-les-nouveaux-horizons-du-comite-d-ethique-20261208",
+     "langue": "fr",
+     "publie": "2026-12-08T18:42:21Z"
+    }
+   ]
+  },
+  {
+   "rang": 6,
+   "categorie": "France",
+   "theme": "Climat & récoltes",
+   "titre": "Nappes phréatiques : 60 % des points sous les normales en décembre",
+   "resume": "D'après le bulletin du BRGM publié le 1er décembre 2026, la situation des nappes phréatiques françaises reste préoccupante malgré des pluies excédentaires en novembre. Soixante pour cent des points d'observation demeurent sous les normales de saison, prolongeant les inquiétudes pour la gestion future de la ressource en eau en agriculture après une année marquée par la sécheresse.",
+   "pourquoi": "La persistance de nappes déficitaires fragilise la production agricole et l'irrigation pour les prochaines campagnes, menaçant les rendements de certaines cultures.",
+   "a_retenir": [
+    "60 % des nappes phréatiques restent sous les normales en décembre 2026.",
+    "Les pluies de novembre n'ont pas suffi à combler le déficit de fond.",
+    "Le BRGM qualifie la situation de toujours préoccupante."
+   ],
+   "notion": {
+    "terme": "Nappe phréatique",
+    "definition": "Réservoir d'eau souterrain alimenté par les précipitations, indispensable pour l'alimentation en eau potable et l'irrigation agricole."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "60 % des nappes restent sous les normales",
+     "url": "https://www.terre-net.fr/irrigation/article/907120/la-situation-des-nappes-phreatiques-reste-degradee",
+     "langue": "fr",
+     "publie": "2026-12-08T14:45:00Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "Nappes phréatiques au 1er décembre : situation toujours préoccupante avec 60 % des points d’observation au-dessous des normales",
+     "url": "https://www.reussir.fr/articles/nappes-phreatiques-au-1er-decembre-situation-toujours-preoccupante-avec-60-des-points",
+     "langue": "fr",
+     "publie": "2026-12-09T15:43:21Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Sécheresse en France : va-t-on manquer d’eau ?",
+     "url": "https://www.lemonde.fr/podcasts/article/2026/12/08/secheresse-en-france-va-t-on-manquer-d-eau_6819323_5463015.html",
+     "langue": "fr",
+     "publie": "2026-12-08T04:00:15Z"
+    }
+   ]
+  },
+  {
+   "rang": 7,
+   "categorie": "International",
+   "theme": "Entreprises agroalimentaires",
+   "titre": "Nestlé cible d'une cyberattaque avec demande de rançons",
+   "resume": "Le géant agroalimentaire suisse Nestlé a confirmé au début du mois de décembre 2026 enquêter sur un incident de cybersécurité. Un groupe de cybercriminels, baptisé Emperador, revendique l'attaque et réclame une rançon de 80 millions de dollars sous peine de divulguer des documents et fichiers confidentiels.",
+   "pourquoi": "Cet incident met en lumière la vulnérabilité des multinationales de l'alimentation face aux cybermenaces, pouvant impacter la gestion de leurs chaînes d'approvisionnement et leurs données stratégiques.",
+   "a_retenir": [
+    "Nestlé fait l'objet d'une enquête pour cyberattaque.",
+    "Le groupe de pirates Emperador réclame 80 millions de dollars.",
+    "Les opérations industrielles ne seraient pour l'instant pas affectées."
+   ],
+   "notion": {
+    "terme": "Rançongiciel (ransomware)",
+    "definition": "Logiciel malveillant qui bloque un système informatique en échange du paiement d'une rançon."
+   },
+   "nb_medias": 4,
+   "sources": [
+    {
+     "media": "FoodNavigator",
+     "titre": "Nestlé cyberattack: What we know so far",
+     "url": "https://www.foodnavigator.com/Article/2026/12/08/nestle-investigates-cyberattack-amid-ransom-claim/",
+     "langue": "en",
+     "publie": "2026-12-08T10:30:38Z"
+    },
+    {
+     "media": "FoodNavigator",
+     "titre": "Nestlé investigates cyberattack as ransomware gang demands $80M",
+     "url": "https://www.foodmanufacture.co.uk/Article/2026/12/08/nestle-hit-by-suspected-cyberattack-after-80m-ransom-demand/",
+     "langue": "en",
+     "publie": "2026-12-08T10:25:57Z"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
+     "url": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
+     "langue": "en",
+     "publie": "2026-12-08T12:00:31Z"
+    },
+    {
+     "media": "Agriland",
+     "titre": "Nestlé investigating ‘indications’ of cybersecurity incident",
+     "url": "https://www.agriland.ie/farming-news/nestle-investigating-indications-of-cybersecurity-incident/",
+     "langue": "en",
+     "publie": "2026-12-08T08:55:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 8,
+   "categorie": "France",
+   "theme": "Élevage & viande",
+   "titre": "La sécheresse 2026 a lourdement alourdi les charges en élevage",
+   "resume": "Selon une estimation de l'Institut de l'élevage dévoilée en décembre 2026, la sécheresse et les canicules de l'été 2026 ont généré un surcoût considérable pour les éleveurs bovins viande, oscillant entre 175 et 800 € par UGB selon les exploitations. Pour les éleveurs laitiers, l'impact est chiffré entre 30 et 160 € pour 1 000 litres, accentuant la baisse des revenus.",
+   "pourquoi": "L'explosion des charges liées à l'achat de fourrages et à la baisse de productivité pèse directement sur la rentabilité des exploitations d'élevage déjà fragilisées.",
+   "a_retenir": [
+    "Le surcoût va jusqu'à 800 € par UGB en bovin viande.",
+    "Les éleveurs laitiers subissent une hausse de 30 à 160 €/1 000 l.",
+    "L'Institut de l'élevage pointe les conséquences financières des canicules de 2026."
+   ],
+   "notion": {
+    "terme": "Unité de gros bétail (UGB)",
+    "definition": "Unité standard permettant d'agréger différents types de bétail pour comparer la charge animale des exploitations."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "Web-agri",
+     "titre": "La sécheresse 2026 génère jusqu’à 800 € de surcoût par UGB dans les élevages bovin viande",
+     "url": "https://www.web-agri.fr/vaches-allaitantes-pmtva/article/906924/la-secheresse-2026-genere-jusqu-a-800-de-surcout-par-ugb-dans-les-elevages-bovin",
+     "langue": "fr",
+     "publie": "2026-12-08T04:28:00Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "Prix du lait : la FNPL chiffre à 69 €/1 000 l le surcoût de production en 2026",
+     "url": "https://www.reussir.fr/articles/prix-du-lait-la-fnpl-chiffre-69-eur1-000-l-le-surcout-de-production-en-2026",
+     "langue": "fr",
+     "publie": "2026-12-08T15:00:00Z"
+    },
+    {
+     "media": "La France Agricole",
+     "titre": "La sécheresse a coûté entre 30 et 160 €/1 000 litres aux éleveurs laitiers",
+     "url": "https://www.lafranceagricole.fr/prairies-et-fourrages/article/907095/la-secheresse-a-coute-entre-30-et-160-1-000-litres-aux-eleveurs-laitiers",
+     "langue": "fr",
+     "publie": "2026-12-08T07:55:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 9,
+   "categorie": "International",
+   "theme": "Sucre, café & cacao",
+   "titre": "L'Europe confrontée à un déficit sucrier et à la hausse des prix",
+   "resume": "La filière sucrière européenne fait face à une conjoncture difficile en raison d'une baisse de la production de betteraves pour la campagne 2026-2027. Ce recul de la récolte pousse le continent vers le déficit et oblige l'Union européenne à importer du sucre supplémentaire sur un marché mondial aux prix soutenus et volatils.",
+   "pourquoi": "Cette situation renforce la dépendance de l'Europe aux importations extérieures et risque d'alimenter l'inflation sur les produits alimentaires finis pour les consommateurs.",
+   "a_retenir": [
+    "La production européenne de betterave recule pour la campagne 2026-2027.",
+    "L'Europe doit recourir massivement aux importations.",
+    "Les cours du sucre subissent les tensions sur l'offre mondiale."
+   ],
+   "notion": {
+    "terme": "Bilan prévisionnel",
+    "definition": "Estimation comptable des volumes disponibles (production, stocks) par rapport aux utilisations (consommation, exportation) pour une campagne agricole."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "Réussir",
+     "titre": "Les cours du sucre à un plus bas recule avec la hausse de la production en Inde",
+     "url": "https://www.reussir.fr/articles/les-cours-du-sucre-un-plus-bas-recule-avec-la-hausse-de-la-production-en-inde",
+     "langue": "fr",
+     "publie": "2026-12-08T13:45:35Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "L'Europe contrainte d'importer davantage de sucre au prix fort",
+     "url": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261208-l-europe-contrainte-d-importer-davantage-de-sucre-au-prix-fort",
+     "langue": "fr",
+     "publie": "2026-12-08T05:09:49Z"
+    },
+    {
+     "media": "BBC News",
+     "titre": "Could climate change push up sugar prices?",
+     "url": "https://www.bbc.co.uk/news/articles/cj4gndlx5e7wo",
+     "langue": "en",
+     "publie": "2026-12-09T06:25:53Z"
+    }
+   ]
+  },
+  {
+   "rang": 10,
+   "categorie": "France",
+   "theme": "Politique agricole",
+   "titre": "La Coordination rurale pose ses conditions pour la présidentielle",
+   "resume": "À l'occasion de son congrès national tenu dans le Cantal début décembre 2026, le syndicat agricole Coordination rurale a présenté six demandes d'engagements à destination des futurs candidats à l'élection présidentielle ainsi qu'un « pacte de patriotisme alimentaire » exigé de la grande distribution, tout en multipliant les actions syndicales ciblées en région.",
+   "pourquoi": "Le syndicat cherche à peser dans le débat politique à l'approche de la présidentielle de 2027 en capitalisant sur le mécontentement des agriculteurs face aux marges de la grande distribution et aux contraintes économiques.",
+   "a_retenir": [
+    "La Coordination rurale tient son congrès dans le Cantal.",
+    "Six demandes d'engagements sont présentées pour la présidentielle 2027.",
+    "Un pacte de patriotisme alimentaire est réclamé à la grande distribution."
+   ],
+   "notion": {
+    "terme": "Syndicalisme agricole",
+    "definition": "Organisation de défense des intérêts professionnels des agriculteurs, structurée en différents syndicats représentatifs en France."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Un congrès sous forme d'épreuve du feu pour la Coordination rurale",
+     "url": "https://www.terre-net.fr/coordination-rurale/article/907091/congres-de-la-coordination-rurale",
+     "langue": "fr",
+     "publie": "2026-12-08T09:25:00Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Présidentielle, négociations commerciales : la Coordination Rurale veut imprimer sa marque",
+     "url": "https://www.terre-net.fr/coordination-rurale/article/907092/interview-bertrand-venteau-president-cr",
+     "langue": "fr",
+     "publie": "2026-12-08T12:15:00Z"
+    },
+    {
+     "media": "La Dépêche",
+     "titre": "Des tracteurs et des banderoles devant les grandes surfaces : pourquoi les agriculteurs se sont-ils réunis en pleine nuit au sud de Toulouse ?",
+     "url": "https://www.ladepeche.fr/2026/12/08/des-tracteurs-et-des-banderoles-devant-les-grandes-surfaces-pourquoi-les-agriculteurs-se-sont-ils-reunis-en-pleine-nuit-au-sud-de-toulouse-13692752.php",
+     "langue": "fr",
+     "publie": "2026-12-08T16:12:22Z"
+    },
+    {
+     "media": "La Dépêche",
+     "titre": "Agriculture. La CR12 mobilisée sur les négociations commerciales entre distributeurs et producteurs",
+     "url": "https://www.ladepeche.fr/2026/12/09/agriculture-la-cr12-mobilisee-sur-les-negociations-commerciales-entre-distributeurs-et-producteurs-13693632.php",
+     "langue": "fr",
+     "publie": "2026-12-09T05:12:08Z"
+    }
+   ]
+  }
+ ]
+}
