@@ -18,7 +18,10 @@ def main() -> None:
     ed.add_argument("--sans-ia", action="store_true", help="forcer le mode simple, sans Claude")
     ed.add_argument("--prompt", metavar="FICHIER", help="écrire la demande destinée à Claude dans FICHIER, sans l'envoyer")
     ed.add_argument("--reponse", metavar="FICHIER", help="utiliser une réponse JSON de Claude déjà obtenue (tests)")
-    ed.add_argument("--maintenant", metavar="DATE_ISO", help="date de génération imposée, ex. 2026-12-01T04:30:00Z (tests)")
+    ed.add_argument("--maintenant", metavar="DATE_ISO",
+                    help="date de génération imposée, ex. 2026-12-01T04:30:00Z (pour refaire une édition passée)")
+    ed.add_argument("--rattrapage", action="store_true",
+                    help="ne rien faire si l'édition du jour a déjà été rédigée par l'IA")
     args = parseur.parse_args()
 
     if args.commande == "collecte":
