@@ -42,6 +42,9 @@ def generer(args) -> None:
     classement.noter(articles, liens)
 
     paris = a_paris(t)
+    if getattr(args, "rattrapage", False) and deja_redigee(paris.date().isoformat(), r.dossier_editions):
+        print(f"[{r.nom}] L'édition du jour a déjà été rédigée par l'IA : rien à rattraper.")
+        return
     jour_edition = paris.weekday() in JOURS_EDITION
     titre = f"Édition {'du' if jour_edition else 'spéciale du'} {date_longue(paris)}"
     periode_texte = f"du {date_moyenne(a_paris(debut))} au {date_moyenne(paris)}"
@@ -264,6 +267,15 @@ def infos_mode_simple(articles: list[dict], liens: list[dict], par_flux: dict, p
         info["rang"] = rang
         del info["_score"]
     return infos, "Les sujets les plus repris par les médias pendant la période, sélectionnés automatiquement."
+
+
+def deja_redigee(date_du_jour: str, dossier: Path) -> bool:
+    """Vrai si l'édition de ce jour existe et a été rédigée par l'IA (pas en mode simple)."""
+    index = dossier / "index.json"
+    if not index.exists():
+        return False
+    editions = json.loads(index.read_text(encoding="utf-8")).get("editions", [])
+    return any(e.get("date") == date_du_jour and e.get("mode") == "ia" for e in editions)
 
 
 def edition_precedente(date_du_jour: str, dossier: Path = config.DOSSIER_EDITIONS) -> dict | None:
