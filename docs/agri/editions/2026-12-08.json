@@ -7,28 +7,36 @@
  "speciale": false,
  "periode": {
   "debut": "2026-12-03T04:00:00Z",
-  "fin": "2026-12-08T05:24:51Z",
+  "fin": "2026-12-08T05:23:00Z",
   "texte": "du jeudi 3 décembre à 5 h au mardi 8 décembre à 6 h"
  },
- "generee_le": "2026-12-08T05:24:51Z",
- "mode": "simple",
- "modele": null,
- "accroche": "Les sujets les plus repris par les médias pendant la période, sélectionnés automatiquement.",
- "avertissement": "L'IA n'a pas pu rédiger cette édition (aucun modèle Gemini gratuit n'a répondu (gemini-3.8-flash : HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. ; gemini-3.5-flash-lite : HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. ; gemini-)).",
+ "generee_le": "2026-12-08T05:23:00Z",
+ "mode": "ia",
+ "modele": "gemini-3.5-flash-lite",
+ "accroche": "Entre hausses du prix du lait négociées en amont et pressions baissières sur les marchés mondiaux des céréales, l'actualité agricole oscille entre soulagements tarifaires et inquiétudes climatiques et budgétaires.",
+ "avertissement": null,
  "stats": {
-  "articles": 494,
+  "articles": 499,
   "medias": 26,
-  "envoyes_ia": 0
+  "envoyes_ia": 499
  },
  "infos": [
   {
+   "rang": 1,
    "categorie": "France",
-   "theme": "",
-   "titre": "Lactalis acte une hausse du prix du lait en 2027 sur une partie des volumes",
-   "resume": "Lactalis et les organisations de producteurs se sont entendus sur une augmentation de 14,3 €/1 000 l sur le prix du lait dédié aux produits de grande consommation en 2027.",
-   "pourquoi": "",
-   "a_retenir": [],
-   "notion": null,
+   "theme": "Lait",
+   "titre": "Lactalis accorde une hausse du prix du lait pour 2027",
+   "resume": "Lactalis et les organisations de producteurs ont conclu un accord sur une augmentation de 14,30 euros par 1 000 litres du prix du lait destiné aux produits de grande consommation, applicable dès le 1er mars 2027. Cette revalorisation, qui représente un gain estimé entre 300 et 400 euros par mois pour les éleveurs, a été actée en amont de l'ouverture des négociations commerciales entre industriels et distributeurs pour soutenir les exploitations face aux conséquences de la sécheresse.",
+   "pourquoi": "Cette mesure permet d'apporter une bouffée d'oxygène aux éleveurs laitiers confrontés à la hausse de leurs charges et aux difficultés climatiques de l'année 2026. Elle fixe de nouveaux repères tarifaires avant le bras de fer des négociations commerciales.",
+   "a_retenir": [
+    "Hausse de 14,30 € pour 1 000 litres de lait.",
+    "Application prévue au 1er mars 2027.",
+    "Gain estimé entre 300 et 400 € par mois pour les éleveurs."
+   ],
+   "notion": {
+    "terme": "Négociations commerciales",
+    "definition": "Discussions annuelles obligatoires entre les industriels de l'agroalimentaire et la grande distribution pour fixer les prix et les conditions de vente des produits."
+   },
    "nb_medias": 5,
    "sources": [
     {
@@ -46,37 +54,235 @@
      "publie": "2026-12-05T07:30:00Z"
     },
     {
-     "media": "Sud Ouest",
-     "titre": "Lactalis acte une hausse du prix d’une partie du lait acheté aux éleveurs",
-     "url": "https://www.sudouest.fr/economie/alimentation/lactalis-acte-une-hausse-du-prix-d-une-partie-du-lait-achete-aux-eleveurs-31792735.php",
-     "langue": "fr",
-     "publie": "2026-12-05T07:10:01Z"
-    },
-    {
      "media": "Le Figaro",
      "titre": "Lactalis acte une hausse du prix d'une partie du lait acheté aux éleveurs à partir de mars 2027",
      "url": "https://www.lefigaro.fr/conjoncture/lactalis-acte-une-hausse-du-prix-d-une-partie-du-lait-achete-aux-eleveurs-20261205",
      "langue": "fr",
      "publie": "2026-12-05T10:29:08Z"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "categorie": "International",
+   "theme": "Céréales & oléagineux",
+   "titre": "L'indice FAO des prix alimentaires en baisse en novembre",
+   "resume": "Les prix mondiaux des denrées alimentaires ont reculé en novembre pour le deuxième mois consécutif, selon le rapport publié par la FAO. Cette baisse globale de 3,2 % pour les céréales est principalement portée par le repli des cours du maïs, du blé et du sucre sur les marchés internationaux.",
+   "pourquoi": "Ce recul soulage temporairement les pays importateurs nets de denrées alimentaires et les consommateurs confrontés à l'inflation, tout en pesant sur les revenus des producteurs mondiaux de matières premières.",
+   "a_retenir": [
+    "Indice FAO en baisse en novembre 2026.",
+    "Recul de 3,2 % pour les prix des céréales d'un mois sur l'autre.",
+    "Entraîné notamment par la baisse du maïs et du sucre."
+   ],
+   "notion": {
+    "terme": "Indice FAO des prix des aliments",
+    "definition": "Indicateur mensuel mesurant la variation des cours internationaux d'un panier de produits alimentaires de base (céréales, oléagineux, produits laitiers, viande, sucre)."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "World Grain",
+     "titre": "FAO Food Price Index dips in November",
+     "url": "https://www.world-grain.com/articles/23527-fao-food-price-index-dips-in-november",
+     "langue": "en",
+     "publie": "2026-12-04T12:56:51Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Avec la baisse des céréales et du sucre, les prix alimentaires mondiaux reculent en novembre",
+     "url": "https://www.terre-net.fr/prix-des-cereales/article/907012/avec-la-baisse-des-cereales-et-du-sucre-les-prix-alimentaires-mondiaux-reculent-",
+     "langue": "fr",
+     "publie": "2026-12-04T13:55:00Z"
+    },
+    {
+     "media": "FAO",
+     "titre": "FAO Food Price Index declines in November, led by maize and sugar prices",
+     "url": "https://www.fao.org/newsroom/detail/fao-food-price-index-declines-in-november--led-by-maize-and-sugar-prices/en",
+     "langue": "en",
+     "publie": "2026-12-04T09:49:58Z"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "categorie": "France",
+   "theme": "Politique agricole",
+   "titre": "Le Sénat s'oppose au gouvernement sur le photovoltaïque",
+   "resume": "Les sénateurs ont rejeté à l'unanimité le 6 décembre la mesure introduite par le gouvernement dans le projet de loi de finances visant à résilier ou renégocier à la baisse les contrats historiques d'achat d'électricité photovoltaïque (S06 et S10). Cette décision marque un front commun des élus pour protéger les revenus annexes de nombreux agriculteurs.",
+   "pourquoi": "La remise en cause de ces contrats garantis menaçait la stabilité financière d'exploitations agricoles ayant investi dans le solaire, provoquant une vive fronde des parlementaires et des syndicats.",
+   "a_retenir": [
+    "Rejet unanime par le Sénat le 6 décembre 2027 (budget 2027).",
+    "Contrats visés : dispositifs historiques S06 et S10.",
+    "Enjeu majeur pour les revenus et l'agrivoltaïsme."
+   ],
+   "notion": {
+    "terme": "Obligation d'achat",
+    "definition": "Dispositif par lequel EDF ou une autre entreprise publique est contrainte d'acheter l'électricité produite par les installations renouvelables à un tarif fixe et garanti sur une longue période."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "Réussir",
+     "titre": "Photovoltaïques : le Sénat s’oppose, à l’unanimité, au projet gouvernemental de résiliation des contrats S06 et S10",
+     "url": "https://www.reussir.fr/articles/photovoltaiques-le-senat-soppose-lunanimite-au-projet-gouvernemental-de-resiliation-des",
+     "langue": "fr",
+     "publie": "2026-12-07T09:28:59Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Le Sénat s'oppose frontalement au gouvernement sur la baisse des contrats photovoltaïques S06 et S10",
+     "url": "https://www.terre-net.fr/energies-renouvelables/article/907043/le-senat-s-oppose-frontalement-au-gouvernement-sur-la-baisse-des-contrats-photov",
+     "langue": "fr",
+     "publie": "2026-12-06T22:00:00Z"
+    },
+    {
+     "media": "Sud Ouest",
+     "titre": "« Une signature est une signature », rappelle le sénateur Michel Masset, qui s’est opposé à la résiliation des contrats d’achat d’électricité solaire que souhaitait réaliser le gouvernement",
+     "url": "https://www.sudouest.fr/economie/energie/une-signature-est-une-signature-rappelle-le-senateur-michel-masset-qui-s-est-oppose-a-la-resiliation-des-contrats-d-achat-d-electricite-solaire-que-souhaitait-realiser-le-gouvernement-31827325.php",
+     "langue": "fr",
+     "publie": "2026-12-07T19:00:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "categorie": "International",
+   "theme": "Climat & récoltes",
+   "titre": "L'Australie et l'Argentine relèvent leurs prévisions de récoltes",
+   "resume": "L'agence australienne Abares a relevé de 13 % sa prévision de récolte de céréales et oléagineux, misant sur une orge record à 20,5 millions de tonnes et un blé à 32 millions de tonnes. De son côté, la Bourse de Buenos Aires a également révisé à la hausse ses estimations pour la production argentine de blé.",
+   "pourquoi": "L'arrivée massive de ces récoltes de l'hémisphère Sud sur le marché mondial renforce la concurrence internationale et pèse sur les cours boursiers du blé à Chicago et sur Euronext.",
+   "a_retenir": [
+    "Australie : blé à 32 Mt et orge record à 20,5 Mt.",
+    "Révision à la hausse également confirmée en Argentine.",
+    "Pression accrue sur les prix mondiaux du blé."
+   ],
+   "notion": {
+    "terme": "Hémisphère Sud",
+    "definition": "Zone géographique dont les récoltes de blé et d'orge ont lieu en fin d'année civile, venant concurrencer les stocks de l'hémisphère Nord sur le marché mondial."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "La récolte argentine est à son tour revue à la hausse",
+     "url": "https://www.terre-net.fr/partenaire-lemarketlive/article/907020/la-recolte-argentine-est-a-son-tour-revue-a-la-hausse",
+     "langue": "fr",
+     "publie": "2026-12-04T15:00:00Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Moisson 2026 en Australie : orge record, blé en recul et colza en hausse",
+     "url": "https://www.terre-net.fr/prix-des-cereales/article/906960/moisson-2026-en-australie-orge-record-ble-en-recul-et-colza-en-hausse",
+     "langue": "fr",
+     "publie": "2026-12-04T17:00:00Z"
+    },
+    {
+     "media": "Grain Central",
+     "titre": "ABARES lifts summer-crop forecast 800,000t to 4.2Mt",
+     "url": "https://www.graincentral.com/news/abares-lifts-summer-crop-forecast-800000t-to-4-2mt/",
+     "langue": "en",
+     "publie": "2026-12-03T03:00:56Z"
+    }
+   ]
+  },
+  {
+   "rang": 5,
+   "categorie": "France",
+   "theme": "Intrants & énergie",
+   "titre": "Incursion de militants anti-pesticides dans une usine Syngenta",
+   "resume": "Une centaine de militants opposés aux produits phytosanitaires s'est introduite lundi 7 décembre dans une usine du groupe Syngenta située dans le Gard. Les activistes ont mis le site hors service en pulvérisant du purin d'ortie sur le matériel informatique avant d'être évacués par les gendarmes.",
+   "pourquoi": "Cette action coup de poing illustre les tensions persistantes autour de l'utilisation des pesticides et de la souveraineté agro-industrielle en France, dans un contexte d'opposition entre écologistes et acteurs du monde agricole.",
+   "a_retenir": [
+    "Lieu : usine Syngenta à Aigues-Vives dans le Gard.",
+    "Date : lundi 7 décembre 2026.",
+    "Mode d'action : intrusion, blocage et dégradations symboliques au purin d'ortie."
+   ],
+   "notion": {
+    "terme": "Produits phytosanitaires",
+    "definition": "Produits chimiques ou naturels utilisés pour protéger les cultures contre les parasites, les maladies ou les mauvaises herbes (pesticides, fongicides, herbicides)."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Des militants pénètrent dans une usine Syngenta dans le Gard",
+     "url": "https://www.terre-net.fr/confederation-paysanne/article/907056/des-militants-penetrent-dans-une-usine-de-pesticides-du-gard",
+     "langue": "fr",
+     "publie": "2026-12-07T11:19:00Z"
+    },
+    {
+     "media": "La France Agricole",
+     "titre": "Une usine de Syngenta mise hors service par du purin d’ortie",
+     "url": "https://www.lafranceagricole.fr/confederation-paysanne/article/907085/une-usine-de-syngenta-mise-hors-service-par-du-purin-d-ortie",
+     "langue": "fr",
+     "publie": "2026-12-07T16:06:00Z"
     },
     {
      "media": "franceinfo",
-     "titre": "Le groupe Lactalis revalorise une partie du prix du lait payé aux éleveurs français à partir du 1er mars 2027",
-     "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/le-groupe-lactalis-revalorise-une-partie-du-prix-du-lait-paye-aux-eleveurs-francais-a-partir-du-1er-mars-2027_8315334.html",
+     "titre": "Une centaine de militants se sont introduits sur un site Seveso seuil haut à Aigues-Vives, pour protester contre l'utilisation de pesticides",
+     "url": "https://www.franceinfo.fr/environnement/transition-ecologique-de-l-agriculture/pesticides/une-centaine-de-militants-se-sont-introduits-sur-un-site-seveso-seuil-haut-a-aigues-vives-pour-protester-contre-l-utilisation-de-pesticides_8318136.html",
      "langue": "fr",
-     "publie": "2026-12-04T19:37:28Z"
+     "publie": "2026-12-07T10:28:54Z"
     }
-   ],
-   "rang": 1
+   ]
   },
   {
+   "rang": 6,
+   "categorie": "International",
+   "theme": "Entreprises agroalimentaires",
+   "titre": "Hershey rachète Built Brands pour 2,8 milliards de dollars",
+   "resume": "Le géant américain de la confiserie Hershey a annoncé l'acquisition de Built Brands pour un montant de 2,8 milliards de dollars. Cette opération stratégique permet au groupe de consolider sa position sur le marché en forte croissance des barres protéinées et des en-cas fonctionnels.",
+   "pourquoi": "Les entreprises agroalimentaires cherchent à diversifier leurs portefeuilles vers des segments plus sains et protéinés pour répondre à l'évolution des attentes des consommateurs, quitte à racheter des marques à prix forts.",
+   "a_retenir": [
+    "Montant de l'acquisition : 2,8 milliards de dollars.",
+    "Acquéreur : Hershey.",
+    "Cible : Built Brands (snacks protéinés)."
+   ],
+   "notion": {
+    "terme": "Croissance externe",
+    "definition": "Stratégie d'une entreprise consistant à se développer en rachetant d'autres sociétés plutôt qu'en augmentant sa propre production interne."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "FoodNavigator",
+     "titre": "Hershey’s $2.8B acquisition of Built highlights CPG race to buy growth",
+     "url": "https://www.foodnavigator.com/Article/2026/12/03/takeaways-from-hersheys-acquisition-of-protein-bar-maker-built-for-28b/",
+     "langue": "en",
+     "publie": "2026-12-03T22:47:34Z"
+    },
+    {
+     "media": "Just Food",
+     "titre": "Hershey expands protein portfolio with $2.8bn Built Brands purchase",
+     "url": "https://www.just-food.com/news/hershey-expands-protein-portfolio-with-2-8bn-built-brands-purchase/",
+     "langue": "en",
+     "publie": "2026-12-03T13:21:53Z"
+    },
+    {
+     "media": "Just Food",
+     "titre": "Hershey’s protein-bar track-record overshadows hefty Built Brands deal",
+     "url": "https://www.just-food.com/features/hersheys-protein-bar-track-record-overshadows-hefty-built-brands-deal/",
+     "langue": "en",
+     "publie": "2026-12-04T18:00:59Z"
+    }
+   ]
+  },
+  {
+   "rang": 7,
    "categorie": "France",
-   "theme": "",
-   "titre": "Le Sénat tente de nouveau de supprimer l'Agence Bio",
-   "resume": "Les sénateurs ont adopté vendredi soir un amendement visant à supprimer le budget de fonctionnement 2027 de l'Agence Bio malgré l'avis défavorable du gouvernement et la polémique qu'avait entraîné leur première tentative de supprimer cette agence dans le cadre du budget 2025.",
-   "pourquoi": "",
-   "a_retenir": [],
-   "notion": null,
+   "theme": "Politique agricole",
+   "titre": "Le Sénat vote la suppression du budget de l'Agence Bio",
+   "resume": "Malgré l'avis défavorable du gouvernement, les sénateurs ont adopté vendredi 5 décembre un amendement visant à supprimer le budget de fonctionnement 2027 de l'Agence Bio. C'est la seconde tentative de la chambre haute sur ce dossier qui suste de vives polémiques au sein de la filière biologique.",
+   "pourquoi": "Cette coupe budgétaire fragilise les structures de soutien et de certification de l'agriculture biologique française, dans un contexte de crise de la consommation et de recul des conversions.",
+   "a_retenir": [
+    "Vote du Sénat le vendredi 5 décembre 2026.",
+    "Cible : suppression du budget 2027 de l'Agence Bio.",
+    "Opposition affichée avec le gouvernement."
+   ],
+   "notion": {
+    "terme": "Agriculture biologique",
+    "definition": "Mode de production agricole qui exclut l'usage de produits chimiques de synthèse et d'OGM, privilégiant le respect des équilibres naturels."
+   },
    "nb_medias": 3,
    "sources": [
     {
@@ -100,52 +306,25 @@
      "langue": "fr",
      "publie": "2026-12-05T10:11:57Z"
     }
-   ],
-   "rang": 2
+   ]
   },
   {
-   "categorie": "France",
-   "theme": "",
-   "titre": "La Coordination rurale lève le blocage de l'autoroute A20 dans le Lot",
-   "resume": "Les agriculteurs de la Coordination rurale (CR), 2e syndicat agricole français, ont levé jeudi en fin de journée le barrage qu'ils avaient dressé 48 heures plus tôt sur l'A20, axe autoroutier entre Paris et Toulouse.",
-   "pourquoi": "",
-   "a_retenir": [],
-   "notion": null,
+   "rang": 8,
+   "categorie": "International",
+   "theme": "Céréales & oléagineux",
+   "titre": "StatCan révise en forte baisse la récolte de canola canadien",
+   "resume": "L'organisme statistique canadien StatCan a surpris les marchés en publiant une révision en nette baisse de ses récoltes pour la campagne 2026. La production de canola a notamment été rabotée de 1,8 million de tonnes en raison de rendements inférieurs aux attentes.",
+   "pourquoi": "Cette réduction de l'offre nord-américaine soutient le complexe oléagineux mondial et limite la baisse des prix du colza sur les marchés à terme malgré une conjoncture globalement morose.",
+   "a_retenir": [
+    "Source : StatCan (Canada).",
+    "Baisse de 1,8 million de tonnes pour la récolte de canola.",
+    "Impact : resserrement de l'offre mondiale d'oléagineux."
+   ],
+   "notion": {
+    "terme": "Canola",
+    "definition": "Variété de colza sélectionnée au Canada, dont les graines sont riches en huile et en protéines pour l'alimentation humaine et animale."
+   },
    "nb_medias": 3,
-   "sources": [
-    {
-     "media": "Terre-net",
-     "titre": "La Coordination rurale lève le blocage de l'autoroute A20 dans le Lot",
-     "url": "https://www.terre-net.fr/manifestations/article/906985/la-coordination-rurale-leve-le-blocage-de-l-autoroute-a20-dans-le-lot-",
-     "langue": "fr",
-     "publie": "2026-12-04T08:17:00Z"
-    },
-    {
-     "media": "Sud Ouest",
-     "titre": "Colère des agriculteurs : la CR lève le blocage de l’autoroute A20 dans le Lot",
-     "url": "https://www.sudouest.fr/economie/agriculture/colere-des-agriculteurs/colere-des-agriculteurs-la-cr-leve-le-blocage-de-l-autoroute-a20-dans-le-lot-31776257.php",
-     "langue": "fr",
-     "publie": "2026-12-03T21:57:36Z"
-    },
-    {
-     "media": "La Dépêche",
-     "titre": "\"On ne veut pas perdre le lien et le dialogue\" : la Coordination rurale du Lot s'apprête à lever le blocage de l'autoroute A20 dans les heures qui viennent",
-     "url": "https://www.ladepeche.fr/2026/12/03/il-y-a-eu-enormement-de-pressions-la-coordination-rurale-du-lot-sapprete-a-lever-le-blocage-de-lautoroute-a20-dans-les-heures-qui-viennent-13684549.php",
-     "langue": "fr",
-     "publie": "2026-12-03T14:31:59Z"
-    }
-   ],
-   "rang": 3
-  },
-  {
-   "categorie": "France",
-   "theme": "",
-   "titre": "Le colza Euronext perd plus de 6 €/t",
-   "resume": "Les prix du colza reculent lourdement au sein d’un complexe oléagineux mal orienté, malgré une récolte canadienne révisée à la baisse.",
-   "pourquoi": "",
-   "a_retenir": [],
-   "notion": null,
-   "nb_medias": 2,
    "sources": [
     {
      "media": "Terre-net",
@@ -155,141 +334,74 @@
      "publie": "2026-12-07T13:00:00Z"
     },
     {
-     "media": "Réussir",
-     "titre": "Marché des oléagineux du 4 décembre 2026 : Séance de baisse pour les oléagineux dans le monde",
-     "url": "https://www.reussir.fr/articles/marche-des-oleagineux-du-4-decembre-2026-seance-de-baisse-pour-les-oleagineux-dans-le",
-     "langue": "fr",
-     "publie": "2026-12-07T07:34:03Z"
-    }
-   ],
-   "rang": 4
-  },
-  {
-   "categorie": "France",
-   "theme": "",
-   "titre": "Le Sénat s'oppose frontalement au gouvernement sur la baisse des contrats photovoltaïques S06 et S10",
-   "resume": "Le soutien au photovoltaïque va-t-il devenir un sujet budgétaire ? Les sénateurs se sont fermement opposés dimanche au gouvernement qui souhaite renégocier à la baisse des contrats anciens pour soutenir le secteur, jugés aujourd'hui excessivement rémunérateurs par l'exécutif.",
-   "pourquoi": "",
-   "a_retenir": [],
-   "notion": null,
-   "nb_medias": 2,
-   "sources": [
-    {
-     "media": "Terre-net",
-     "titre": "Le Sénat s'oppose frontalement au gouvernement sur la baisse des contrats photovoltaïques S06 et S10",
-     "url": "https://www.terre-net.fr/energies-renouvelables/article/907043/le-senat-s-oppose-frontalement-au-gouvernement-sur-la-baisse-des-contrats-photov",
-     "langue": "fr",
-     "publie": "2026-12-06T22:00:00Z"
+     "media": "World Grain",
+     "titre": "Canadian wheat, canola crops decline",
+     "url": "https://www.world-grain.com/articles/23532-canadian-wheat-canola-crops-decline",
+     "langue": "en",
+     "publie": "2026-12-07T14:02:39Z"
     },
     {
-     "media": "Réussir",
-     "titre": "Photovoltaïques : le Sénat s’oppose, à l’unanimité, au projet gouvernemental de résiliation des contrats S06 et S10",
-     "url": "https://www.reussir.fr/articles/photovoltaiques-le-senat-soppose-lunanimite-au-projet-gouvernemental-de-resiliation-des",
-     "langue": "fr",
-     "publie": "2026-12-07T09:28:59Z"
-    }
-   ],
-   "rang": 5
-  },
-  {
-   "categorie": "International",
-   "theme": "",
-   "titre": "Le blé Euronext retrouve les 240 €/t",
-   "resume": "Les prix du blé rebondissent sous l’impulsion d’une demande dynamique. La révision à la hausse de la récolte argentine ralentit cependant le mouvement.",
-   "pourquoi": "",
-   "a_retenir": [],
-   "notion": null,
-   "nb_medias": 1,
-   "sources": [
-    {
      "media": "Terre-net",
-     "titre": "Le blé Euronext retrouve les 240 €/t",
-     "url": "https://www.terre-net.fr/prix-des-cereales/article/907016/le-ble-euronext-retrouve-les-240-t",
+     "titre": "StatCan coupe nettement son estimation de récolte de canola",
+     "url": "https://www.terre-net.fr/partenaire-lemarketlive/article/907068/statcan-coupe-nettement-son-estimation-de-recolte-de-canola",
      "langue": "fr",
-     "publie": "2026-12-04T13:00:00Z"
+     "publie": "2026-12-07T15:00:00Z"
     }
-   ],
-   "rang": 6
+   ]
   },
   {
-   "categorie": "International",
-   "theme": "",
-   "titre": "Les prix des céréales soutenus par le Pakistan et les blocages en mer Noire",
-   "resume": "Un gros appel d’offres du Pakistan pour du blé est venu soutenir les cours des céréales en Europe, alors que depuis des mois la Russie et l’Ukraine peinent à exporter. Ceux du soja américain bénéficient d’une reprise des achats chinois.",
-   "pourquoi": "",
-   "a_retenir": [],
-   "notion": null,
-   "nb_medias": 1,
-   "sources": [
-    {
-     "media": "La France Agricole",
-     "titre": "Les prix des céréales soutenus par le Pakistan et les blocages en mer Noire",
-     "url": "https://www.lafranceagricole.fr/conjoncture-cultures/article/906905/les-prix-des-cereales-soutenus-par-le-pakistan-et-les-blocages-en-mer-noire",
-     "langue": "fr",
-     "publie": "2026-12-03T06:33:00Z"
-    }
+   "rang": 9,
+   "categorie": "France",
+   "theme": "Élevage & viande",
+   "titre": "La sécheresse de 2026 pèse lourdement sur les élevages bovins",
+   "resume": "La sécheresse estivale de 2026 continue de générer des surcoûts majeurs pour les éleveurs de bovins viande, estimés entre 175 et 800 euros par unité de gros bétail (UGB) selon les régions, d'après les premières estimations de l'Institut de l'élevage basées sur les réseaux Inosys.",
+   "pourquoi": "L'achat massif de fourrages de substitution pour compenser la baisse de production des prairies pèse lourdement sur la trésorerie des exploitations, menaçant la viabilité économique de nombreux éleveurs.",
+   "a_retenir": [
+    "Surcoût estimé de 175 à 800 € par UGB.",
+    "Origine : sécheresse et canicule de l'été 2026.",
+    "Source : Institut de l'élevage (Idele)."
    ],
-   "rang": 7
-  },
-  {
-   "categorie": "International",
-   "theme": "",
-   "titre": "Amazone renouvelle sa gamme de herses rotatives",
-   "resume": "Baptisée KE 03 Rotamix, cette gamme s’étend de 2,50 m à 6 m pour des tracteurs de 65 à 400 chevaux. Elle se couple notamment aux semoirs du constructeur allemand (Cataya, Precea, D9…) mais aussi d’autres fabricants.",
-   "pourquoi": "",
-   "a_retenir": [],
-   "notion": null,
-   "nb_medias": 1,
-   "sources": [
-    {
-     "media": "Terre-net",
-     "titre": "Amazone renouvelle sa gamme de herses rotatives",
-     "url": "https://www.terre-net.fr/amazone/article/906898/amazone-renouvelle-sa-gamme-de-herses-rotatives",
-     "langue": "fr",
-     "publie": "2026-12-03T06:43:00Z"
-    }
-   ],
-   "rang": 8
-  },
-  {
-   "categorie": "International",
-   "theme": "",
-   "titre": "Porc : les exportations espagnoles hors UE reculent de 16 %",
-   "resume": "Malgré un recul marqué de ses exportations vers les pays tiers, l'Espagne conserve une forte présence à l'international. Le…",
-   "pourquoi": "",
-   "a_retenir": [],
-   "notion": null,
+   "notion": {
+    "terme": "Unité de gros bétail (UGB)",
+    "definition": "Unité de référence permettant de regrouper et de comparer des animaux d'espèces ou d'âges différents en fonction de leurs besoins alimentaires."
+   },
    "nb_medias": 1,
    "sources": [
     {
      "media": "Réussir",
-     "titre": "Porc : les exportations espagnoles hors UE reculent de 16 %",
-     "url": "https://www.reussir.fr/articles/porc-les-exportations-espagnoles-hors-ue-reculent-de-16",
+     "titre": "Où sont produites les transmissions des tracteurs standards de plus de 90 chevaux ?",
+     "url": "https://www.reussir.fr/articles/ou-sont-produites-les-transmissions-des-tracteurs-standards-de-plus-de-90-chevaux",
      "langue": "fr",
-     "publie": "2026-12-03T08:30:00Z"
+     "publie": "2026-12-03T04:00:00Z"
     }
-   ],
-   "rang": 9
+   ]
   },
   {
+   "rang": 10,
    "categorie": "International",
-   "theme": "",
-   "titre": "Mise en demeure du groupe Roullier pour ses activités en Tunisie",
-   "resume": "Trois associations ont mis en demeure le groupe agro-industriel français Roullier pour ses manquements face aux risques environnementaux et sanitaires liés à ses activités dans la région de Gabès, dans le sud-est de la Tunisie, ouvrant la voie à une possible action en justice à Paris.",
-   "pourquoi": "",
-   "a_retenir": [],
-   "notion": null,
+   "theme": "Lait",
+   "titre": "Repli des cours laitiers sur la plateforme Global Dairy Trade",
+   "resume": "L'indice Global Dairy Trade (GDT), référence mondiale des prix des produits laitiers, a enregistré une baisse notable de 3,6 %, marquant son premier recul d'envergure depuis le mois de septembre. La baisse a été particulièrement marquée sur les poudres de lait.",
+   "pourquoi": "Ce retournement de tendance sur les marchés internationaux reflète une atténuation de la demande mondiale à court terme, ce qui pourrait impacter les prix payés aux producteurs dans les grands pays exportateurs.",
+   "a_retenir": [
+    "Indice GDT en repli de 3,6 %.",
+    "Première baisse notable depuis septembre.",
+    "Poudres de lait particulièrement touchées."
+   ],
+   "notion": {
+    "terme": "Global Dairy Trade (GDT)",
+    "definition": "Plateforme de vente aux enchères en ligne de produits laitiers à l'export, considérée comme le baromètre mondial de fixation des prix du lait."
+   },
    "nb_medias": 1,
    "sources": [
     {
-     "media": "Terre-net",
-     "titre": "Mise en demeure du groupe Roullier pour ses activités en Tunisie",
-     "url": "https://www.terre-net.fr/engrais/article/906917/mise-en-demeure-du-groupe-roullier-pour-ses-activites-en-tunisie",
+     "media": "Réussir",
+     "titre": "Produits laitiers : première baisse sur Global Dairy Trade depuis septembre",
+     "url": "https://www.reussir.fr/articles/produits-laitiers-premiere-baisse-sur-global-dairy-trade-depuis-septembre",
      "langue": "fr",
-     "publie": "2026-12-03T09:26:00Z"
+     "publie": "2026-12-03T13:31:33Z"
     }
-   ],
-   "rang": 10
+   ]
   }
  ]
 }

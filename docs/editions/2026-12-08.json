@@ -7,37 +7,85 @@
  "speciale": false,
  "periode": {
   "debut": "2026-12-03T04:00:00Z",
-  "fin": "2026-12-08T05:24:45Z",
+  "fin": "2026-12-08T05:23:00Z",
   "texte": "du jeudi 3 décembre à 5 h au mardi 8 décembre à 6 h"
  },
- "generee_le": "2026-12-08T05:24:45Z",
- "mode": "simple",
- "modele": null,
- "accroche": "Les sujets les plus repris par les médias pendant la période, sélectionnés automatiquement.",
- "avertissement": "L'IA n'a pas pu rédiger cette édition (aucun modèle Gemini gratuit n'a répondu (gemini-3.8-flash : HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. ; gemini-3.5-flash-lite : HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. ; gemini-)).",
+ "generee_le": "2026-12-08T05:23:00Z",
+ "mode": "ia",
+ "modele": "gemini-3.5-flash-lite",
+ "accroche": "Entre des tensions géopolitiques persistantes aux États-Unis et au Proche-Orient, la vie politique et culturelle française est rythmée par des hommages mémoriels, des procès majeurs et les premiers grands rendez-vous de la campagne présidentielle de 2027.",
+ "avertissement": null,
  "stats": {
-  "articles": 4916,
+  "articles": 4927,
   "medias": 16,
-  "envoyes_ia": 0
+  "envoyes_ia": 600
  },
  "infos": [
   {
+   "rang": 1,
    "categorie": "International",
-   "theme": "",
-   "titre": "En Israël, Gadi Eisenkot réussit à former un gouvernement pour succéder à Benyamin Nétanyahou",
-   "resume": "Si l’ancien chef d’état-major obtient un vote de confiance à la Knesset, il deviendra officiellement le quinzième premier ministre de l’Etat d’Israël, à la suite de Benyamin Nétanyahou, en poste depuis décembre 2022 et qui cumule dix-neuf années à ce poste depuis 1996.",
-   "pourquoi": "",
-   "a_retenir": [],
-   "notion": null,
-   "nb_medias": 13,
+   "theme": "Conflits & diplomatie",
+   "titre": "L'armée américaine exécute Nidal Hasan par peloton, une première depuis 1945",
+   "resume": "L'ancien psychiatre militaire Nidal Hasan a été mis à mort par balle samedi sur la base de Fort Hood, au Texas. Condamné pour l'attentat de 2009 qui avait fait 13 morts et 32 blessés, il a subi la première exécution par peloton de l'armée américaine depuis 1945, après le rejet de ses derniers recours par la Cour suprême.",
+   "pourquoi": "Cette exécution historique marque un tournant pour la justice militaire américaine et relance le débat sur la peine capitale et les méthodes de mise à mort.",
+   "a_retenir": [
+    "Nidal Hasan a été exécuté le 5 décembre 2026 à Fort Hood (Texas).",
+    "C'est la première exécution par peloton de l'armée américaine depuis 1945.",
+    "Il avait tué 13 personnes en 2009 sur cette même base."
+   ],
+   "notion": {
+    "terme": "Cour suprême des États-Unis",
+    "definition": "La plus haute juridiction américaine, chargée de veiller au respect de la Constitution et dont les décisions s'imposent à l'ensemble du pays."
+   },
+   "nb_medias": 14,
    "sources": [
     {
-     "media": "Le Monde",
-     "titre": "En Israël, Gadi Eisenkot réussit à former un gouvernement pour succéder à Benyamin Nétanyahou",
-     "url": "https://www.lemonde.fr/international/article/2026/12/06/en-israel-gadi-eisenkot-reussit-a-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_6818857_3210.html",
+     "media": "Le Figaro",
+     "titre": "Au Texas, l’armée a fusillé Nidal Hasan, auteur d’un attentat mortel contre des soldats, par un peloton d’exécution",
+     "url": "https://www.lefigaro.fr/international/la-cour-supreme-americaine-autorise-l-execution-par-l-armee-de-l-auteur-d-un-attentat-contre-des-soldats-20261204",
      "langue": "fr",
-     "publie": "2026-12-06T19:16:28Z"
+     "publie": "2026-12-04T22:48:11Z"
     },
+    {
+     "media": "Le Monde",
+     "titre": "Le soldat Nidal Hasan a été fusillé par un peloton militaire au Texas, une première pour l’armée américaine depuis le précédent désastreux de 1945",
+     "url": "https://www.lemonde.fr/international/article/2026/12/05/le-soldat-nidal-hasan-a-ete-fusille-par-un-peloton-militaire-au-texas-une-premiere-pour-l-armee-americaine-depuis-le-precedent-desastreux-de-1945_6818516_3211.html",
+     "langue": "fr",
+     "publie": "2026-12-05T19:24:06Z"
+    },
+    {
+     "media": "BBC News",
+     "titre": "US military executes Fort Hood attacker by firing squad",
+     "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
+     "langue": "en",
+     "publie": "2026-12-05T21:02:42Z"
+    },
+    {
+     "media": "La Croix",
+     "titre": "États-Unis : la Cour suprême autorise l’exécution de l’auteur d’un attentat contre des soldats",
+     "url": "https://www.la-croix.com/international/etats-unis-la-cour-supreme-autorise-l-execution-de-lauteur-dun-attentat-contre-des-soldats-20261204",
+     "langue": "fr",
+     "publie": "2026-12-04T20:07:36Z"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "categorie": "International",
+   "theme": "Politique",
+   "titre": "En Israël, Gadi Eisenkot annonce la formation d'un gouvernement pour écarter Netanyahu",
+   "resume": "L'ancien chef d'état-major et chef de l'opposition Gadi Eisenkot a annoncé dimanche qu'il était parvenu à former un gouvernement d'urgence minoritaire. Il doit désormais obtenir la confiance du Parlement pour devenir le quinzième Premier ministre d'Israël et succéder à Benyamin Netanyahu.",
+   "pourquoi": "Cette transition politique potentielle pourrait bouleverser l'équilibre du pouvoir en Israël et modifier la gestion des conflits en cours dans la région.",
+   "a_retenir": [
+    "Gadi Eisenkot a annoncé la formation d'un gouvernement minoritaire le 6 décembre 2026.",
+    "Il doit obtenir le vote de confiance de la Knesset pour remplacer Benyamin Netanyahu."
+   ],
+   "notion": {
+    "terme": "Knesset",
+    "definition": "Le parlement monocaméral de l'État d'Israël, qui détient le pouvoir législatif et investit le gouvernement."
+   },
+   "nb_medias": 14,
+   "sources": [
     {
      "media": "France 24",
      "titre": "🔴 Israël : Gadi Eisenkot annonce être en mesure de former un gouvernement",
@@ -53,231 +101,85 @@
      "publie": "2026-12-06T19:31:08Z"
     },
     {
-     "media": "franceinfo",
-     "titre": "Quels partis soutiennent Gadi Eisenkot pour succéder au Premier ministre israélien, Benyamin Nétanyahou ?",
-     "url": "https://www.franceinfo.fr/monde/israel/quels-partis-soutiennent-gadi-eisenkot-pour-succeder-au-premier-ministre-israelien-benyamin-netanyahou_8317890.html",
-     "langue": "fr",
-     "publie": "2026-12-07T15:34:46Z"
-    },
-    {
-     "media": "Le Figaro",
-     "titre": "Israël : Gadi Eisenkot annonce un gouvernement « d’urgence » pour évincer Benyamin Netanyahou",
-     "url": "https://www.lefigaro.fr/international/israel-gadi-eisenkot-a-annonce-etre-en-mesure-de-former-un-gouvernement-20261206",
-     "langue": "fr",
-     "publie": "2026-12-06T21:10:00Z"
-    }
-   ],
-   "rang": 1
-  },
-  {
-   "categorie": "International",
-   "theme": "",
-   "titre": "Donald Trump nomme Mike Waltz porte-parole de la Maison Blanche",
-   "resume": "L’actuel ambassadeur des Etats-Unis auprès des Nations unies prendra ses fonctions de porte-parole le 1ᵉʳ janvier, a annoncé le président américain, vendredi soir. Il avait quitté son poste de conseiller à la sécurité nationale en mai 2025 après avoir diffusé par inadvertance des informations…",
-   "pourquoi": "",
-   "a_retenir": [],
-   "notion": null,
-   "nb_medias": 13,
-   "sources": [
-    {
      "media": "Le Monde",
-     "titre": "Donald Trump nomme Mike Waltz porte-parole de la Maison Blanche",
-     "url": "https://www.lemonde.fr/international/article/2026/12/05/donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche_6818504_3210.html",
+     "titre": "En Israël, Gadi Eisenkot réussit à former un gouvernement pour succéder à Benyamin Nétanyahou",
+     "url": "https://www.lemonde.fr/international/article/2026/12/06/en-israel-gadi-eisenkot-reussit-a-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_6818857_3210.html",
      "langue": "fr",
-     "publie": "2026-12-05T04:48:21Z"
+     "publie": "2026-12-06T19:16:28Z"
     },
     {
-     "media": "RFI",
-     "titre": "États-Unis: Donald Trump nomme Mike Waltz nouveau porte-parole de la Maison Blanche",
-     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261205-%C3%A9tats-unis-donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche",
+     "media": "Libération",
+     "titre": "Israël : Gadi Eisenkot annonce avoir un gouvernement pour remplacer Nétanyahou",
+     "url": "https://www.liberation.fr/international/moyen-orient/israel-gadi-eisenkot-a-annonce-etre-mesure-de-former-un-gouvernement-20261206_CGEMZLZUEBBQXKXOQCTB3G6S6Y/",
      "langue": "fr",
-     "publie": "2026-12-05T05:58:05Z"
-    },
-    {
-     "media": "France 24",
-     "titre": "Trump nomme Mike Waltz nouveau porte-parole de la Maison Blanche",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche",
-     "langue": "fr",
-     "publie": "2026-12-05T10:39:50Z"
-    },
-    {
-     "media": "franceinfo",
-     "titre": "Donald Trump nomme Mike Waltz comme nouveau porte-parole de la Maison Blanche",
-     "url": "https://www.franceinfo.fr/monde/usa/donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche_8315850.html",
-     "langue": "fr",
-     "publie": "2026-12-05T06:42:06Z"
-    },
-    {
-     "media": "Le Figaro",
-     "titre": "Donald Trump nomme Mike Waltz nouveau porte-parole de la Maison-Blanche",
-     "url": "https://www.lefigaro.fr/flash-actu/donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche-20261205",
-     "langue": "fr",
-     "publie": "2026-12-05T06:16:14Z"
+     "publie": "2026-12-06T20:08:39Z"
     }
-   ],
-   "rang": 2
+   ]
   },
   {
-   "categorie": "International",
-   "theme": "",
-   "titre": "John Bolton, ex-conseiller de Donald Trump, condamné à six mois de prison pour rétention de documents relevant de la défense nationale",
-   "resume": "La condamnation de John Bolton marque un tournant dans la lutte judiciaire menée par Donald Trump contre ses anciens collaborateurs devenus critiques de sa présidence.",
-   "pourquoi": "",
-   "a_retenir": [],
-   "notion": null,
-   "nb_medias": 12,
-   "sources": [
-    {
-     "media": "Le Monde",
-     "titre": "John Bolton, ex-conseiller de Donald Trump, condamné à six mois de prison pour rétention de documents relevant de la défense nationale",
-     "url": "https://www.lemonde.fr/international/article/2026/12/04/john-bolton-ex-conseiller-de-donald-trump-condamne-a-six-mois-de-prison-pour-retention-de-documents-relevant-de-la-defense-nationale_6818301_3210.html",
-     "langue": "fr",
-     "publie": "2026-12-04T19:58:22Z"
-    },
-    {
-     "media": "RFI",
-     "titre": "États-Unis: John Bolton, ex-conseiller de Donald Trump devenu son adversaire, condamné à six mois de prison ferme",
-     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261204-%C3%A9tats-unis-john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamn%C3%A9-%C3%A0-six-mois-de-prison-ferme",
-     "langue": "fr",
-     "publie": "2026-12-04T22:57:16Z"
-    },
-    {
-     "media": "franceinfo",
-     "titre": "John Bolton, ex-conseiller de Donald Trump devenu son adversaire, condamné à six mois de prison",
-     "url": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamne-a-six-mois-de-prison_8315325.html",
-     "langue": "fr",
-     "publie": "2026-12-04T19:57:07Z"
-    },
-    {
-     "media": "Le Figaro",
-     "titre": "«Une parfaite raclure» : Donald Trump se félicite de la condamnation de John Bolton, son ex-conseiller devenu adversaire politique",
-     "url": "https://www.lefigaro.fr/international/john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamne-a-six-mois-de-prison-20261204",
-     "langue": "fr",
-     "publie": "2026-12-04T19:14:39Z"
-    },
-    {
-     "media": "France 24",
-     "titre": "Donald Trump se félicite de la condamnation de John Bolton, son ex-conseiller, qualifié de \"raclure\"",
-     "url": "https://www.france24.com/fr/am%C3%A9riques/20261204-donald-trump-se-f%C3%A9licite-de-la-condamnation-de-john-bolton-son-ex-conseiller-qualifi%C3%A9-de-raclure",
-     "langue": "fr",
-     "publie": "2026-12-04T19:07:33Z"
-    }
-   ],
-   "rang": 3
-  },
-  {
-   "categorie": "International",
-   "theme": "",
-   "titre": "Gaza : un bombardement israélien tue cinq Palestiniens et Nafiz Sobahe, chef militaire du Hamas",
-   "resume": "Dans un communiqué du cabinet du premier ministre sortant, Benyamin Nétanyahou, Israël affirme qu’il s’agit du cinquième dirigeant de la branche militaire du Hamas tué depuis l’attaque du 7-Octobre.",
-   "pourquoi": "",
-   "a_retenir": [],
-   "notion": null,
-   "nb_medias": 11,
-   "sources": [
-    {
-     "media": "Le Monde",
-     "titre": "Gaza : un bombardement israélien tue cinq Palestiniens et Nafiz Sobahe, chef militaire du Hamas",
-     "url": "https://www.lemonde.fr/international/article/2026/12/06/israel-annonce-avoir-tue-nafaz-sabih-le-chef-militaire-du-hamas-a-gaza_6818789_3210.html",
-     "langue": "fr",
-     "publie": "2026-12-06T07:32:57Z"
-    },
-    {
-     "media": "France 24",
-     "titre": "🔴 En direct : la tour emblématique Al-Faisaliah à Riyad touchée par un drone",
-     "url": "https://www.france24.com/fr/moyen-orient/20261206-en-direct-israel-annonce-avoir-tue-chef-militaire-hamas-dans-frappe-gaza-guerre",
-     "langue": "fr",
-     "publie": "2026-12-06T06:14:58Z"
-    },
-    {
-     "media": "RFI",
-     "titre": "Israël annonce avoir tué le chef militaire du Hamas à Gaza",
-     "url": "https://www.rfi.fr/fr/moyen-orient/20261206-isra%C3%ABl-annonce-avoir-tu%C3%A9-le-chef-militaire-du-hamas-%C3%A0-gaza",
-     "langue": "fr",
-     "publie": "2026-12-06T06:21:22Z"
-    },
-    {
-     "media": "franceinfo",
-     "titre": "Israël annonce avoir tué le chef militaire du Hamas dans la bande de Gaza",
-     "url": "https://www.franceinfo.fr/monde/palestine/gaza/israel-annonce-avoir-tue-le-chef-militaire-du-hamas-a-gaza_8316819.html",
-     "langue": "fr",
-     "publie": "2026-12-06T06:33:20Z"
-    },
-    {
-     "media": "Le Figaro",
-     "titre": "Israël annonce avoir tué le chef militaire du Hamas à Gaza",
-     "url": "https://www.lefigaro.fr/international/israel-annonce-avoir-tue-le-chef-militaire-du-hamas-a-gaza-20261206",
-     "langue": "fr",
-     "publie": "2026-12-06T07:40:59Z"
-    }
-   ],
-   "rang": 4
-  },
-  {
-   "categorie": "International",
-   "theme": "",
-   "titre": "Venezuela : l’ex-candidat de l’opposition à la présidentielle, Edmundo Gonzalez Urrutia, de retour, après deux ans d’exil",
-   "resume": "L’ancien diplomate s’était réfugié en Espagne après le scrutin de 2024, lors duquel le président d’alors, Nicolas Maduro, avait été déclaré vainqueur. A son arrivée à Caracas, jeudi, il a été accueilli par la cheffe de file de l’opposition et Prix Nobel de la paix, Maria Corina Machado.",
-   "pourquoi": "",
-   "a_retenir": [],
-   "notion": null,
-   "nb_medias": 11,
-   "sources": [
-    {
-     "media": "Le Monde",
-     "titre": "Venezuela : l’ex-candidat de l’opposition à la présidentielle, Edmundo Gonzalez Urrutia, de retour, après deux ans d’exil",
-     "url": "https://www.lemonde.fr/international/article/2026/12/04/venezuela-l-ex-candidat-de-l-opposition-a-la-presidentielle-edmundo-gonzalez-urrutia-de-retour-apres-deux-ans-d-exil_6818176_3210.html",
-     "langue": "fr",
-     "publie": "2026-12-04T04:37:23Z"
-    },
-    {
-     "media": "France 24",
-     "titre": "Edmundo Gonzalez Urrutia, ex-candidat de l'opposition au Venezuela, est de retour d'exil",
-     "url": "https://www.france24.com/fr/am%C3%A9riques/20261204-venezuela-edmundo-gonzalez-urrutia-ex-candidat-opposition-de-retour-d-exil",
-     "langue": "fr",
-     "publie": "2026-12-04T03:24:36Z"
-    },
-    {
-     "media": "RFI",
-     "titre": "Edmundo Gonzalez Urrutia de retour au Venezuela, accueilli en «président» par ses partisans",
-     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261204-edmundo-gonzalez-urrutia-de-retour-au-venezuela-accueilli-en-pr%C3%A9sident-par-ses-partisans",
-     "langue": "fr",
-     "publie": "2026-12-04T14:01:02Z"
-    },
-    {
-     "media": "La Croix",
-     "titre": "Venezuela : l'ex-candidat de l'opposition Gonzalez Urrutia de retour après deux ans d’exil",
-     "url": "https://www.la-croix.com/l-ex-candidat-de-l-opposition-gonzalez-urrutia-de-retour-au-venezuela-20261204",
-     "langue": "fr",
-     "publie": "2026-12-04T07:21:18Z"
-    },
-    {
-     "media": "Courrier international",
-     "titre": "Avec le retour d’Edmundo González, combien de présidents y a-t-il au Venezuela ?",
-     "url": "https://www.courrierinternational.com/article/politique-avec-le-retour-d-edmundo-gonzalez-combien-de-presidents-y-a-t-il-au-venezuela_292714",
-     "langue": "fr",
-     "publie": "2026-12-04T15:02:15Z"
-    }
-   ],
-   "rang": 5
-  },
-  {
+   "rang": 3,
    "categorie": "France",
-   "theme": "",
-   "titre": "L’hommage du gouvernement aux victimes de l’attentat raciste de Trappes, aux Invalides : « Aimer la France oblige à regarder en face le racisme qui tue »",
-   "resume": "Sébastien Lecornu a présidé la cérémonie d’hommage à Pengo Bossio Wangi, jeune homme de 26 ans tué le 23 octobre par un homme qui a revendiqué une attaque raciste, ainsi qu’aux sept personnes blessées. La présence du RN a fait polémique.",
-   "pourquoi": "",
-   "a_retenir": [],
-   "notion": null,
+   "theme": "Justice",
+   "titre": "Le milliardaire français Vincent Bolloré giflé à l'ouverture de son procès à Paris",
+   "resume": "Le procès de Vincent Bolloré s'est ouvert lundi au tribunal correctionnel de Paris dans l'affaire dite des « ports africains ». À son arrivée, le milliardaire de 74 ans a été giflé par un individu avant que la défense ne plaide la nullité de la procédure sur des faits de corruption présumés au Togo entre 2009 et 2011.",
+   "pourquoi": "Ce procès emblématique interroge les pratiques des grandes multinationales françaises et leurs relations d'influence avec les dirigeants politiques sur le continent africain.",
+   "a_retenir": [
+    "Vincent Bolloré comparaît pour des soupçons de corruption au Togo entre 2009 et 2011.",
+    "L'ouverture du procès a été marquée par une agression physique du milliardaire à son arrivée au tribunal."
+   ],
+   "notion": {
+    "terme": "Tribunal correctionnel",
+    "definition": "Juridiction française de premier instance chargée de juger les délits commis par les majeurs."
+   },
    "nb_medias": 7,
    "sources": [
     {
-     "media": "Le Monde",
-     "titre": "L’hommage du gouvernement aux victimes de l’attentat raciste de Trappes, aux Invalides : « Aimer la France oblige à regarder en face le racisme qui tue »",
-     "url": "https://www.lemonde.fr/societe/article/2026/12/04/aux-invalides-l-hommage-du-gouvernement-aux-victimes-de-l-attentat-raciste-de-trappes-aimer-la-france-oblige-a-regarder-en-face-le-racisme-qui-tue_6818236_3224.html",
+     "media": "RFI",
+     "titre": "Vincent Bolloré comparaît devant la justice française pour des soupçons de corruption au Togo",
+     "url": "https://www.rfi.fr/fr/france/20261207-vincent-bollor%C3%A9-comparait-devant-la-justice-fran%C3%A7aise-pour-des-soup%C3%A7ons-de-corruption-au-togo",
      "langue": "fr",
-     "publie": "2026-12-04T12:45:18Z"
+     "publie": "2026-12-07T05:08:50Z"
     },
+    {
+     "media": "Le Monde",
+     "titre": "Vincent Bolloré giflé juste avant son procès pour corruption présumée du président du Togo",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/07/vincent-bollore-gifle-juste-avant-son-proces-pour-corruption-presumee-du-president-du-togo_6819115_3224.html",
+     "langue": "fr",
+     "publie": "2026-12-07T13:24:53Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Vincent Bolloré giflé au tribunal, à l'ouverture de son procès",
+     "url": "https://www.france24.com/fr/france/20261207-le-milliardaire-fran%C3%A7ais-vincent-bollor%C3%A9-jug%C3%A9-%C3%A0-paris-pour-corruption-au-togo",
+     "langue": "fr",
+     "publie": "2026-12-07T05:43:32Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Procès Bolloré: un premier jour «mouvementé», la défense plaide la nullité de la procédure",
+     "url": "https://www.rfi.fr/fr/france/20261208-proc%C3%A8s-bollor%C3%A9-apr%C3%A8s-un-d%C3%A9marrage-mouvement%C3%A9-la-d%C3%A9fense-plaide-la-nullit%C3%A9-de-la-proc%C3%A9dure",
+     "langue": "fr",
+     "publie": "2026-12-08T01:42:23Z"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "categorie": "France",
+   "theme": "Société",
+   "titre": "Hommage national aux Invalides pour les victimes de l'attentat raciste de Trappes",
+   "resume": "Un hommage national a été présidé vendredi aux Invalides par le Premier ministre Sébastien Lecornu pour honorer les victimes de l'attentat raciste commis le 23 octobre à Trappes et La Verrière. La cérémonie a été marquée par le discours bouleversant de la mère de Pengo Bossio Wangi, seul mort de cette attaque qui a également fait sept blessés.",
+   "pourquoi": "Cet événement met en lumière la lutte contre le racisme en France et a suscité de vives polémiques politiques en raison de la présence d'élus du Rassemblement national décriée par les familles.",
+   "a_retenir": [
+    "L'attentat a coûté la vie à Pengo Bossio Wangi, jeune homme de 26 ans.",
+    "Un hommage national a eu lieu le 4 décembre 2026 aux Invalides, suivi d'une marche citoyenne à Paris."
+   ],
+   "notion": {
+    "terme": "Hommage national",
+    "definition": "Cérémonie solennelle organisée par l'État pour honorer une personnalité ou des victimes civiles ou militaires d'événements tragiques."
+   },
+   "nb_medias": 7,
+   "sources": [
     {
      "media": "franceinfo",
      "titre": "Pengo Bossio Wangi, Samba Coulibaly… Qui sont les victimes de l'attentat raciste de Trappes et La Verrière, auxquelles Sébastien Lecornu rend hommage ?",
@@ -293,93 +195,279 @@
      "publie": "2026-12-04T08:52:07Z"
     },
     {
-     "media": "France 24",
-     "titre": "Attentat raciste à Trappes : la soeur de Pengo Bossio Wangi témoigne",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20261204-attentat-raciste-%C3%A0-trappes-la-soeur-de-pengo-bossio-wangi-t%C3%A9moigne",
+     "media": "franceinfo",
+     "titre": "Attentat raciste de Trappes et La Verrière : une marche citoyenne en mémoire de Pengo Bossio Wangi et des autres victimes a eu lieu à Paris",
+     "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/direct-suivez-la-ceremonie-d-hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-presidee-par-sebastien-lecornu_8312757.html",
      "langue": "fr",
-     "publie": "2026-12-04T16:32:14Z"
+     "publie": "2026-12-04T09:35:44Z"
     },
     {
-     "media": "Le Figaro",
-     "titre": "Attentat raciste à Trappes : «On n’invite pas les bourreaux» à l’hommage national, s’indigne Ali Rabeh",
-     "url": "https://www.lefigaro.fr/politique/attentat-raciste-a-trappes-on-n-invite-pas-les-bourreaux-a-l-hommage-national-s-indigne-ali-rabeh-20261204",
+     "media": "Le Monde",
+     "titre": "L’hommage du gouvernement aux victimes de l’attentat raciste de Trappes, aux Invalides : « Aimer la France oblige à regarder en face le racisme qui tue »",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/04/aux-invalides-l-hommage-du-gouvernement-aux-victimes-de-l-attentat-raciste-de-trappes-aimer-la-france-oblige-a-regarder-en-face-le-racisme-qui-tue_6818236_3224.html",
      "langue": "fr",
-     "publie": "2026-12-04T12:00:35Z"
+     "publie": "2026-12-04T12:45:18Z"
     }
-   ],
-   "rang": 6
+   ]
   },
   {
+   "rang": 5,
    "categorie": "France",
-   "theme": "",
-   "titre": "Vincent Bolloré giflé juste avant son procès pour corruption présumée du président du Togo",
-   "resume": "« Vous êtes un voleur. Vous avez volé Michel Rocard », a déclaré, lundi 7 décembre, Michel Bosio, l’auteur de la gifle.",
-   "pourquoi": "",
-   "a_retenir": [],
-   "notion": null,
-   "nb_medias": 7,
+   "theme": "Sport",
+   "titre": "Moisson de médailles et records mondiaux pour Léon Marchand aux Mondiaux de Pékin",
+   "resume": "Le nageur français Léon Marchand a éclaboussé de son talent les championnats du monde en petit bassin à Pékin, en décrochant plusieurs titres mondiaux et en battant quatre records du monde en moins d'une semaine, notamment sur 200 m papillon et 400 m 4 nages.",
+   "pourquoi": "Ces performances historiques confirment le statut de prodige mondial de la natation pour le quadruple champion olympique français.",
+   "a_retenir": [
+    "Léon Marchand a battu quatre records du monde durant la compétition à Pékin.",
+    "Il a notamment remporté l'or sur 200 m papillon et 400 m 4 nages."
+   ],
+   "notion": {
+    "terme": "Bassin en petit bassin",
+    "definition": "Piscine de 25 mètres de long, par opposition au grand bassin olympique qui mesure 50 mètres."
+   },
+   "nb_medias": 8,
    "sources": [
     {
-     "media": "Le Monde",
-     "titre": "Vincent Bolloré giflé juste avant son procès pour corruption présumée du président du Togo",
-     "url": "https://www.lemonde.fr/societe/article/2026/12/07/vincent-bollore-gifle-juste-avant-son-proces-pour-corruption-presumee-du-president-du-togo_6819115_3224.html",
+     "media": "franceinfo",
+     "titre": "Léon Marchand bat le record du monde sur 200 m papillon et décroche son deuxième titre mondial en petit bassin",
+     "url": "https://www.franceinfo.fr/sports/natation/leon-marchand/leon-marchand-bat-encore-le-record-du-monde-sur-200-m-papillon-et-decroche-son-deuxieme-titre-mondial-en-petit-bassin_8312535.html",
      "langue": "fr",
-     "publie": "2026-12-07T13:24:53Z"
+     "publie": "2026-12-03T12:01:38Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "🔴 Natation : records du monde en cascade pour Léon Marchand aux Mondiaux en petit bassin de Pékin",
+     "url": "https://www.france24.com/fr/sports/20261205-records-leon-marchand-natation-mondiaux-raisons-succes",
+     "langue": "fr",
+     "publie": "2026-12-05T08:17:29Z"
     },
     {
      "media": "RFI",
-     "titre": "Vincent Bolloré comparaît devant la justice française pour des soupçons de corruption au Togo",
-     "url": "https://www.rfi.fr/fr/france/20261207-vincent-bollor%C3%A9-comparait-devant-la-justice-fran%C3%A7aise-pour-des-soup%C3%A7ons-de-corruption-au-togo",
+     "titre": "Mondiaux petit bassin: Léon Marchand sacré sur 200 m papillon avec le record du monde",
+     "url": "https://www.rfi.fr/fr/sports/20261203-mondiaux-petit-bassin-l%C3%A9on-marchand-sacr%C3%A9-sur-200-m-papillon-avec-le-record-du-monde",
      "langue": "fr",
-     "publie": "2026-12-07T05:08:50Z"
+     "publie": "2026-12-03T12:01:52Z"
     },
     {
-     "media": "franceinfo",
-     "titre": "\"Vous avez volé Michel Rocard\" : le milliardaire Vincent Bolloré giflé à son arrivée au tribunal de Paris pour son procès pour corruption au Togo, une enquête ouverte",
-     "url": "https://www.franceinfo.fr/economie/vincent-bollore/vous-avez-vole-michel-rocard-le-milliardaire-vincent-bollore-gifle-a-son-arrivee-au-tribunal-de-paris-pour-son-proces-pour-corruption-au-togo_8318328.html",
+     "media": "Le Monde",
+     "titre": "Mondiaux de natation : Léon Marchand s’impose sur 400 m 4 nages et signe un quatrième record du monde en quatre courses",
+     "url": "https://www.lemonde.fr/sport/article/2026/12/05/mondiaux-de-natation-leon-marchand-s-impose-sur-400-m-4-nages-et-signe-un-quatrieme-record-du-monde-en-quatre-courses_6818556_3242.html",
      "langue": "fr",
-     "publie": "2026-12-07T13:49:55Z"
-    },
-    {
-     "media": "France 24",
-     "titre": "Afrique : Vincent Bolloré devant la justice pour l’affaire dite des « ports africains »",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-afrique-vincent-bollor%C3%A9-devant-la-justice-pour-l-affaire-dite-des-ports-africains",
-     "langue": "fr",
-     "publie": "2026-12-07T17:31:14Z"
-    },
-    {
-     "media": "Le Figaro",
-     "titre": "Affaire des «ports africains» : Vincent Bolloré giflé dans l’enceinte du Palais de justice de Paris",
-     "url": "https://www.lefigaro.fr/actualite-france/affaire-des-ports-africains-vincent-bollore-gifle-dans-l-enceinte-du-palais-de-justice-de-paris-20261207",
-     "langue": "fr",
-     "publie": "2026-12-07T12:28:33Z"
+     "publie": "2026-12-05T12:34:24Z"
     }
-   ],
-   "rang": 7
+   ]
   },
   {
-   "categorie": "France",
-   "theme": "",
-   "titre": "Emmanuel Macron inaugure les nouveaux vitraux de la cathédrale Notre-Dame ; les premières images",
-   "resume": "Les imposants vitraux représentent chacun un verset de la Bible consacré à la Pentecôte. Le projet est né, après l’incendie, d’une « volonté commune » du chef de l’Etat et de l’archevêque de Paris, Laurent Ulrich.",
-   "pourquoi": "",
-   "a_retenir": [],
-   "notion": null,
-   "nb_medias": 7,
+   "rang": 6,
+   "categorie": "International",
+   "theme": "Économie",
+   "titre": "Échec des négociations pour une fusion entre Tesla et SpaceX",
+   "resume": "Les entreprises d'Elon Musk, Tesla et SpaceX, ont annoncé lundi avoir mis un terme définitif à leurs discussions en vue d'une méga-fusion. Les deux sociétés n'ont pas réussi à s'entendre sur les termes financiers et sur leur valorisation respective pour créer un conglomérat géant.",
+   "pourquoi": "Ce rapprochement manqué aurait constitué l'une des plus grandes fusions de l'histoire financière, regroupant deux des fleurons technologiques mondiaux.",
+   "a_retenir": [
+    "Tesla et SpaceX ont abandonné leur projet de fusion.",
+    "Le désaccord principal portait sur la valorisation boursière des deux entreprises."
+   ],
+   "notion": {
+    "terme": "Valorisation boursière",
+    "definition": "L'estimation de la valeur financière d'une entreprise cotée en bourse, calculée en multipliant le nombre d'actions par leur cours actuel."
+   },
+   "nb_medias": 10,
    "sources": [
     {
      "media": "Le Monde",
-     "titre": "Emmanuel Macron inaugure les nouveaux vitraux de la cathédrale Notre-Dame ; les premières images",
-     "url": "https://www.lemonde.fr/incendie-de-notre-dame/article/2026/12/07/notre-dame-de-paris-emmanuel-macron-inaugure-les-nouveaux-vitraux-de-la-cathedrale-voulus-par-l-eglise-mais-critiques-par-les-defenseurs-du-patrimoine_6819077_5450561.html",
+     "titre": "Pourquoi la fusion entre Tesla et SpaceX, les deux groupes d’Elon Musk, a échoué",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/07/pourquoi-la-fusion-entre-tesla-et-spacex-les-deux-groupes-d-elon-musk-a-echoue_6819176_3234.html",
      "langue": "fr",
-     "publie": "2026-12-07T06:28:25Z"
+     "publie": "2026-12-07T21:46:12Z"
     },
     {
-     "media": "France 24",
-     "titre": "Notre-Dame : six vitraux controversés dévoilés en présence de Macron",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-notre-dame-six-vitraux-controvers%C3%A9s-d%C3%A9voil%C3%A9s-en-pr%C3%A9sence-de-macron",
+     "media": "BBC News",
+     "titre": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+     "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o",
+     "langue": "en",
+     "publie": "2026-12-07T13:04:24Z"
+    },
+    {
+     "media": "The New York Times",
+     "titre": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
+     "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+     "langue": "en",
+     "publie": "2026-12-07T13:44:32Z"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Elon Musk’s Tesla and SpaceX end merger talks",
+     "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+     "langue": "en",
+     "publie": "2026-12-07T13:44:13Z"
+    }
+   ]
+  },
+  {
+   "rang": 7,
+   "categorie": "France",
+   "theme": "Politique",
+   "titre": "Marine Le Pen et Giorgia Meloni affichent leur alliance à Rome en vue de 2027",
+   "resume": "La candidate du Rassemblement national à l'élection présidentielle française, Marine Le Pen, s'est rendue dimanche à Rome pour rencontrer la cheffe du gouvernement italien Giorgia Meloni. Les deux responsables d'extrême droite ont affiché leur volonté de bâtir une alliance européenne pour réformer l'Union européenne.",
+   "pourquoi": "Cette stratégie vise à consolider la stature internationale de Marine Le Pen à l'approche du scrutin présidentiel et à peser sur les institutions européennes.",
+   "a_retenir": [
+    "Marine Le Pen a rencontré Giorgia Meloni à Rome le 6 décembre 2026.",
+    "Les deux femmes souhaitent unir leurs forces politiques au niveau européen."
+   ],
+   "notion": {
+    "terme": "Extrême droite",
+    "definition": "Courant politique nationaliste prônant la fermeté régalienne, la restriction de l'immigration et une critique marquée des institutions supranationales."
+   },
+   "nb_medias": 11,
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Marine Le Pen, qui a rencontré Giorgia Meloni à Rome, promet une \"alliance\" avec l'Italie et l'Espagne pour \"une grande réforme politique\" de l'Union européenne",
+     "url": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html",
      "langue": "fr",
-     "publie": "2026-12-07T16:16:19Z"
+     "publie": "2026-12-06T16:39:53Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Présidentielle 2027: à Rome, Marine Le Pen se cherche une alliance France-Italie-Espagne pour une réforme de l'UE",
+     "url": "https://www.rfi.fr/fr/france/20261206-pr%C3%A9sidentielle-2027-%C3%A0-rome-marine-le-pen-se-cherche-une-alliance-france-italie-espagne-pour-une-r%C3%A9forme-de-l-ue",
+     "langue": "fr",
+     "publie": "2026-12-06T23:09:23Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Derrière la rencontre entre Marine Le Pen et Giorgia Meloni à Rome, un rapprochement stratégique malgré des divergences politiques",
+     "url": "https://www.franceinfo.fr/politique/marine-le-pen/derriere-la-rencontre-entre-marine-le-pen-et-giorgia-meloni-a-rome-un-rapprochement-strategique-malgre-des-divergences-politiques_8313996.html",
+     "langue": "fr",
+     "publie": "2026-12-06T05:58:58Z"
+    },
+    {
+     "media": "Politico Europe",
+     "titre": "Giorgia Meloni and Marine Le Pen lock arms in Rome",
+     "url": "https://www.politico.eu/article/giorgia-meloni-marine-le-pen-lock-arms-rome/",
+     "langue": "en",
+     "publie": "2026-12-06T17:38:34Z"
+    }
+   ]
+  },
+  {
+   "rang": 8,
+   "categorie": "International",
+   "theme": "Sciences & tech",
+   "titre": "Le patron de Nvidia, Jensen Huang, admet des failles et de la contrebande de puces",
+   "resume": "Auditionné pendant trois heures par le Sénat américain, le PDG de Nvidia Jensen Huang a reconnu que les puces électroniques de son entreprise faisaient l'objet de contrebande vers l'étranger. Il a également dû s'expliquer sur sa relation avec une femme d'affaires chinoise soupçonnée d'espionnage.",
+   "pourquoi": "Cette affaire soulève des inquiétudes majeures concernant la sécurité nationale américaine et le contournement des restrictions sur les technologies sensibles d'intelligence artificielle.",
+   "a_retenir": [
+    "Jensen Huang a témoigné devant le Sénat américain au début du mois de décembre 2026.",
+    "Il a reconnu des fuites et des cas de contrebande de puces Nvidia vers l'étranger."
+   ],
+   "notion": {
+    "terme": "Contrebande",
+    "definition": "Commerce clandestin de marchandises qui échappe aux douanes et aux interdictions légales d'exportation."
+   },
+   "nb_medias": 14,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Les puces Nvidia font l'objet d'une contrebande vers l'étranger, reconnaît Jensen Huang lors de son audition au Sénat",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261203-les-puces-nvidia-font-l-objet-d-une-contrebande-vers-l-%C3%A9tranger-reconna%C3%AEt-jensen-huang-lors-de-son-audition-au-s%C3%A9nat",
+     "langue": "fr",
+     "publie": "2026-12-03T17:48:59Z"
+    },
+    {
+     "media": "BBC News",
+     "titre": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+     "langue": "en",
+     "publie": "2026-12-03T21:35:35Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Jensen Huang reconnaît devant le Congrès américain que des puces Nvidia font l’objet de contrebande vers l’étranger",
+     "url": "https://www.lemonde.fr/international/article/2026/12/03/jensen-huang-reconnait-devant-le-congres-americain-que-des-puces-nvidia-font-l-objet-d-une-contrebande-vers-l-etranger_6817913_3210.html",
+     "langue": "fr",
+     "publie": "2026-12-03T16:18:48Z"
+    },
+    {
+     "media": "The New York Times",
+     "titre": "Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing",
+     "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html",
+     "langue": "en",
+     "publie": "2026-12-03T22:43:33Z"
+    }
+   ]
+  },
+  {
+   "rang": 9,
+   "categorie": "France",
+   "theme": "Environnement",
+   "titre": "L'année 2026 confirmée comme la plus chaude jamais enregistrée en France",
+   "resume": "Le gouvernement et Météo-France ont dévoilé un bilan alarmant montrant que l'année 2026 s'impose comme la plus chaude de l'histoire météorologique française. Cette tendance s'accompagne d'annonces de l'exécutif pour mobiliser d'importants fonds en faveur de l'adaptation au changement climatique.",
+   "pourquoi": "Ce record illustre l'accélération concrète du réchauffement climatique sur le territoire national et la nécessité d'investissements publics massifs.",
+   "a_retenir": [
+    "2026 est qualifiée d'année la plus chaude jamais enregistrée en France.",
+    "Le gouvernement prévoit de mobiliser des milliards d'euros pour l'adaptation climatique."
+   ],
+   "notion": {
+    "terme": "Adaptation au changement climatique",
+    "definition": "Ensemble des actions et politiques visant à atténuer les impacts négatifs du réchauffement climatique sur les populations et les écosystèmes."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "L'année 2026 sera «la plus chaude jamais enregistrée en France», selon le gouvernement",
+     "url": "https://www.rfi.fr/fr/france/20261203-l-ann%C3%A9e-2026-sera-la-plus-chaude-jamais-enregistr%C3%A9e-en-france-selon-le-gouvernement",
+     "langue": "fr",
+     "publie": "2026-12-03T11:19:05Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "L’année 2026 sera la plus chaude jamais enregistrée en France, selon le bilan annuel de Météo-France",
+     "url": "https://www.lemonde.fr/planete/article/2026/12/03/climat-l-annee-2026-sera-la-plus-chaude-jamais-enregistree-en-france-selon-le-gouvernement_6817854_3244.html",
+     "langue": "fr",
+     "publie": "2026-12-03T09:45:04Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "L'année 2026 sera \"la plus chaude jamais enregistrée en France\", avec une température moyenne de 15°C, annonce la ministre de la Transition écologique",
+     "url": "https://www.franceinfo.fr/environnement/crise-climatique/l-annee-2026-a-ete-la-plus-chaude-jamais-enregistree-en-france-avec-une-temperature-moyenne-de-15-c-annonce-la-ministre-de-la-transition-ecologique_8312388.html",
+     "langue": "fr",
+     "publie": "2026-12-03T10:52:37Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: après l'été caniculaire, le gouvernement veut mobiliser 50 milliards d'euros pour l'adaptation",
+     "url": "https://www.rfi.fr/fr/france/20261207-france-apr%C3%A8s-l-%C3%A9t%C3%A9-caniculaire-le-gouvernement-veut-mobiliser-50-milliards-d-euros-pour-l-adaptation",
+     "langue": "fr",
+     "publie": "2026-12-07T06:34:53Z"
+    }
+   ]
+  },
+  {
+   "rang": 10,
+   "categorie": "France",
+   "theme": "Culture",
+   "titre": "Emmanuel Macron inaugure les nouveaux vitraux contemporains de Notre-Dame",
+   "resume": "Le président de la République a inauguré lundi à Paris les six nouveaux vitraux contemporains de la cathédrale Notre-Dame, conçus par l'artiste Claire Tabouret. Ces baies colorées, censées incarner la renaissance du monument, ont été dévoilées deux ans après sa réouverture malgré les critiques de certaines associations de défense du patrimoine.",
+   "pourquoi": "Ce projet artistique a ravivé le débat entre la préservation stricte du patrimoine historique et l'intégration d'œuvres d'art contemporain dans les édifices religieux.",
+   "a_retenir": [
+    "Les six nouveaux vitraux ont été inaugurés le 7 décembre 2026 par Emmanuel Macron.",
+    "Ils ont été dessinés par l'artiste peintre Claire Tabouret."
+   ],
+   "notion": {
+    "terme": "Patrimoine",
+    "definition": "Ensemble des biens matériels et immatériels d'une collectivité transmis aux générations futures pour sa valeur historique ou culturelle."
+   },
+   "nb_medias": 8,
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Emmanuel Macron inaugure les nouveaux vitraux de Notre-Dame de Paris",
+     "url": "https://www.franceinfo.fr/culture/patrimoine/emmanuel-macron-inaugure-les-nouveaux-vitraux-de-notre-dame-de-paris_8318517.html",
+     "langue": "fr",
+     "publie": "2026-12-07T15:11:38Z"
     },
     {
      "media": "RFI",
@@ -389,117 +477,20 @@
      "publie": "2026-12-07T08:01:12Z"
     },
     {
-     "media": "franceinfo",
-     "titre": "Emmanuel Macron inaugure les nouveaux vitraux de Notre-Dame de Paris",
-     "url": "https://www.franceinfo.fr/culture/patrimoine/emmanuel-macron-inaugure-les-nouveaux-vitraux-de-notre-dame-de-paris_8318517.html",
-     "langue": "fr",
-     "publie": "2026-12-07T15:11:38Z"
-    },
-    {
-     "media": "Le Figaro",
-     "titre": "Appréciez-vous les nouveaux vitraux de Notre-Dame de Paris ?",
-     "url": "https://www.lefigaro.fr/culture/appreciez-vous-les-nouveaux-vitraux-de-notre-dame-de-paris-20261207",
-     "langue": "fr",
-     "publie": "2026-12-07T09:32:14Z"
-    }
-   ],
-   "rang": 8
-  },
-  {
-   "categorie": "France",
-   "theme": "",
-   "titre": "Présidentielle 2027 : Jean-Luc Mélenchon et Raphaël Glucksmann, deux meetings, deux dynamiques, dans un match à distance",
-   "resume": "Entre Le Havre, Paris et Avion, les candidats de gauche, dont le communiste Fabien Roussel, s’affrontent. Si La France insoumise affiche une forme d’assurance, le candidat du Parti socialiste et de Place publique cherche à franchir un cap pour s’imposer comme le troisième homme de la campagne.",
-   "pourquoi": "",
-   "a_retenir": [],
-   "notion": null,
-   "nb_medias": 6,
-   "sources": [
-    {
      "media": "Le Monde",
-     "titre": "Présidentielle 2027 : Jean-Luc Mélenchon et Raphaël Glucksmann, deux meetings, deux dynamiques, dans un match à distance",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/05/deux-meetings-deux-dynamiques-le-match-a-distance-entre-jean-luc-melenchon-et-raphael-glucksmann_6818514_823448.html",
+     "titre": "A Notre-Dame de Paris, en compagnie de Claire Tabouret, qui dévoile les secrets de ses vitraux : « On sent une vibration dans le verre »",
+     "url": "https://www.lemonde.fr/culture/article/2026/12/03/a-notre-dame-de-paris-en-compagnie-de-claire-tabouret-qui-devoile-les-secrets-de-ses-vitraux-on-sent-une-vibration-dans-le-verre_6817823_3246.html",
      "langue": "fr",
-     "publie": "2026-12-05T05:00:51Z"
+     "publie": "2026-12-03T05:00:42Z"
     },
     {
      "media": "franceinfo",
-     "titre": "Jean-Luc Mélenchon au Havre, Raphaël Glucksmann à Paris : un week-end de duel à distance pour la gauche",
-     "url": "https://www.franceinfo.fr/elections/jean-luc-melenchon-au-havre-raphael-glucksmann-a-paris-un-week-end-de-duel-a-distance-pour-la-gauche_8313990.html",
+     "titre": "Emmanuel Macron a inauguré les six vitraux controversés de la cathédrale Notre-Dame",
+     "url": "https://www.franceinfo.fr/culture/patrimoine/incendie-de-notre-dame-de-paris/reouverture/emmanuel-macron-a-inaugure-les-six-vitraux-controverses-de-la-cathedrale-notre-dame_8318094.html",
      "langue": "fr",
-     "publie": "2026-12-05T06:00:53Z"
-    },
-    {
-     "media": "RFI",
-     "titre": "Présidentielle en France: en meeting au Havre, Jean-Luc Mélenchon s'attaque aux polémiques et à David Lisnard",
-     "url": "https://www.rfi.fr/fr/france/20261205-pr%C3%A9sidentielle-en-france-en-meeting-au-havre-jean-luc-m%C3%A9lenchon-s-attaque-aux-pol%C3%A9miques-et-%C3%A0-david-lisnard",
-     "langue": "fr",
-     "publie": "2026-12-05T21:49:09Z"
-    },
-    {
-     "media": "Le Figaro",
-     "titre": "Présidentielle 2027 : Mélenchon-Glucksmann, le match des meetings pour s’imposer à gauche",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-melenchon-glucksmann-le-match-des-meetings-pour-s-imposer-a-gauche-20261204",
-     "langue": "fr",
-     "publie": "2026-12-04T18:00:00Z"
-    },
-    {
-     "media": "France 24",
-     "titre": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon appelle à \"élargir\" sa base électorale",
-     "url": "https://www.france24.com/fr/europe/20261205-pr%C3%A9sidentielle-2027-au-havre-jean-luc-m%C3%A9lenchon-appelle-%C3%A0-%C3%A9largir-sa-base-%C3%A9lectorale",
-     "langue": "fr",
-     "publie": "2026-12-05T18:52:56Z"
+     "publie": "2026-12-07T11:11:13Z"
     }
-   ],
-   "rang": 9
-  },
-  {
-   "categorie": "France",
-   "theme": "",
-   "titre": "La Ville de Paris veut débaptiser l’avenue Lamoricière pour la renommer Malik-Oussekine",
-   "resume": "Le maire, Emmanuel Grégoire, souhaite poursuivre un « travail de mémoire et de réappropriation de l’espace public » en rendant ainsi hommage au jeune homme tué par deux policiers dans la nuit du 5 au 6 décembre 1986.",
-   "pourquoi": "",
-   "a_retenir": [],
-   "notion": null,
-   "nb_medias": 7,
-   "sources": [
-    {
-     "media": "Le Monde",
-     "titre": "La Ville de Paris veut débaptiser l’avenue Lamoricière pour la renommer Malik-Oussekine",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/05/la-ville-de-paris-veut-debaptiser-l-avenue-lamoriciere-pour-la-renommer-malik-oussekine_6818591_823448.html",
-     "langue": "fr",
-     "publie": "2026-12-05T20:38:50Z"
-    },
-    {
-     "media": "RFI",
-     "titre": "France: 40 ans après la mort de Malik Oussekine, Paris rend hommage à l’étudiant «victime du racisme»",
-     "url": "https://www.rfi.fr/fr/france/20261206-france-40-ans-apr%C3%A8s-la-mort-de-malik-oussekine-paris-rend-hommage-%C3%A0-l-%C3%A9tudiant-victime-du-racisme",
-     "langue": "fr",
-     "publie": "2026-12-06T06:17:52Z"
-    },
-    {
-     "media": "franceinfo",
-     "titre": "Paris va donner le nom de Malik Oussekine à une avenue de la capitale, 40 ans après la mort de l'étudiant tué par la police",
-     "url": "https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html",
-     "langue": "fr",
-     "publie": "2026-12-06T11:27:42Z"
-    },
-    {
-     "media": "France 24",
-     "titre": "Quarante ans après sa mort, Malik Oussekine va donner son nom à une avenue parisienne",
-     "url": "https://www.france24.com/fr/france/20261206-quarante-ans-apres-mort-malik-oussekine-donne-nom-avenue-parisienne-lamoriciere",
-     "langue": "fr",
-     "publie": "2026-12-06T10:55:31Z"
-    },
-    {
-     "media": "Le Figaro",
-     "titre": "Paris : 40 ans après, un hommage à Malik Oussekine va être organisé sur les lieux de sa mort",
-     "url": "https://www.lefigaro.fr/actualite-france/paris-40-ans-apres-un-hommage-a-malik-oussekine-va-etre-organise-sur-les-lieux-de-sa-mort-20261204",
-     "langue": "fr",
-     "publie": "2026-12-04T13:16:34Z"
-    }
-   ],
-   "rang": 10
+   ]
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T06:04:43Z",
+ "maj": "2026-12-08T05:23:00Z",
  "medias": [
   {
    "nom": "Terre-net",
@@ -126,10 +126,10 @@
    "fichier": "2026-12-08.json",
    "titre": "Édition du mardi 8 décembre 2026",
    "speciale": false,
-   "accroche": "Les sujets les plus repris par les médias pendant la période, sélectionnés automatiquement.",
-   "mode": "simple",
+   "accroche": "Entre hausses du prix du lait négociées en amont et pressions baissières sur les marchés mondiaux des céréales, l'actualité agricole oscille entre soulagements tarifaires et inquiétudes climatiques et budgétaires.",
+   "mode": "ia",
    "nb_infos": 10,
-   "generee_le": "2026-12-08T05:24:51Z"
+   "generee_le": "2026-12-08T05:23:00Z"
   },
   {
    "date": "2026-12-03",

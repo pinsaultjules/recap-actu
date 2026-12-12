@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T06:03:21Z",
+ "maj": "2026-12-08T05:23:00Z",
  "medias": [
   {
    "nom": "Le Monde",
@@ -82,10 +82,10 @@
    "fichier": "2026-12-08.json",
    "titre": "Édition du mardi 8 décembre 2026",
    "speciale": false,
-   "accroche": "Les sujets les plus repris par les médias pendant la période, sélectionnés automatiquement.",
-   "mode": "simple",
+   "accroche": "Entre des tensions géopolitiques persistantes aux États-Unis et au Proche-Orient, la vie politique et culturelle française est rythmée par des hommages mémoriels, des procès majeurs et les premiers grands rendez-vous de la campagne présidentielle de 2027.",
+   "mode": "ia",
    "nb_infos": 10,
-   "generee_le": "2026-12-08T05:24:45Z"
+   "generee_le": "2026-12-08T05:23:00Z"
   },
   {
    "date": "2026-12-03",
