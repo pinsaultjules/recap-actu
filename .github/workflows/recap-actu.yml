@@ -4,6 +4,7 @@ on:
   schedule:
     - cron: "47 */4 * * *"   # relevé des titres toutes les 4 heures
     - cron: "23 4 * * 2,4"   # édition le mardi et le jeudi (vers 5 h 20 en hiver, 6 h 20 en été, heure de Paris)
+    - cron: "23 6 * * 2,4"   # rattrapage 2 h plus tard, seulement si l'IA n'a pas pu rédiger l'édition du matin
   workflow_dispatch:
     inputs:
       action:
@@ -14,6 +15,10 @@ on:
           - collecte      # seulement relever les titres
           - publication   # seulement republier l'appli (sans nouvelle édition)
         default: edition
+      date:
+        description: "Refaire l'édition d'un jour passé (AAAA-MM-JJ, sinon laisser vide)"
+        type: string
+        required: false
 
 concurrency:
   group: recap-actu
@@ -23,11 +28,13 @@ jobs:
   recap:
     name: Titres et édition
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 50
     permissions:
       contents: write
     env:
-      ACTION: ${{ github.event_name == 'workflow_dispatch' && inputs.action || (github.event.schedule == '23 4 * * 2,4' && 'edition' || 'collecte') }}
+      ACTION: ${{ github.event_name == 'workflow_dispatch' && inputs.action || (github.event.schedule == '23 4 * * 2,4' && 'edition' || (github.event.schedule == '23 6 * * 2,4' && 'rattrapage' || 'collecte')) }}
+      # Options de « python -m recap edition » : rattrapage, ou date imposée pour refaire une édition passée.
+      OPTIONS: ${{ github.event.schedule == '23 6 * * 2,4' && '--rattrapage' || (inputs.date != '' && inputs.date != null && format('--maintenant {0}T05:23:00Z', inputs.date) || '') }}
     outputs:
       publier: ${{ steps.bilan.outputs.publier }}
     steps:
@@ -44,12 +51,12 @@ jobs:
         run: python -m recap collecte
 
       - name: Installer la bibliothèque Claude
-        if: env.ACTION == 'edition'
+        if: env.ACTION == 'edition' || env.ACTION == 'rattrapage'
         run: pip install --disable-pip-version-check -r requirements.txt
 
       - name: Préparer l'édition Actu
         id: edition
-        if: env.ACTION == 'edition'
+        if: env.ACTION == 'edition' || env.ACTION == 'rattrapage'
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -57,11 +64,11 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
           CLAUDE_EFFORT: ${{ vars.CLAUDE_EFFORT }}
-        run: python -m recap edition --rubrique actu
+        run: python -m recap edition --rubrique actu $OPTIONS
 
       - name: Préparer l'édition Agri (marchés agricoles)
         id: edition-agri
-        if: env.ACTION == 'edition'
+        if: env.ACTION == 'edition' || env.ACTION == 'rattrapage'
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -69,12 +76,12 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
           CLAUDE_EFFORT: ${{ vars.CLAUDE_EFFORT }}
-        run: python -m recap edition --rubrique agri
+        run: python -m recap edition --rubrique agri $OPTIONS
 
       - name: Enregistrer dans le dépôt
         if: ${{ !cancelled() && env.ACTION != 'publication' }}
         env:
-          MESSAGE: ${{ env.ACTION == 'edition' && 'Nouvelle édition' || 'Relevé des titres' }}
+          MESSAGE: ${{ env.ACTION == 'collecte' && 'Relevé des titres' || 'Nouvelle édition' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -93,14 +100,24 @@ jobs:
         env:
           ACTU: ${{ steps.edition.outcome }}
           AGRI: ${{ steps.edition-agri.outcome }}
+          SITE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
         run: |
-          if [ "$ACTION" = "publication" ] || { [ "$ACTION" = "edition" ] && { [ "$ACTU" = "success" ] || [ "$AGRI" = "success" ]; }; }; then
+          # On publie si on le demande, ou si le site en ligne n'a pas les dernières éditions du dépôt
+          # (nouvelle édition, ou publication précédente ratée à cause d'un souci de GitHub).
+          a_jour=true
+          for dossier in editions agri/editions; do
+            local_=$(python -c "import json,sys; e=json.load(open('docs/$dossier/index.json')).get('editions',[]); print(e[0]['generee_le'] if e else '')" 2>/dev/null || true)
+            enligne=$(curl -fsSL "${SITE,,}/$dossier/index.json?t=$(date +%s)" | python -c "import json,sys; e=json.load(sys.stdin).get('editions',[]); print(e[0]['generee_le'] if e else '')" 2>/dev/null || true)
+            echo "$dossier : dépôt « $local_ », en ligne « $enligne »"
+            if [ -n "$local_" ] && [ "$local_" != "$enligne" ]; then a_jour=false; fi
+          done
+          if [ "$ACTION" = "publication" ] || [ "$a_jour" = "false" ]; then
             echo "publier=true" >> "$GITHUB_OUTPUT"
           else
             echo "publier=false" >> "$GITHUB_OUTPUT"
           fi
           # Si une seule édition échoue, l'autre est quand même publiée (avec un avertissement).
-          if [ "$ACTION" = "edition" ] && { [ "$ACTU" != "success" ] || [ "$AGRI" != "success" ]; }; then
+          if { [ "$ACTION" = "edition" ] || [ "$ACTION" = "rattrapage" ]; } && { [ "$ACTU" != "success" ] || [ "$AGRI" != "success" ]; }; then
             echo "::warning::Édition Actu : $ACTU — édition Agri : $AGRI"
             if [ "$ACTU" != "success" ] && [ "$AGRI" != "success" ]; then exit 1; fi
           fi
@@ -110,14 +127,14 @@ jobs:
     needs: recap
     if: ${{ !cancelled() && needs.recap.outputs.publier == 'true' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     permissions:
       contents: read
       pages: write
       id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.deploiement.outputs.page_url }}
+      url: ${{ steps.deploiement.outputs.page_url || steps.deploiement2.outputs.page_url }}
     steps:
       - name: Récupérer la dernière version (avec la nouvelle édition)
         uses: actions/checkout@v7
@@ -134,4 +151,24 @@ jobs:
 
       - name: Mettre en ligne
         id: deploiement
+        continue-on-error: true
         uses: actions/deploy-pages@v5
+
+      # GitHub échoue parfois à retrouver le site préparé : on attend un peu et on recommence une fois.
+      - name: Attendre avant un nouvel essai
+        if: steps.deploiement.outcome == 'failure'
+        run: sleep 60
+
+      - name: Préparer le site (2e essai)
+        if: steps.deploiement.outcome == 'failure'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+          name: github-pages-2
+
+      - name: Mettre en ligne (2e essai)
+        id: deploiement2
+        if: steps.deploiement.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-2
