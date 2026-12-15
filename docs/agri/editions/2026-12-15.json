@@ -1,0 +1,484 @@
+{
+ "version": 1,
+ "rubrique": "agri",
+ "date": "2026-12-15",
+ "titre": "Édition du mardi 15 décembre 2026",
+ "jour": "mardi",
+ "speciale": false,
+ "periode": {
+  "debut": "2026-12-10T04:00:00Z",
+  "fin": "2026-12-15T06:08:59Z",
+  "texte": "du jeudi 10 décembre à 5 h au mardi 15 décembre à 7 h"
+ },
+ "generee_le": "2026-12-15T06:08:59Z",
+ "mode": "ia",
+ "modele": "gemini-3.8-flash",
+ "accroche": "Entre le report des négociations sur le budget européen et les tensions sur les marchés céréaliers mondiaux, le monde agricole français s'alarme des révisions tarifaires sur l'énergie solaire et des impacts croissants du climat sur les filières de terroir.",
+ "avertissement": null,
+ "stats": {
+  "articles": 493,
+  "medias": 25,
+  "envoyes_ia": 493
+ },
+ "infos": [
+  {
+   "rang": 1,
+   "categorie": "International",
+   "theme": "Politique agricole",
+   "titre": "Report du budget européen : la manifestation agricole à Bruxelles est annulée",
+   "resume": "Les syndicats agricoles européens ont annulé leur grande manifestation prévue le 17 décembre 2026 à Bruxelles, qui devait rassembler entre 4 000 et 5 000 participants. Cette décision fait suite à l'annonce par António Costa, président du Conseil européen, du report à janvier 2027 du sommet des Vingt-Sept consacré au futur cadre financier pluriannuel 2028-2034. Les organisations agricoles comptaient peser directement sur les chefs d'État pour défendre les crédits alloués à la Politique agricole commune (PAC). Le Parlement européen a averti de son côté qu'il ne céderait à aucune précipitation lors de la reprise des discussions.",
+   "pourquoi": "Ce décalage prolonge l'incertitude sur le budget alloué aux aides directes des agriculteurs pour l'après-2027. Les syndicats craignent que l'alourdissement de l'agenda politique européen ne réduise la part réservée à l'agriculture au profit d'autres priorités communautaires.",
+   "a_retenir": [
+    "Manifestation du 17 décembre 2026 annulée",
+    "Sommet budgétaire de l'UE repoussé à janvier 2027",
+    "Enjeu clé sur le cadre financier PAC 2028-2034"
+   ],
+   "notion": {
+    "terme": "Cadre financier pluriannuel (CFP)",
+    "definition": "Budget à long terme de l'Union européenne, fixé généralement pour sept ans, qui plafonne les dépenses par grand domaine, notamment pour la Politique agricole commune."
+   },
+   "nb_medias": 5,
+   "sources": [
+    {
+     "media": "La France Agricole",
+     "titre": "Les agriculteurs renoncent à leur manifestation du 17 décembre à Bruxelles",
+     "url": "https://www.lafranceagricole.fr/pac/article/907324/les-agriculteurs-renoncent-a-leur-manifestation-du-17-decembre-a-bruxelles",
+     "langue": "fr",
+     "publie": "2026-12-11T14:54:00Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Les agriculteurs renoncent à leur manifestation du 17 décembre à Bruxelles",
+     "url": "https://www.terre-net.fr/manifestations/article/907328/les-agriculteurs-renoncent-a-leur-manifestation-du-17-decembre-a-bruxelles",
+     "langue": "fr",
+     "publie": "2026-12-11T16:43:00Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "Budget de l’UE et de la PAC 2028-2034 : l’ultime réunion de négociation reportée à janvier",
+     "url": "https://www.reussir.fr/articles/budget-de-lue-2028-2034-lultime-reunion-de-negociation-reportee-janvier",
+     "langue": "fr",
+     "publie": "2026-12-10T15:54:18Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Le budget européen dans la tourmente, après le report d'un sommet crucial",
+     "url": "https://www.terre-net.fr/europe/article/907304/le-budget-europeen-dans-la-tourmente-apres-le-report-d-un-sommet-crucial",
+     "langue": "fr",
+     "publie": "2026-12-11T10:00:00Z"
+    },
+    {
+     "media": "Agriland",
+     "titre": "Crucial EU budget talks delayed until January in major blow",
+     "url": "https://www.agriland.ie/farming-news/crucial-eu-budget-talks-delayed-until-january-in-major-blow/",
+     "langue": "en",
+     "publie": "2026-12-10T14:55:51Z"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "categorie": "France",
+   "theme": "Intrants & énergie",
+   "titre": "Contrats photovoltaïques agricoles : colère face à la révision voulue par l'État",
+   "resume": "Les syndicats agricoles, notamment la FNSEA et les Jeunes Agriculteurs, ont organisé des rassemblements dimanche 13 et lundi 14 décembre 2026 dans plusieurs départements, comme le Tarn-et-Garonne. Les exploitants protestent vivement contre le projet du gouvernement de remettre en cause unilatéralement certains contrats d'achat d'électricité photovoltaïque produite sur les toitures des bâtiments d'élevage. De nombreux agriculteurs avaient financé la modernisation de leurs stabulations et hangars en s'appuyant sur ces garanties tarifaires fixées sur le long terme. Les organisations professionnelles dénoncent une rupture de confiance qui fragilise l'équilibre financier des exploitations concernées.",
+   "pourquoi": "Si ces tarifs de rachat sont abaissés, les éleveurs équipés risquent de voir leur trésorerie lourdement amputée alors qu'ils remboursent les emprunts liés à la construction de leurs bâtiments.",
+   "a_retenir": [
+    "Manifestations syndicales les 13 et 14 décembre 2026",
+    "Remise en cause unilatérale des tarifs de rachat solaire",
+    "Menace sur la rentabilité des bâtiments agricoles modernisés"
+   ],
+   "notion": {
+    "terme": "Tarif de rachat garanti",
+    "definition": "Prix fixé par la loi auquel un opérateur historique achète l'électricité verte produite par un particulier ou un agriculteur, assurant un revenu prévisible sur plusieurs années."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "La France Agricole",
+     "titre": "Les agriculteurs sont écœurés par le revirement de l’État sur les contrats photovoltaïques",
+     "url": "https://www.lafranceagricole.fr/photovoltaique/article/907404/les-agriculteurs-sont-ecoeures-par-le-revirement-de-l-etat-sur-les-contrats-phot",
+     "langue": "fr",
+     "publie": "2026-12-14T15:49:00Z"
+    },
+    {
+     "media": "La Dépêche",
+     "titre": "Tarn-et-Garonne : les agriculteurs mobilisés contre la révision des contrats photovoltaïques",
+     "url": "https://www.ladepeche.fr/2026/12/14/tarn-et-garonne-les-agriculteurs-mobilises-contre-la-revision-des-contrats-photovoltaiques-13702690.php",
+     "langue": "fr",
+     "publie": "2026-12-14T15:03:13Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "FDSEA et JA : la colère agricole s’invite devant la préfecture !",
+     "url": "https://www.reussir.fr/articles/fdsea-et-ja-la-colere-agricole-sinvite-devant-la-prefecture",
+     "langue": "fr",
+     "publie": "2026-12-11T19:00:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "categorie": "France",
+   "theme": "Climat & récoltes",
+   "titre": "Dérèglement climatique : près de 100 AOP obligées de déroger à leurs règles",
+   "resume": "Selon une analyse publiée le 14 décembre 2026 par l'organisation de recherche britannique ECIU, 94 dérogations liées aux aléas météo ont été accordées en Europe au cours de l'année 2026 pour des produits sous appellation d'origine protégée (AOP). La sécheresse estivale, le gel tardif et les canicules ont bouleversé les conditions de production de fleurons gastronomiques tels que le comté ou le champagne. En Champagne, la maturité précoce du raisin a par exemple contraint les vignerons à lancer les vendanges dès le début du mois d'août. Les filières doivent adapter temporairement leurs cahiers des charges pour sauver les volumes et la viabilité des exploitations.",
+   "pourquoi": "Ces assouplissements permettent aux producteurs de commercialiser leurs récoltes sous label de qualité malgré les intempéries, mais soulèvent des inquiétudes sur l'évolution du goût et des caractéristiques traditionnelles des terroirs.",
+   "a_retenir": [
+    "94 dérogations météo accordées pour des AOP en 2026",
+    "Vins et fromages directement affectés par la sécheresse",
+    "Vendanges champenoises dès le début août"
+   ],
+   "notion": {
+    "terme": "Cahier des charges AOP",
+    "definition": "Ensemble des critères stricts (zone géographique, alimentation, méthodes de vinification ou d'élevage) obligatoires pour obtenir et conserver l'Appellation d'origine protégée."
+   },
+   "nb_medias": 4,
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Du champagne au comté, le réchauffement climatique oblige de nombreuses AOP à demander des assouplissements de cahier des charges",
+     "url": "https://www.lemonde.fr/planete/article/2026/12/14/du-champagne-au-comte-le-rechauffement-climatique-oblige-de-nombreuses-aop-a-demander-des-assouplissements-de-cahier-des-charges_6821623_3244.html",
+     "langue": "fr",
+     "publie": "2026-12-14T19:00:08Z"
+    },
+    {
+     "media": "La Croix",
+     "titre": "Champagne, fromage… Comment le réchauffement climatique change le goût des repas de fêtes",
+     "url": "https://www.la-croix.com/planete/champagne-fromage-comment-le-changement-climatique-change-le-gout-des-repas-de-fetes-20261214",
+     "langue": "fr",
+     "publie": "2026-12-14T13:48:29Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Vins, fromages, volailles... Près de 100 produits protégés ont obtenu des dérogations pour raisons climatiques en Europe en 2026",
+     "url": "https://www.franceinfo.fr/environnement/crise-climatique/vins-fromages-volailles-pres-de-100-produits-proteges-ont-obtenu-des-derogations-pour-raisons-climatiques-en-europe-en-2026_8328399.html",
+     "langue": "fr",
+     "publie": "2026-12-14T08:13:28Z"
+    },
+    {
+     "media": "Vitisphere",
+     "titre": "La Champagne en a encore des sueurs froides : \"2026 nous secoue ! Nous n’étions pas préparés à vendanger début août.\"",
+     "url": "https://www.vitisphere.com/actualite-107916-la-champagne-en-a-encore-des-sueurs-froides-2026-nous-secoue-brutalement-nous-netions-pas-prepares-a-vendanger-debut-aout.html",
+     "langue": "fr",
+     "publie": "2026-12-14T12:10:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "categorie": "International",
+   "theme": "Céréales & oléagineux",
+   "titre": "Rapport USDA : exportations américaines de maïs en baisse et stocks mondiaux étoffés",
+   "resume": "Dans son rapport de décembre 2026, le ministère américain de l'Agriculture (USDA) a nettement réduit ses perspectives d'exportation pour le maïs américain, ce qui a entraîné une hausse des stocks de fin de campagne aux États-Unis et une chute des cours près de leurs plus bas niveaux en six mois. Le raffermissement du dollar et la concurrence mondiale pénalisent les expéditions de maïs depuis le bassin nord-américain. Côté blé, l'USDA a révisé pour le cinquième mois d'affilée les stocks mondiaux de fin de campagne des grands pays exportateurs, portés à 75,1 millions de tonnes. Sur Euronext, le blé tendre français est retombé sur les 235 €/t sous l'effet de ces révisions.",
+   "pourquoi": "L'abondance de l'offre chez les principaux exportateurs maintient une pression à la baisse sur les prix mondiaux des grains, réduisant les marges des céréaliers européens tout en soulageant les éleveurs acheteurs d'aliments pour le bétail.",
+   "a_retenir": [
+    "Exportations de maïs américain abaissées par l'USDA",
+    "Stocks de blé des grands exportateurs attendus à 75,1 Mt",
+    "Cours du blé Euronext sous pression autour de 235 €/t"
+   ],
+   "notion": {
+    "terme": "Rapport WASDE (USDA)",
+    "definition": "Rapport mensuel du département américain de l'Agriculture compilant les prévisions mondiales de récoltes, de consommation et de stocks de sécurité des grandes denrées agricoles."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Les perspectives d'exportation de maïs américain revues à la baisse",
+     "url": "https://www.terre-net.fr/exportations-de-cereales/article/907291/les-perspectives-d-exportation-de-mais-americain-revues-a-la-baisse",
+     "langue": "fr",
+     "publie": "2026-12-11T08:31:00Z"
+    },
+    {
+     "media": "Farm Progress",
+     "titre": "Corn sinks near 6-month low after USDA slashes exports",
+     "url": "https://www.farmprogress.com/crops/corn-sinks-to-2-week-low-after-usda-slashes-exports",
+     "langue": "en",
+     "publie": "2026-12-10T18:01:54Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "L'offre des grands exportateurs de blé continue de s'alourdir",
+     "url": "https://www.terre-net.fr/partenaire-lemarketlive/article/907329/l-offre-des-grands-exportateurs-de-ble-continue-de-s-alourdir",
+     "langue": "fr",
+     "publie": "2026-12-11T15:00:00Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Le maïs US décroche à Chicago après le rapport USDA",
+     "url": "https://www.terre-net.fr/prix-des-cereales/article/907293/le-mais-us-decroche-a-chicago-apres-le-rapport-usda",
+     "langue": "fr",
+     "publie": "2026-12-11T07:30:00Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Le blé Euronext se replie sur les 235 €/t",
+     "url": "https://www.terre-net.fr/prix-des-cereales/article/907330/le-ble-euronext-se-replie-sur-les-235-t",
+     "langue": "fr",
+     "publie": "2026-12-11T13:00:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 5,
+   "categorie": "France",
+   "theme": "Élevage & viande",
+   "titre": "Prédation : le gouvernement relève à 23 % le quota d'abattage des loups",
+   "resume": "Le préfet référent a annoncé samedi 12 décembre 2026 que le quota de loups qu'il est possible d'abattre en France sera relevé de 21 % à 23 % de la population globale pour l'année en cours, permettant le prélèvement légal de 248 individus. Cette décision intervient alors que l'Office français de la biodiversité (OFB) a chiffré la population lupine à 1 356 individus pour l'hiver 2025-2026, soit une progression de 25 % sur un an. Au total, 227 loups ont déjà été abattus depuis le début de l'année 2026 face aux attaques répétées dans les estives et les exploitations. La Fédération nationale ovine (FNO) a salué une avancée indispensable pour protéger les éleveurs de moutons et de bovins.",
+   "pourquoi": "Ce relèvement vise à limiter les pertes économiques causées par les prédations dans les élevages herbagers, mais ravive les contestations des associations écologistes quant à la préservation de l'espèce protégée.",
+   "a_retenir": [
+    "Plafond de tir relevé de 21 % à 23 % en 2026",
+    "Population estimée à 1 356 individus (+25 % en un an)",
+    "227 loups abattus avant la mi-décembre 2026"
+   ],
+   "notion": {
+    "terme": "Plafond de tir dérogatoire",
+    "definition": "Pourcentage maximal de la population d'une espèce protégée dont la destruction est autorisée par l'État pour prévenir des dommages importants aux élevages."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "Web-agri",
+     "titre": "Relèvement du quota de loups qu'il sera possible d'abattre en 2026",
+     "url": "https://www.web-agri.fr/nuisibles/article/907334/relevement-du-quota-de-loups-qu-il-sera-possible-d-abattre-en-2026",
+     "langue": "fr",
+     "publie": "2026-12-12T18:11:00Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Abattage de loups : le quota relevé de 21 à 23 % de la population globale en 2026",
+     "url": "https://www.lemonde.fr/planete/article/2026/12/13/abattage-de-loups-le-quota-releve-de-21-a-23-de-la-population-globale-en-2026_6821386_3244.html",
+     "langue": "fr",
+     "publie": "2026-12-13T13:46:41Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "Loup : une population estimée à 1 356 individus, en hausse de 25 % sur un an, la FNO s’insurge",
+     "url": "https://www.reussir.fr/articles/loup-une-population-estimee-1-356-individus-en-hausse-de-25-sur-un-la-fno-sinsurge",
+     "langue": "fr",
+     "publie": "2026-12-10T13:54:26Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "Loup : le plafond de prélèvement relevé pour 2026, la FNO salue une « avancée concrète »",
+     "url": "https://www.reussir.fr/articles/loup-le-plafond-de-prelevement-releve-pour-2026-la-fno-salue-une-avancee-concrete",
+     "langue": "fr",
+     "publie": "2026-12-14T12:05:42Z"
+    },
+    {
+     "media": "Web-agri",
+     "titre": "+ 25 % de loups en France en une année",
+     "url": "https://www.web-agri.fr/nuisibles/article/907247/plus-vingt-cinq-pourcents-de-loups-en-france",
+     "langue": "fr",
+     "publie": "2026-12-10T13:55:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 6,
+   "categorie": "International",
+   "theme": "Politique agricole",
+   "titre": "États-Unis : large adoption du Farm Bill par la Chambre des représentants",
+   "resume": "La Chambre des représentants des États-Unis a voté vendredi 11 décembre 2026 en faveur de la nouvelle grande loi agricole américaine, le Farm Bill, par une majorité écrasante de 376 voix contre 43. Le texte cadre les budgets d'aides agricoles, les programmes d'assurance récolte et les filets de sécurité alimentaire pour les années à venir. Le Sénat américain doit examiner le compromis législatif dans la semaine qui suit. Cette avancée intervient alors que l'USDA prévoit une chute de 11,8 % du revenu net des fermes américaines en 2026, à 143,6 milliards de dollars, plombé par des charges record en carburant et engrais.",
+   "pourquoi": "L'adoption du texte apporte une visibilité financière essentielle aux agriculteurs américains face à l'envolée des coûts de production, l'aide fédérale devant représenter plus de 30 % du revenu agricole net du pays.",
+   "a_retenir": [
+    "Farm Bill voté par 376 voix contre 43 à la Chambre US",
+    "Revenu agricole net américain prévu en recul de 11,8 %",
+    "Examen attendu au Sénat américain dès la mi-décembre"
+   ],
+   "notion": {
+    "terme": "Farm Bill",
+    "definition": "Loi-cadre pluriannuelle votée par le Congrès américain, révisée tous les cinq ans environ, fixant la politique de subventions agricoles, de conservation des terres et d'aide alimentaire aux ménages démunis."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "Farm Progress",
+     "titre": "U.S. House passes farm bill by 376-43 margin",
+     "url": "https://www.farmprogress.com/farm-policy/u-s-house-passes-farm-bill-by-376-43-margin",
+     "langue": "en",
+     "publie": "2026-12-11T20:56:07Z"
+    },
+    {
+     "media": "Farm Progress",
+     "titre": "Net farm income to fall 11.8% as costs hit record highs",
+     "url": "https://www.farmprogress.com/tv-and-radio/net-farm-income-to-fall-11-8-as-costs-hit-record-highs",
+     "langue": "en",
+     "publie": "2026-12-10T13:01:22Z"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "House expected to vote on legislation to ‘fix problems’ in farm bill, says Mike Johnson – US politics live",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
+     "langue": "en",
+     "publie": "2026-12-14T14:15:35Z"
+    },
+    {
+     "media": "Farm Progress",
+     "titre": "6 key policy issues important to producers heading into 2027",
+     "url": "https://www.farmprogress.com/farm-policy/6-key-policy-issues-important-to-producers-heading-into-2027",
+     "langue": "en",
+     "publie": "2026-12-14T08:00:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 7,
+   "categorie": "France",
+   "theme": "Fruits & légumes",
+   "titre": "La récolte française de pommes de terre de conservation plonge de 20 %",
+   "resume": "Selon les estimations conjointes publiées le 10 décembre 2026 par l'Union nationale des producteurs de pommes de terre (UNPT) et l'interprofession CNIPT, la production française de pommes de terre de conservation recule de 20 % en 2026, s'établissant à environ 6,7 millions de tonnes. Ce plongeon s'explique à la fois par une réduction délibérée des emblavements après les excédents de la campagne précédente et par des conditions climatiques exceptionnellement rudes durant l'été 2026. La filière souligne en outre une hétérogénéité marquée dans la qualité et les calibres des tubercules récoltés.",
+   "pourquoi": "La forte baisse des volumes disponibles resserre l'offre sur le marché du frais et de la transformation industrielle, ce qui devrait soutenir les cours pour les planteurs mais renchérir l'approvisionnement des usines de frites et chips.",
+   "a_retenir": [
+    "Récolte de conservation 2026 estimée à 6,7 Mt",
+    "Baisse globale de production évaluée à 20 %",
+    "Double effet du recul des surfaces et de la sécheresse d'été"
+   ],
+   "notion": {
+    "terme": "Pomme de terre de conservation",
+    "definition": "Tubercule récolté à complète maturité en fin d'été ou à l'automne, destiné à être stocké plusieurs mois pour approvisionner le marché de consommation et les usines agroalimentaires jusqu'au printemps."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "La France Agricole",
+     "titre": "La production de pommes de terre chute de 20 %",
+     "url": "https://www.lafranceagricole.fr/conjoncture-cultures/article/907323/la-production-de-pommes-de-terre-chute-de-20",
+     "langue": "fr",
+     "publie": "2026-12-14T08:01:00Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "La production de pommes de terre chute de 20 % en 2026",
+     "url": "https://www.terre-net.fr/pommes-de-terre/article/907230/la-production-de-pommes-de-terre-chute-de-20-en-2026",
+     "langue": "fr",
+     "publie": "2026-12-10T10:13:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 8,
+   "categorie": "International",
+   "theme": "Commerce international",
+   "titre": "Royaume-Uni : déficit agroalimentaire record et exportations au plus bas",
+   "resume": "D'après les données de la Food and Drink Federation (FDF) publiées le 10 décembre 2026, les exportations agroalimentaires du Royaume-Uni sont tombées à leur plus bas niveau historique, tombant au plus bas depuis 26 ans sur les neuf premiers mois de l'année. Les importations britanniques demeurant sur des niveaux très élevés, le déficit commercial du pays pour les produits alimentaires et boissons s'est creusé pour atteindre un record de 31 milliards de livres sterling. Parallèlement, l'organisme sectoriel AHDB a annoncé que la production britannique de céréales a chuté en 2026 de 3 % par rapport à 2025, à 18,285 millions de tonnes, soit son niveau le plus bas depuis quarante ans.",
+   "pourquoi": "Le Royaume-Uni devient de plus en plus tributaire des importations alimentaires pour nourrir sa population, ce qui accentue la vulnérabilité de ses prix à la consommation face aux fluctuations du commerce mondial.",
+   "a_retenir": [
+    "Exportations britanniques au plus bas depuis 26 ans",
+    "Déficit commercial agroalimentaire record à 31 Mrds £",
+    "Moisson de céréales à 18,285 Mt, plancher en 40 ans"
+   ],
+   "notion": {
+    "terme": "Balance commerciale agroalimentaire",
+    "definition": "Différence entre la valeur financière des produits agricoles et alimentaires vendus à l'étranger (exportations) et celle des produits achetés (importations) par un pays."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "FoodNavigator",
+     "titre": "UK food exports fall to lowest level on record",
+     "url": "https://www.foodnavigator.com/Article/2026/12/10/uk-food-exports-hit-record-low/",
+     "langue": "en",
+     "publie": "2026-12-10T12:34:15Z"
+    },
+    {
+     "media": "Just Food",
+     "titre": "UK food exports drop to 26-year low – FDF",
+     "url": "https://www.just-food.com/news/uk-food-exports-drop-fdf/",
+     "langue": "en",
+     "publie": "2026-12-10T11:07:06Z"
+    },
+    {
+     "media": "Agriland",
+     "titre": "UK cereal output hits lowest level in four decades",
+     "url": "https://www.agriland.ie/farming-news/uk-cereal-output-hits-lowest-level-in-four-decades/",
+     "langue": "en",
+     "publie": "2026-12-14T15:00:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 9,
+   "categorie": "France",
+   "theme": "Élevage & viande",
+   "titre": "Bovins : reprise des exportations de veaux vers l'Espagne après le blocage",
+   "resume": "La Fédération française des commerçants en bestiaux (FFCB) a annoncé le 14 décembre 2026 la reprise des flux de veaux laitiers et broutards à destination de l'Espagne, après une semaine de paralysie critique des ramassages en ferme. Les débouchés s'étaient brusquement fermés le 7 décembre sous l'effet de nouvelles exigences sanitaires espagnoles, provoquant un effondrement immédiat des cours des petits veaux en France. Pour débloquer la filière, les négociants en bestiaux ont accepté de prendre à leur charge le surcoût financier des analyses et contraintes administratives requises. Le ministère français de l'Agriculture a parallèlement formalisé le cadre technique de ces expéditions.",
+   "pourquoi": "Cette reprise évite un engorgement massif des étables françaises et un arrêt prolongé des rentrées d'argent pour les éleveurs laitiers, même si le surcoût sanitaire pèse lourdement sur la marge nette des commerçants de bétail.",
+   "a_retenir": [
+    "Reprise des envois de veaux vers l'Espagne annoncée le 14 décembre",
+    "Surcoûts sanitaires pris en charge par la filière du négoce",
+    "Marché débloqué après un effondrement des cours le 7 décembre"
+   ],
+   "notion": {
+    "terme": "Broutard",
+    "definition": "Jeune bovin élevé par sa mère au pâturage, vendu sevré généralement entre 6 et 12 mois pour être ensuite engraissé dans un atelier spécialisé, notamment en Espagne ou en Italie."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "La France Agricole",
+     "titre": "Les exportations de veaux vers l’Espagne vont reprendre",
+     "url": "https://www.lafranceagricole.fr/sante-et-bien-etre-animal/article/907402/les-exportations-de-veaux-vers-l-espagne-vont-reprendre",
+     "langue": "fr",
+     "publie": "2026-12-14T15:15:00Z"
+    },
+    {
+     "media": "La France Agricole",
+     "titre": "Le commerce des veaux et des broutards est chamboulé par les contraintes espagnoles",
+     "url": "https://www.lafranceagricole.fr/conjoncture-viandes/article/907264/le-commerce-des-veaux-et-des-broutards-est-chamboule-par-les-contraintes-espagno",
+     "langue": "fr",
+     "publie": "2026-12-10T14:13:00Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "MHE : le ministère de l’Agriculture précise les conditions pour l’export vers l’Espagne",
+     "url": "https://www.reussir.fr/articles/mhe-le-ministere-de-lagriculture-precise-les-conditions-pour-lexport-vers-lespagne",
+     "langue": "fr",
+     "publie": "2026-12-14T15:00:57Z"
+    }
+   ]
+  },
+  {
+   "rang": 10,
+   "categorie": "International",
+   "theme": "Lait",
+   "titre": "Ingrédients laitiers : plongeon de 50 % des cours du lactosérum en Europe",
+   "resume": "Selon une étude du cabinet d'analyse DCA Market Intelligence publiée le 14 décembre 2026, les cours européens du concentré de protéines de lactosérum (WPC80) ont chuté de près de 50 % par rapport à leur sommet de 2026. Cette correction sévère s'explique principalement par un changement de stratégie des formulateurs industriels de l'agroalimentaire, qui se sont tournés vers des sources de protéines laitières alternatives moins coûteuses pour faire face aux pressions sur leurs marges. Les analystes soulignent que cette dégringolade des prix ne traduit pas une baisse de la consommation globale de produits laitiers, mais un arbitrage technique des fabricants.",
+   "pourquoi": "Cette division par deux des cours du sérum réduit les valorisations secondaires des fromageries européennes, alors même que le reste du marché laitier mondial, tiré par les poudres et les fromages, espère un redressement des prix en 2027.",
+   "a_retenir": [
+    "Chute de près de 50 % des prix européens du WPC80",
+    "Substitution par d'autres protéines laitières par les industriels",
+    "Marché du fromage et des poudres maintenu par ailleurs"
+   ],
+   "notion": {
+    "terme": "Lactosérum (ou petit-lait)",
+    "definition": "Liquide résiduel obtenu lors de la coagulation du lait pour la fabrication du fromage, dont on extrait des protéines très recherchées par l'industrie agroalimentaire, la nutrition sportive et la diététique infantile."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "FoodNavigator",
+     "titre": "Whey protein prices fall nearly 50% as manufacturers rethink formulations",
+     "url": "https://www.dairyreporter.com/Article/2026/12/14/whey-prices-finally-fall-after-dramatic-surge/",
+     "langue": "en",
+     "publie": "2026-12-14T15:20:36Z"
+    },
+    {
+     "media": "Agriland",
+     "titre": "Whey protein prices drop but demand for dairy remains",
+     "url": "https://www.agriland.ie/farming-news/whey-protein-prices-drop-but-demand-for-dairy-remains/",
+     "langue": "en",
+     "publie": "2026-12-14T08:30:00Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "La Rabobank s’attend à une hausse du prix du lait européen en 2027",
+     "url": "https://www.reussir.fr/articles/la-rabobank-sattend-une-hausse-du-prix-du-lait-europeen-en-2027",
+     "langue": "fr",
+     "publie": "2026-12-14T08:08:24Z"
+    }
+   ]
+  }
+ ]
+}

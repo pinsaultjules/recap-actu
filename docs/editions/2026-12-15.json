@@ -1,0 +1,575 @@
+{
+ "version": 1,
+ "rubrique": "actu",
+ "date": "2026-12-15",
+ "titre": "Édition du mardi 15 décembre 2026",
+ "jour": "mardi",
+ "speciale": false,
+ "periode": {
+  "debut": "2026-12-10T04:00:00Z",
+  "fin": "2026-12-15T06:00:33Z",
+  "texte": "du jeudi 10 décembre à 5 h au mardi 15 décembre à 7 h"
+ },
+ "generee_le": "2026-12-15T06:00:33Z",
+ "mode": "ia",
+ "modele": "gemini-3.5-flash-lite",
+ "accroche": "Entre des tractations budgétaires tendues en France et en Belgique, des bouleversements diplomatiques majeurs au Proche-Orient et des drames humains à travers le globe, la période est marquée par des recompositions politiques profondes.",
+ "avertissement": null,
+ "stats": {
+  "articles": 5020,
+  "medias": 16,
+  "envoyes_ia": 600
+ },
+ "infos": [
+  {
+   "rang": 1,
+   "categorie": "International",
+   "theme": "Conflits & diplomatie",
+   "titre": "Israël : Gadi Eisenkot renverse Benyamin Nétanyahou et devient Premier ministre",
+   "resume": "L'ancien chef d'état-major Gadi Eisenkot a été investi par la Knesset à la tête du 38e gouvernement israélien, mettant fin à trois décennies de domination politique de Benyamin Nétanyahou. Sa coalition hétéroclite a obtenu la confiance du Parlement grâce à 58 voix sur 120. Le nouveau pouvoir a immédiatement approuvé la création d'une commission d'enquête indépendante sur les défaillances sécuritaires du 7-Octobre.",
+   "pourquoi": "Cette alternance ouvre une séquence de rupture politique en Israël, l'exécutif promettant de changer de cap humanitaire à Gaza tout en affrontant l'opposition farouche des partisans de l'ancien Premier ministre.",
+   "a_retenir": [
+    "Gadi Eisenkot succède à Benyamin Nétanyahou.",
+    "Une commission d'enquête sur le 7-Octobre a été approuvée.",
+    "Le gouvernement s'appuie sur une coalition minoritaire de 58 voix."
+   ],
+   "notion": {
+    "terme": "Motion de censure",
+    "definition": "Procédure parlementaire permettant de renverser le gouvernement, souvent évitée ou redoutée par les coalitions minoritaires."
+   },
+   "nb_medias": 15,
+   "sources": [
+    {
+     "media": "Deutsche Welle",
+     "titre": "Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu",
+     "url": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422",
+     "langue": "en",
+     "publie": "2026-12-10T21:08:00Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Israël: le gouvernement approuve une commission d'enquête indépendante sur le 7-Octobre",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20261214-isra%C3%ABl-le-gouvernement-approuve-une-commission-d-enqu%C3%AAte-ind%C3%A9pendante-sur-le-7-octobre",
+     "langue": "fr",
+     "publie": "2026-12-14T09:44:34Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "En direct : Gadi Eisenkot nouveau Premier ministre d'Israël avec 58 voix sur 120, Netanyahu évincé du pouvoir",
+     "url": "https://www.france24.com/fr/moyen-orient/20261210-en-direct-isra%C3%ABl-gouvernement-eisenkot-soumis-vote-confiance-knesset-parlement-netanyahu",
+     "langue": "fr",
+     "publie": "2026-12-10T12:51:07Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Gadi Eisenkot investi Premier ministre en Israël",
+     "url": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/gadi-eisenkot-investi-premier-ministre-en-israel_8324274.html",
+     "langue": "fr",
+     "publie": "2026-12-10T21:46:20Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Israeli PM Eisenkot to launch independent probe into October 7 attacks",
+     "url": "https://www.dw.com/en/israeli-pm-eisenkot-to-launch-independent-probe-into-october-7-attacks/a-80213057",
+     "langue": "en",
+     "publie": "2026-12-13T15:57:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "categorie": "France",
+   "theme": "Politique",
+   "titre": "Budget 2027 : Sébastien Lecornu poursuit son marathon d'articles 49.3 à l'Assemblée",
+   "resume": "Le Premier ministre Sébastien Lecornu a enchaîné l'utilisation de l'article 49.3 de la Constitution pour faire adopter les parties recettes des budgets de la Sécurité sociale et de l'État. Le gouvernement a jusqu'à présent surmonté l'ensemble des motions de censure déposées par la gauche, profitant de la décision du Rassemblement national de ne pas voter la censure immédiate.",
+   "pourquoi": "Ces passages en force illustrent la fragilité persistante de l'exécutif face à une Assemblée nationale sans majorité absolue, contraint de composer avec les équilibres précaires des oppositions.",
+   "a_retenir": [
+    "Utilisation répétée de l'article 49.3 par Sébastien Lecornu.",
+    "Rejet des motions de censure successives déposées par la gauche.",
+    "Un effort budgétaire supplémentaire de 4 milliards d'euros annoncé."
+   ],
+   "notion": {
+    "terme": "Article 49.3",
+    "definition": "Disposition constitutionnelle permettant au gouvernement de faire adopter un texte sans vote, engageant sa responsabilité devant l'Assemblée."
+   },
+   "nb_medias": 8,
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "Budget de la Sécu : Lecornu active le 49.3, le RN écarte la censure",
+     "url": "https://www.france24.com/fr/france/20261211-budget-lecornu-devrait-%C3%A9chapper-aux-premi%C3%A8res-motions-de-censure-mais-reste-sous-pression",
+     "langue": "fr",
+     "publie": "2026-12-11T00:05:38Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Sébastien Lecornu engage à nouveau sa responsabilité par un 49.3 sur la partie recettes du budget de la Sécurité sociale",
+     "url": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-engage-a-nouveau-sa-responsabilite-par-un-49-3-sur-la-partie-recettes-du-budget-de-la-securite-sociale_8325156.html",
+     "langue": "fr",
+     "publie": "2026-12-11T12:01:29Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: après avoir survécu à deux motions de censure sur la Sécu, Lecornu dégaine le 49.3 sur le budget de l'État",
+     "url": "https://www.rfi.fr/fr/france/20261211-france-s%C3%A9bastien-lecornu-survit-%C3%A0-deux-motions-de-censure-de-la-gauche-sur-le-budget-de-la-s%C3%A9cu",
+     "langue": "fr",
+     "publie": "2026-12-11T12:38:24Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Deux motions de censure déposées par la gauche sur le budget de la Sécurité sociale après un nouveau recours au 49.3",
+     "url": "https://www.franceinfo.fr/economie/budget/deux-motions-de-censure-deposees-par-la-gauche-sur-le-budget-de-la-securite-sociale-apres-un-nouveau-recours-au-49-3_8325321.html",
+     "langue": "fr",
+     "publie": "2026-12-11T14:34:57Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: Lecornu esquive les motions de censure et enchaîne les 49.3 pour faire passer le budget de l'État",
+     "url": "https://www.rfi.fr/fr/france/20261214-france-lecornu-esquive-les-motions-de-censure-et-encha%C3%AEne-les-49-3-pour-faire-passer-le-budget-de-l-%C3%A9tat",
+     "langue": "fr",
+     "publie": "2026-12-14T15:47:28Z"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "categorie": "International",
+   "theme": "Conflits & diplomatie",
+   "titre": "Serbie : une explosion dévastatrice dans une usine d'explosifs fait de nombreuses victimes",
+   "resume": "Une série de violentes déflagrations a ravagé dans la nuit du vendredi 11 au samedi 12 décembre l'usine d'explosifs Prva Iskra à Baric, près de Belgrade. Le drame a provoqué la mort d'au moins une douzaine de personnes et fait plus de 1 700 blessés, entraînant l'évacuation de riverains et la proclamation de trois jours de deuil national.",
+   "pourquoi": "L'ampleur des dégâts matériels et humains dans cette zone industrielle pose la question des normes de sécurité et conduit les autorités à n'exclure aucune piste, pas même celle d'un sabotage.",
+   "a_retenir": [
+    "Plus de 1 700 blessés et au moins 13 morts recensés.",
+    "L'usine Prva Iskra est située à Baric, près de Belgrade.",
+    "Trois jours de deuil national ont été décrétés en Serbie."
+   ],
+   "notion": {
+    "terme": "Deuil national",
+    "definition": "Mesure exceptionnelle décidée par les autorités d'un pays pour marquer le recueillement de la nation à la suite d'une catastrophe majeure."
+   },
+   "nb_medias": 16,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Serbie: que sait-on de Prva Iskra, l'usine d'explosifs dévastée par une explosion?",
+     "url": "https://www.rfi.fr/fr/europe/20261212-serbie-que-sait-on-de-prva-iskra-l-usine-d-explosifs-d%C3%A9vast%C3%A9e-par-une-explosion",
+     "langue": "fr",
+     "publie": "2026-12-12T18:57:08Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Blast at Serbian explosives factory kills 11, injures 1,600",
+     "url": "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-1-600/a-80206839",
+     "langue": "en",
+     "publie": "2026-12-12T12:41:00Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Ce que l’on sait des violentes déflagrations survenues dans une usine d’explosifs près de Belgrade, en Serbie, qui a fait 11 morts et 1 600 blessés",
+     "url": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-des-violentes-deflagrations-survenues-dans-une-usine-d-explosifs-pres-de-belgrade-en-serbie_6821175_3210.html",
+     "langue": "fr",
+     "publie": "2026-12-12T14:33:28Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Des déflagrations dans une usine d'explosifs en Serbie font au moins 11 morts et près de 1 800 blessés",
+     "url": "https://www.franceinfo.fr/monde/de-fortes-explosions-dans-une-usine-d-explosifs-en-serbie-font-un-tres-grand-nombre-de-blesses_8326308.html",
+     "langue": "fr",
+     "publie": "2026-12-12T08:38:25Z"
+    },
+    {
+     "media": "The Washington Post",
+     "titre": "Death toll from Serbia factory explosion rises to 13; more than 1,700 injured",
+     "url": "https://www.washingtonpost.com/world/2026/12/13/death-toll-rises-serbia-explosives-factory-blast/",
+     "langue": "en",
+     "publie": "2026-12-13T15:45:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "categorie": "International",
+   "theme": "Conflits & diplomatie",
+   "titre": "Guerre en Ukraine : Donald Trump annonce des trêves pour les fêtes de fin d'année",
+   "resume": "Le président américain Donald Trump a affirmé que Vladimir Poutine avait accepté deux courtes périodes de cessez-le-feu en Ukraine, prévues pour le Nouvel An et le Noël orthodoxe, ainsi qu'un vaste échange de prisonniers. Le président ukrainien Volodymyr Zelensky a exprimé son soutien à cette pause dans les combats.",
+   "pourquoi": "Ces annonces diplomatiques interviennent alors que les frappes et les actes de sabotage se poursuivent intensément sur le terrain militaire, constituant une rare tentative de désescalade négociée.",
+   "a_retenir": [
+    "Des trêves annoncées pour le Nouvel An et le Noël orthodoxe.",
+    "Un échange de plus de 3 400 prisonniers en discussion.",
+    "Soutien de Volodymyr Zelensky aux propositions de pause."
+   ],
+   "notion": {
+    "terme": "Cessez-le-feu",
+    "definition": "Arrêt temporaire des combats décidé d'un commun accord par les parties belligérantes dans le cadre d'un conflit armé."
+   },
+   "nb_medias": 13,
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "🔴 Ukraine en direct : Donald Trump annonce que Vladimir Poutine a accepté deux trèves pour les fêtes de fin d'année",
+     "url": "https://www.france24.com/fr/europe/20261211-en-direct-ukraine-russie-frappes-zelensky-poutine-chine",
+     "langue": "fr",
+     "publie": "2026-12-11T03:23:48Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Volodymyr Zelensky soutient le projet de cessez-le-feu pour les fêtes de fin d'année proposé par les Etats-Unis et accepté par la Russie",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-propose-deux-periodes-de-cessez-le-feu-en-ukraine-pour-les-fetes-de-fin-d-annee-et-un-important-echange-de-prisonniers-sous-l-egide-des-etats-unis_8325753.html",
+     "langue": "fr",
+     "publie": "2026-12-11T21:35:26Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Ukraine : Vladimir Poutine accepte deux trêves pour les fêtes, selon Donald Trump",
+     "url": "https://www.rfi.fr/fr/monde/20261211-ukraine-vladimir-poutine-accepte-deux-tr%C3%AAves-pour-les-f%C3%AAtes-selon-donald-trump",
+     "langue": "fr",
+     "publie": "2026-12-11T22:12:42Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
+     "url": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878",
+     "langue": "en",
+     "publie": "2026-12-11T21:22:00Z"
+    },
+    {
+     "media": "BBC News",
+     "titre": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
+     "langue": "en",
+     "publie": "2026-12-11T21:30:05Z"
+    }
+   ]
+  },
+  {
+   "rang": 5,
+   "categorie": "France",
+   "theme": "Politique",
+   "titre": "Présidentielle 2027 : les écologistes valident leur ralliement à Jean-Luc Mélenchon",
+   "resume": "Réunis en consultation interne, les militants de Les Écologistes ont approuvé à 67 % l'accord de coalition conclu avec La France insoumise en vue de l'élection présidentielle de 2027. Ce vote entraîne le retrait de la candidature de Marine Tondelier, qui appelle désormais le candidat de LFI à faire preuve de rigueur sur la question de l'antisémitisme.",
+   "pourquoi": "Cette union modifie les équilibres de la gauche et place la question de la structuration d'un bloc unique face aux autres prétendants au scrutin suprême au cœur du débat politique.",
+   "a_retenir": [
+    "67 % des militants écologistes ont voté pour l'accord.",
+    "Marine Tondelier retire sa candidature présidentielle.",
+    "Un appel à la vigilance formulé concernant l'antisémitisme."
+   ],
+   "notion": {
+    "terme": "Coalition",
+    "definition": "Alliance de partis politiques ou de mouvements unissant leurs forces pour atteindre un objectif électoral ou gouvernemental commun."
+   },
+   "nb_medias": 8,
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Les militants des Ecologistes approuvent à 67% le ralliement à Jean-Luc Mélenchon pour la présidentielle",
+     "url": "https://www.franceinfo.fr/elections/les-militants-des-ecologistes-approuvent-a-67-le-ralliement-a-jean-luc-melenchon-pour-la-presidentielle_8327481.html",
+     "langue": "fr",
+     "publie": "2026-12-13T09:57:00Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Présidentielle en France: les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
+     "url": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-les-militants-des-%C3%A9cologistes-choissent-de-se-rallier-%C3%A0-jean-luc-m%C3%A9lenchon",
+     "langue": "fr",
+     "publie": "2026-12-13T09:26:59Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Accord LFI - Les Écologistes : \"Là, il y a un chemin de victoire\" (Marine Tondelier)",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-accord-lfi-les-%C3%A9cologistes-l%C3%A0-il-y-a-un-chemin-de-victoire-marine-tondelier",
+     "langue": "fr",
+     "publie": "2026-12-14T15:50:31Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "\"Il n'y a plus le droit à l'erreur\" : Marine Tondelier appelle Jean-Luc Mélenchon à avoir des \"mots forts\" contre l'antisémitisme",
+     "url": "https://www.franceinfo.fr/elections/il-n-y-a-plus-le-droit-a-l-erreur-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-contre-l-antisemitisme_8328945.html",
+     "langue": "fr",
+     "publie": "2026-12-14T19:37:19Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Présidentielle 2027 : Les Écologistes actent leur ralliement à la candidature de Mélenchon",
+     "url": "https://www.france24.com/fr/france/20261213-pr%C3%A9sidentielle-2027-les-%C3%A9cologistes-choisissent-67-soutenir-jean-luc-m%C3%A9lenchon-abandon-marine-tondelier",
+     "langue": "fr",
+     "publie": "2026-12-13T09:33:02Z"
+    }
+   ]
+  },
+  {
+   "rang": 6,
+   "categorie": "International",
+   "theme": "Europe",
+   "titre": "Belgique : le Premier ministre Bart De Wever démissionne après un échec budgétaire",
+   "resume": "Le dirigeant conservateur flamand Bart De Wever a présenté la démission de son gouvernement au roi Philippe, après des mois de négociations infructueuses sur le budget fédéral et l'objectif des économies nécessaires. Le souverain a accepté cette démission tout en chargeant l'équipe gouvernementale sortante d'expédier les affaires courantes.",
+   "pourquoi": "Cette crise institutionnelle met en lumière les difficultés structurelles à forger des compromis budgétaires durables dans un pays marqué par des fractures politiques et communautaires profondes.",
+   "a_retenir": [
+    "Démission de Bart De Wever acceptée par le roi Philippe.",
+    "L'impasse budgétaire est à l'origine de la chute de la coalition.",
+    "Le gouvernement sortant est chargé des affaires courantes."
+   ],
+   "notion": {
+    "terme": "Affaires courantes",
+    "definition": "Situation dans laquelle se trouve un gouvernement démissionnaire, limité à la gestion quotidienne du pays en attendant la formation d'une nouvelle équipe."
+   },
+   "nb_medias": 14,
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "Belgique : le Premier ministre démissionne, faute d'accord sur le budget",
+     "url": "https://www.france24.com/fr/europe/20261212-belgique-le-premier-ministre-d%C3%A9missionne-faute-d-accord-sur-le-budget",
+     "langue": "fr",
+     "publie": "2026-12-12T14:59:40Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Belgium: Prime Minister Bart de Wever resigns over budget impasse",
+     "url": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316",
+     "langue": "en",
+     "publie": "2026-12-12T16:41:00Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Crise budgétaire en Belgique: le roi Philippe a accepté la démission du gouvernement De Wever",
+     "url": "https://www.rfi.fr/fr/europe/20261212-crise-budg%C3%A9taire-en-belgique-le-roi-philippe-a-accept%C3%A9-la-d%C3%A9mission-du-gouvernement-de-wever",
+     "langue": "fr",
+     "publie": "2026-12-12T14:33:52Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l'échec de discussions budgétaires, plongeant le pays dans la crise",
+     "url": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html",
+     "langue": "fr",
+     "publie": "2026-12-12T14:45:19Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Belgique : le premier ministre conservateur, Bart De Wever, démissionne, sur fond de crise budgétaire",
+     "url": "https://www.lemonde.fr/international/article/2026/12/12/belgique-le-premier-ministre-conservateur-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire_6821174_3210.html",
+     "langue": "fr",
+     "publie": "2026-12-12T14:10:31Z"
+    }
+   ]
+  },
+  {
+   "rang": 7,
+   "categorie": "International",
+   "theme": "Environnement",
+   "titre": "Décès du chef Raoni Metuktire, figure emblématique de la défense de l'Amazonie",
+   "resume": "Le grand cacique kayapo Raoni Metuktire est décédé à l'âge de 94 ans au Brésil des suites d'un cancer. Reconnaissable à son plateau labial et à son engagement inlassable, il avait arpenté le monde pendant des décennies pour alerter sur la déforestation et défendre les droits territoriaux des peuples autochtones.",
+   "pourquoi": "La disparition de cette icône planétaire prive le mouvement écologiste mondial de l'un de ses pionniers les plus influents dans la protection de la forêt amazonienne.",
+   "a_retenir": [
+    "Mort du chef Raoni à l'âge de 94 ans.",
+    "Il appartenait au peuple autochtone Kayapo au Brésil.",
+    "Il a consacré sa vie à la protection de l'Amazonie."
+   ],
+   "notion": {
+    "terme": "Autochtone",
+    "definition": "Qualifie les populations originaires d'un territoire qui y possèdent des droits ancestraux et culturels spécifiques reconnus par le droit international."
+   },
+   "nb_medias": 8,
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Le cacique Raoni, célèbre défenseur de l'Amazonie et des peuples autochtones, est mort à l'âge de 94 ans",
+     "url": "https://www.franceinfo.fr/monde/ameriques/amazonie/le-cacique-raoni-celebre-defenseur-de-l-amazonie-et-des-peuples-autochtones-est-mort-a-l-age-de-94-ans_8062043.html",
+     "langue": "fr",
+     "publie": "2026-12-14T20:28:21Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Brésil: décès du chef indigène Raoni, icône mondiale de la lutte pour la défense de l'Amazonie",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261214-br%C3%A9sil-d%C3%A9c%C3%A8s-du-chef-indig%C3%A8ne-raoni-d%C3%A9fenseur-embl%C3%A9matique-de-l-amazonie",
+     "langue": "fr",
+     "publie": "2026-12-14T18:29:10Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Raoni, figure de proue de la lutte pour la préservation de l’Amazonie et de ses communautés indigènes, est mort",
+     "url": "https://www.lemonde.fr/disparitions/article/2026/12/14/raoni-figure-de-proue-de-la-lutte-pour-la-preservation-de-l-amazonie-et-de-ses-communautes-indigenes-est-mort_6821618_3382.html",
+     "langue": "fr",
+     "publie": "2026-12-14T18:35:01Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Le chef Raoni, fervent défenseur de l'Amazonie au Brésil, est décédé",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261214-raoni-l-embl%C3%A9matique-chef-indig%C3%A8ne-br%C3%A9silien-est-d%C3%A9c%C3%A9d%C3%A9",
+     "langue": "fr",
+     "publie": "2026-12-14T18:24:42Z"
+    },
+    {
+     "media": "La Croix",
+     "titre": "Mort de Raoni Metuktire : l’Amazonie perd sa voix et son symbole",
+     "url": "https://www.la-croix.com/planete/mort-de-raoni-metuktire-l-amazonie-perd-sa-voix-et-son-symbole-20261214",
+     "langue": "fr",
+     "publie": "2026-12-14T18:37:17Z"
+    }
+   ]
+  },
+  {
+   "rang": 8,
+   "categorie": "International",
+   "theme": "Environnement",
+   "titre": "Chine : un séisme de magnitude 5,8 fait plus de 60 morts dans le Gansu",
+   "resume": "Un tremblement de terre de magnitude 5,8 a frappé la province du Gansu, dans le nord-ouest de la Chine, faisant au moins 61 morts et une centaine de blessés. Les opérations de secours menées par les équipes d'urgence ont été fortement entravées par des températures glaciales et des chutes de neige.",
+   "pourquoi": "Ce drame met en relief la vulnérabilité des zones rurales face aux catastrophes naturelles dans des conditions climatiques extrêmes compliquant l'acheminement des aides.",
+   "a_retenir": [
+    "Un séisme de magnitude 5,8 dans la province du Gansu.",
+    "Plus de 60 morts recensés par les médias d'État.",
+    "Des conditions de froid et de neige compliquant les secours."
+   ],
+   "notion": {
+    "terme": "Magnitude",
+    "definition": "Mesure de l'énergie libérée par un séisme à son foyer, évaluée selon l'échelle de Richter ou des échelles équivalentes modernes."
+   },
+   "nb_medias": 11,
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Scores killed as earthquake strikes mountainous Chinese region",
+     "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo",
+     "langue": "en",
+     "publie": "2026-12-14T09:19:52Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Chine: un séisme fait 61 morts dans le nord-ouest du pays, annoncent les médias d'État",
+     "url": "https://www.rfi.fr/fr/asie-pacifique/20261214-chine-un-s%C3%A9isme-fait-61-morts-dans-le-nord-ouest-du-pays-annoncent-les-m%C3%A9dias-d-%C3%A9tat",
+     "langue": "fr",
+     "publie": "2026-12-14T07:06:49Z"
+    },
+    {
+     "media": "La Croix",
+     "titre": "Chine : un séisme fait plus de 60 morts dans le Nord-Ouest",
+     "url": "https://www.la-croix.com/international/chine-un-seisme-fait-plus-de-60-morts-dans-le-nord-ouest-20261214",
+     "langue": "fr",
+     "publie": "2026-12-14T05:48:03Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "En Chine, un séisme fait au moins 61 morts et des dizaines de blessés",
+     "url": "https://www.liberation.fr/international/asie-pacifique/en-chine-un-seisme-fait-au-moins-61-morts-et-des-dizaines-de-blesses-20261214_UNRCORRKVVHF7LKQOW77FTH22E/",
+     "langue": "fr",
+     "publie": "2026-12-14T07:17:35Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Un violent séisme fait plus de 60 morts en Chine",
+     "url": "https://www.franceinfo.fr/monde/chine/un-violent-seisme-fait-plus-de-60-morts-en-chine_8328867.html",
+     "langue": "fr",
+     "publie": "2026-12-14T14:14:51Z"
+    }
+   ]
+  },
+  {
+   "rang": 9,
+   "categorie": "France",
+   "theme": "Justice",
+   "titre": "CNews : l'Arcom inflige deux amendes record d'un montant total de 650 000 euros",
+   "resume": "L'Autorité de régulation de la communication audiovisuelle et numérique (Arcom) a lourdement sanctionné la chaîne CNews en lui infligeant deux amendes d'un montant cumulé de 650 000 euros. Le régulateur a relevé de graves manquements à l'obligation d'honnêteté et des incitations à la haine lors de plusieurs séquences diffusées à l'antenne.",
+   "pourquoi": "Cette décision souligne le rôle de contrôle exercé par l'autorité administrative indépendante sur le respect du pluralisme et de la déontologie dans l'audiovisuel français.",
+   "a_retenir": [
+    "Sanction de 650 000 euros prononcée par l'Arcom contre CNews.",
+    "Manquements à l'honnêteté et incitations à la haine reprochés.",
+    "Obligation imposée de lire un communiqué à l'antenne."
+   ],
+   "notion": {
+    "terme": "Autorité administrative indépendante (AAI)",
+    "definition": "Organisme de l'État doté d'un pouvoir de régulation qui agit au nom de l'intérêt général sans recevoir d'ordres du gouvernement."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "L'Arcom inflige deux amendes record à CNews pour incitation \"à la haine\" et manque \"d'honnêteté\"",
+     "url": "https://www.france24.com/fr/france/20261214-l-arcom-inflige-deux-amendes-record-%C3%A0-cnews-pour-incitation-%C3%A0-la-haine-et-manque-d-honn%C3%AAtet%C3%A9",
+     "langue": "fr",
+     "publie": "2026-12-14T17:13:43Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: l'Arcom inflige à la chaîne CNews deux amendes record d'un montant total de 650 000 euros",
+     "url": "https://www.rfi.fr/fr/france/20261214-france-l-arcom-inflige-%C3%A0-la-cha%C3%AEne-cnews-deux-amendes-record-d-un-montant-total-de-650-000-euros",
+     "langue": "fr",
+     "publie": "2026-12-14T17:26:48Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "CNews : l’Arcom prononce de nouvelles sanctions record",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/14/cnews-l-arcom-prononce-de-nouvelles-sanctions-record_6821588_3234.html",
+     "langue": "fr",
+     "publie": "2026-12-14T15:42:17Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Gaza, Saint-Denis, Ukraine… CNews écope de deux amendes records d’un montant total de 650 000 euros",
+     "url": "https://www.lefigaro.fr/medias/gaza-saint-denis-ukraine-cnews-ecope-de-plusieurs-sanctions-de-l-arcom-20261214",
+     "langue": "fr",
+     "publie": "2026-12-14T15:28:36Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "Bagayoko, Fedorova, Gaza : l’Arcom inflige à CNews trois sanctions pour 650 000 euros d’amendes cumulées",
+     "url": "https://www.liberation.fr/economie/medias/bagayoko-fedorova-gaza-larcom-inflige-a-cnews-trois-sanctions-pour-650-000-euros-damendes-cumulees-20261214_KABDF44ZMFGGVJBUF47N373DW4/",
+     "langue": "fr",
+     "publie": "2026-12-14T15:05:34Z"
+    }
+   ]
+  },
+  {
+   "rang": 10,
+   "categorie": "International",
+   "theme": "Société",
+   "titre": "États-Unis : un adolescent armé ouvre le feu devant une mosquée à Milwaukee",
+   "resume": "Un jeune homme de 19 ans a ouvert le feu sur le parking d'un centre islamique à Milwaukee, dans le nord des États-Unis, faisant un mort et un blessé lors d'une prière collective. L'assaillant, qui portait un gilet pare-balles arborant une croix gammée, a été abattu sur place par un témoin armé.",
+   "pourquoi": "Cet acte qualifié par la police d'attaque ciblée contre la communauté musulmane ravive les inquiétudes face à la montée des actes haineux et de l'extrémisme armé dans le pays.",
+   "a_retenir": [
+    "Une attaque perpétrée devant un centre islamique à Milwaukee.",
+    "Un mort et un blessé recensés par les forces de l'ordre.",
+    "Le tireur de 19 ans portait des symboles néonazis et a été abattu."
+   ],
+   "notion": {
+    "terme": "Crime de haine",
+    "definition": "Infraction pénale motivée par des préjugés à l'égard de l'appartenance de la victime à un groupe religieux, racial ou ethnique particulier."
+   },
+   "nb_medias": 13,
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "Aux États-Unis, une fusillade mortelle dans un centre islamique de Milwaukee",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261211-aux-%C3%A9tats-unis-une-fusillade-fait-plusieurs-victimes-dans-un-centre-islamique-de-milwaukee",
+     "langue": "fr",
+     "publie": "2026-12-11T20:27:13Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "États-Unis: un tireur fait plusieurs victimes dans un centre islamique à Milwaukee",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261211-%C3%A9tats-unis-un-tireur-fait-plusieurs-victimes-dans-un-centre-islamique-%C3%A0-milwaukee",
+     "langue": "fr",
+     "publie": "2026-12-11T23:03:40Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Aux Etats-Unis, un tireur arborant une croix gammée vise un centre islamique, faisant un mort et un blessé, avant d'être abattu par un témoin",
+     "url": "https://www.franceinfo.fr/monde/usa/fusillades-aux-etats-unis/aux-etats-unis-un-tireur-a-vise-un-centre-islamique-faisant-un-mort-et-un-blesse-a-milwaukee-avant-d-etre-abattu-par-un-temoin_8325993.html",
+     "langue": "fr",
+     "publie": "2026-12-11T23:11:29Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "États-Unis : un tireur de 19 ans fait un mort et un blessé devant une mosquée à Milwaukee",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-%C3%A9tats-unis-un-tireur-de-19-ans-fait-un-mort-et-un-bless%C3%A9-devant-une-mosqu%C3%A9e-%C3%A0-milwaukee",
+     "langue": "fr",
+     "publie": "2026-12-12T10:10:51Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Milwaukee shooting: Gunman kills 1, injures 1 outside mosque",
+     "url": "https://www.dw.com/en/milwaukee-shooting-gunman-kills-1-injures-1-outside-mosque/a-80205992",
+     "langue": "en",
+     "publie": "2026-12-12T00:14:00Z"
+    }
+   ]
+  }
+ ]
+}
