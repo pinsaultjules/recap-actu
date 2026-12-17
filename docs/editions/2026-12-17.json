@@ -1,0 +1,508 @@
+{
+ "version": 1,
+ "rubrique": "actu",
+ "date": "2026-12-17",
+ "titre": "Édition du jeudi 17 décembre 2026",
+ "jour": "jeudi",
+ "speciale": false,
+ "periode": {
+  "debut": "2026-12-15T04:00:00Z",
+  "fin": "2026-12-17T05:01:28Z",
+  "texte": "du mardi 15 décembre à 5 h au jeudi 17 décembre à 6 h"
+ },
+ "generee_le": "2026-12-17T05:01:28Z",
+ "mode": "ia",
+ "modele": "gemini-3.5-flash-lite",
+ "accroche": "Entre les polémiques mémorielles et judiciaires en France, la transition des régulations technologiques et les bouleversements géopolitiques internationaux, l'actualité de cette mi-décembre 2026 dessine un monde sous tension.",
+ "avertissement": null,
+ "stats": {
+  "articles": 2323,
+  "medias": 16,
+  "envoyes_ia": 600
+ },
+ "infos": [
+  {
+   "rang": 1,
+   "categorie": "France",
+   "theme": "Politique",
+   "titre": "Hommage national à Ginette Kolinka : le RN maintenu malgré la colère de la famille",
+   "resume": "Malgré l'opposition formelle des proches de Ginette Kolinka, rescapée d'Auschwitz décédée à 101 ans, qui refusaient la présence de l'extrême droite, le Rassemblement national a confirmé sa participation à l'hommage national aux Invalides. Cette présence a provoqué un vif débat politique, Emmanuel Nations en appelant à la décence tandis que Marine Le Pen défendait la légitimité de son parti.",
+   "pourquoi": "Cet épisode cristallise les tensions autour de la dédiabolisation du RN et du respect dû à la mémoire des rescapés de la Shoah à quelques mois de l'élection présidentielle.",
+   "a_retenir": [
+    "Ginette Kolinka est décédée à l'âge de 101 ans.",
+    "La cérémonie a lieu aux Invalides, présidée par Emmanuel Macron.",
+    "Le grand rabbin de France Haïm Korsia a appelé le RN à faire un pas de retrait."
+   ],
+   "notion": {
+    "terme": "Hommage national",
+    "definition": "Cérémonie solennelle organisée par l'État français pour honorer une personnalité marquante de la nation, décidée par le président de la République."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "Le Figaro",
+     "titre": "Contre l’avis de la famille, le RN défend sa présence à l’hommage à Ginette Kolinka",
+     "url": "https://www.lefigaro.fr/politique/contre-l-avis-de-la-famille-le-rn-defend-sa-presence-a-l-hommage-a-ginette-kolinka-20261215",
+     "langue": "fr",
+     "publie": "2026-12-15T20:06:39Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "La famille de Ginette Kolinka confirme sa présence à l'hommage national demain, malgré la présence du RN",
+     "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/la-famille-de-ginette-kolinka-confirme-sa-presence-a-l-hommage-national-de-jeudi_8331876.html",
+     "langue": "fr",
+     "publie": "2026-12-16T12:49:01Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Hommage national à Ginette Kolinka: le RN défend sa participation, Macron en appelle à la «décence»",
+     "url": "https://www.rfi.fr/fr/france/20261215-hommage-national-%C3%A0-ginette-kolinka-le-rn-maintient-sa-participation-malgr%C3%A9-l-opposition-de-la-famille",
+     "langue": "fr",
+     "publie": "2026-12-15T10:42:09Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "L’hommage national à Ginette Kolinka ne peut pas avoir lieu en « excluant » le RN, estime Marine Le Pen ; Emmanuel Macron en appelle à la « décence »",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/15/l-hommage-national-a-ginette-kolinka-ne-peut-pas-avoir-lieu-en-excluant-le-rn-estime-marine-le-pen_6821803_823448.html",
+     "langue": "fr",
+     "publie": "2026-12-15T08:47:33Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Hommage à Ginette Kolinka : le RN présent malgré l'opposition de sa famille",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-%C3%A0-ginette-kolinka-le-rn-pr%C3%A9sent-malgr%C3%A9-l-opposition-de-sa-famille",
+     "langue": "fr",
+     "publie": "2026-12-16T15:19:24Z"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "categorie": "International",
+   "theme": "Conflits & diplomatie",
+   "titre": "Guerre en Ukraine : plus de 1 000 prisonniers échangés et projet d'intercepteur européen",
+   "resume": "La Russie et l'Ukraine ont procédé à un échange massif de prisonniers de guerre en Biélorussie, portant sur plus de 1 000 détenus au total, sous le regard des émissaires américains Steve Witkoff et Jared Kushner. Parallèlement, lors d'une visite à Paris, Volodymyr Zelensky a discuté avec Emmanuel Macron du projet d'intercepteur balistique conjoint « Freyja », dont les premiers tests sont attendus début 2027.",
+   "pourquoi": "Ces mouvements diplomatiques et militaires interviennent alors que les pressions internationales s'accentuent pour trouver une issue au conflit, sur fond de déclarations divergentes de Donald Trump concernant la volonté de paix des deux belligérants.",
+   "a_retenir": [
+    "L'échange a eu lieu en Biélorussie avec la présence d'émissaires de Washington.",
+    "Le projet d'intercepteur balistique européen et ukrainien s'appelle Freyja.",
+    "Emmanuel Macron a appelé à fournir des intercepteurs à l'Ukraine."
+   ],
+   "notion": {
+    "terme": "Guerre hybride",
+    "definition": "Mode de conflit combinant des méthodes conventionnelles, non conventionnelles, cyberattaques et actions d'influence pour déstabiliser un État."
+   },
+   "nb_medias": 12,
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+     "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+     "langue": "en",
+     "publie": "2026-12-16T13:16:43Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "La France appelle «tous ceux qui peuvent» à livrer des intercepteurs balistiques à l'Ukraine",
+     "url": "https://www.rfi.fr/fr/europe/20261216-la-france-appelle-tous-ceux-qui-peuvent-%C3%A0-livrer-des-intercepteurs-balistiques-%C3%A0-l-ukraine",
+     "langue": "fr",
+     "publie": "2026-12-16T14:12:26Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Guerre en Ukraine : des prisonniers ukrainiens libérés en présence des émissaires américains",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-guerre-en-ukraine-des-prisonniers-ukrainiens-lib%C3%A9r%C3%A9s-en-pr%C3%A9sence-des-%C3%A9missaires-am%C3%A9ricains",
+     "langue": "fr",
+     "publie": "2026-12-16T17:09:50Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Emmanuel Macron appelle tous les pays qui le peuvent à fournir des intercepteurs de missiles à l'Ukraine",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/emmanuel-macron-appelle-tous-les-pays-qui-le-peuvent-a-fournir-des-intercepteurs-de-missiles-a-l-ukraine_8332668.html",
+     "langue": "fr",
+     "publie": "2026-12-16T22:32:46Z"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "categorie": "International",
+   "theme": "Justice",
+   "titre": "États-Unis : un agent de la police des frontières inculpé pour meurtre à Minneapolis",
+   "resume": "Un agent de l'ICE, Jesus Ochoa, a été inculpé par la justice du Minnesota pour le meurtre de l'infirmier américain Alex Pretti, abattu lors d'une manifestation en janvier dernier. Cette affaire, emblématique des tensions liées aux opérations de répression de l'administration Trump, a déclenché une onde de choc nationale.",
+   "pourquoi": "Ce dossier illustre le bras de fer politique et judiciaire entre les autorités fédérales et les États démocrates sur la gestion de l'immigration et la responsabilité des forces de l'ordre.",
+   "a_retenir": [
+    "L'agent Jesus Ochoa fait face à des chefs d'accusation de meurtre.",
+    "Alex Pretti était un infirmier de 37 ans et citoyen américain.",
+    "Les faits se sont déroulés à Minneapolis en janvier dernier."
+   ],
+   "notion": {
+    "terme": "Procédure judiciaire",
+    "definition": "Ensemble des règles et des étapes à suivre pour faire juger une affaire par les tribunaux, garantissant le droit à un procès équitable."
+   },
+   "nb_medias": 10,
+   "sources": [
+    {
+     "media": "Deutsche Welle",
+     "titre": "US: ICE agent who killed Alex Pretti charged with murder",
+     "url": "https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612",
+     "langue": "en",
+     "publie": "2026-12-16T05:47:00Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "États-Unis: un agent de l'ICE inculpé pour le meurtre d'Alex Pretti à Minneapolis en janvier dernier",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261216-%C3%A9tats-unis-un-agent-de-l-ice-inculp%C3%A9-pour-le-meurtre-d-alex-pretti-%C3%A0-minneapolis-en-janvier-dernier",
+     "langue": "fr",
+     "publie": "2026-12-16T04:06:15Z"
+    },
+    {
+     "media": "The New York Times",
+     "titre": "5 Takeaways on the Charges in Alex Pretti’s Death",
+     "url": "https://www.nytimes.com/2026/12/15/us/pretti-shooting-minnesota-jesus-ochoa-charges.html",
+     "langue": "en",
+     "publie": "2026-12-16T03:30:53Z"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+     "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
+     "langue": "en",
+     "publie": "2026-12-15T21:07:59Z"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "categorie": "France",
+   "theme": "Politique",
+   "titre": "Présidentielle 2027 : la Cour de cassation rejette les QPC de Marine Le Pen",
+   "resume": "La Cour de cassation a rejeté les questions prioritaires de constitutionnalité (QPC) déposées par Marine Le Pen dans l'affaire des assistants parlementaires du Front national. Le pourvoi principal de la candidate d'extrême droite sera examiné le 4 mars 2027, plaçant sa campagne sous haute pression judiciaire à quelques semaines du scrutin.",
+   "pourquoi": "Le calendrier de la justice fait peser la menace d'une peine d'inéligibilité exécutoire, ce qui pourrait bouleverser la configuration politique de l'élection présidentielle.",
+   "a_retenir": [
+    "La décision de la Cour de cassation a été rendue mercredi 16 décembre.",
+    "L'examen du pourvoi est fixé au 4 mars 2027.",
+    "L'affaire concerne les assistants d'eurodéputés."
+   ],
+   "notion": {
+    "terme": "Question prioritaire de constitutionnalité (QPC)",
+    "definition": "Droit reconnu à tout justiciable de demander au cours d'un procès qu'il soit vérifié si une loi est conforme aux droits et libertés garantis par la Constitution."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "Le Figaro",
+     "titre": "Ce qui attend Marine Le Pen après le rejet des QPC par la Cour de cassation",
+     "url": "https://www.lefigaro.fr/actualite-france/marine-le-pen-une-etape-judiciaire-decisive-dans-la-course-a-la-presidentielle-20261215",
+     "langue": "fr",
+     "publie": "2026-12-15T19:30:00Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Marine Le Pen sera fixée sur son pourvoi en cassation avant la présidentielle",
+     "url": "https://www.france24.com/fr/france/20261215-affaire-des-assistants-parlementaires-du-fn-d%C3%A9cision-de-la-cour-de-cassation-en-fin-d-apr%C3%A8s-midi",
+     "langue": "fr",
+     "publie": "2026-12-15T23:49:38Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: la QPC de Marine Le Pen rejetée, la candidate verra son pourvoi en cassation examiné le 4 mars 2027",
+     "url": "https://www.rfi.fr/fr/france/20261216-france-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-audience-au-fond-le-4-mars",
+     "langue": "fr",
+     "publie": "2026-12-16T20:38:33Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Affaire des assistants parlementaires du FN : les QPC déposées par Marine Le Pen et le RN écartées par la Cour de cassation",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html",
+     "langue": "fr",
+     "publie": "2026-12-16T20:34:46Z"
+    }
+   ]
+  },
+  {
+   "rang": 5,
+   "categorie": "International",
+   "theme": "Europe",
+   "titre": "Allemagne : la Saxe-Anhalt dirigée par l'AfD crée un service de « remigration »",
+   "resume": "Quelques jours après l'élection d'Ulrich Siegmund à la tête du Land de Saxe-Anhalt, marquant une première historique pour l'extrême droite allemande, son gouvernement a annoncé la création d'un service spécifiquement chargé de la « remigration ». Le exécutif régional prévoit également de s'attaquer aux accords régissant l'audiovisuel public.",
+   "pourquoi": "Cette initiative représente un tournant radical dans le paysage politique allemand, brisant le cordon sanitaire institutionnel et appliquant les thèses nationalistes à l'échelle régionale.",
+   "a_retenir": [
+    "Ulrich Siegmund est le nouveau dirigeant AfD de la Saxe-Anhalt.",
+    "Le projet inclut des mesures d'expulsion accélérée et des coupes dans l'audiovisuel."
+   ],
+   "notion": {
+    "terme": "Remigration",
+    "definition": "Concept popularisé par l'extrême droite désignant le renvoi forcé ou incité de populations immigrées, principalement d'origine non européenne, vers leur pays d'origine."
+   },
+   "nb_medias": 9,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Allemagne: l'extrême droite crée un service chargé de la «remigration» en Saxe-Anhalt",
+     "url": "https://www.rfi.fr/fr/europe/20261215-allemagne-l-extr%C3%AAme-droite-cr%C3%A9e-un-service-charg%C3%A9-de-la-remigration-en-saxe-anhalt",
+     "langue": "fr",
+     "publie": "2026-12-15T13:33:21Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "A peine arrivé au pouvoir en Saxe-Anhalt, le nouveau dirigeant d'extrême droite Ulrich Siegmund annonce la création d'un service chargé de la \"remigration\"",
+     "url": "https://www.franceinfo.fr/monde/europe/allemagne/a-peine-arrive-au-pouvoir-le-nouveau-dirigeant-d-extreme-droite-en-saxe-anhalt-annonce-la-creation-d-un-service-charge-de-la-remigration_8330295.html",
+     "langue": "fr",
+     "publie": "2026-12-15T14:16:50Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Saxony-Anhalt: AfD premier to establish 'remigration office'",
+     "url": "https://www.dw.com/en/saxony-anhalt-afd-premier-to-establish-remigration-office/live-80226710",
+     "langue": "en",
+     "publie": "2026-12-15T09:11:00Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "Service chargé de la «remigration», rupture avec l’audiovisuel public… Les premières annonces brunâtres de l’AfD en Saxe-Anhalt",
+     "url": "https://www.liberation.fr/international/europe/service-charge-de-la-remigration-rupture-avec-laudiovisuel-public-les-premieres-annonces-brunatres-de-lafd-en-saxe-anhalt-20261216_RJF7W2NNHRGBNG6SDHFSS47AXE/",
+     "langue": "fr",
+     "publie": "2026-12-16T08:00:54Z"
+    }
+   ]
+  },
+  {
+   "rang": 6,
+   "categorie": "France",
+   "theme": "Économie",
+   "titre": "Affaire des ports africains : quatre ans de sursis requis contre Vincent Bolloré",
+   "resume": "Le Parquet national financier a requis quatre ans de prison avec sursis et cinq ans d'interdiction de gestion à l'encontre du milliardaire Vincent Bolloré, jugé à Paris pour des soupçons de corruption au Togo. L'homme d'affaires est accusé d'avoir utilisé ses activités publicitaires pour favoriser l'élection du président Faure Gnassingbé en échange de la gestion du port de Lomé.",
+   "pourquoi": "Ce procès emblématique interroge les relations d'affaires entre la France et certains dirigeants africains ainsi que l'éthique des grands groupes économiques sur le continent.",
+   "a_retenir": [
+    "Le réquisitoire demande 4 ans de prison avec sursis.",
+    "Les faits concernent des concessions obtenues pour le port de Lomé entre 2009 et 2011.",
+    "Faure Gnassingbé est le président togolais concerné par le dossier."
+   ],
+   "notion": {
+    "terme": "Parquet national financier (PNF)",
+    "definition": "Magistrature spécialisée française créée en 2013 pour lutter contre la grande délinquance économique et financière et la corruption complexe."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Procès de Vincent Bolloré pour corruption : quatre ans de prison avec sursis et cinq ans d'interdiction de gérer des sociétés avec exécution provisoire requis contre le milliardaire",
+     "url": "https://www.franceinfo.fr/societe/justice/proces-de-vincent-bollore-pour-corruption-quatre-ans-de-prison-avec-sursis-et-cinq-ans-d-interdiction-de-gerer-des-societes-avec-execution-provisoire-requis-contre-le-milliardaire_8332368.html",
+     "langue": "fr",
+     "publie": "2026-12-16T18:56:51Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Soupçons de corruption au Togo : quatre ans de prison avec sursis requis contre Vincent Bolloré",
+     "url": "https://www.lefigaro.fr/actualite-france/soupcons-de-corruption-au-togo-quatre-ans-de-prison-avec-sursis-requis-contre-vincent-bollore-20261216",
+     "langue": "fr",
+     "publie": "2026-12-16T20:36:36Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Procès de Vincent Bolloré : quatre ans de prison avec sursis requis pour corruption au Togo",
+     "url": "https://www.france24.com/fr/france/20261216-proc%C3%A8s-de-vincent-bollor%C3%A9-quatre-ans-de-prison-avec-sursis-requis-pour-corruption-au-togo",
+     "langue": "fr",
+     "publie": "2026-12-16T21:19:45Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Quatre ans de prison avec sursis requis contre Vincent Bolloré pour corruption au Togo",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/16/quatre-ans-de-prison-avec-sursis-requis-contre-vincent-bollore-pour-corruption-au-togo_6822268_3224.html",
+     "langue": "fr",
+     "publie": "2026-12-16T19:00:53Z"
+    }
+   ]
+  },
+  {
+   "rang": 7,
+   "categorie": "International",
+   "theme": "Conflits & diplomatie",
+   "titre": "Syrie : quatre Casques bleus népalais tués par un tir accidentel de l'armée israélienne",
+   "resume": "Quatre membres du personnel de l'ONU originaires du Népal ont péri dans le sud de la Syrie après qu'un obus de l'armée israélienne a touché par inadvertance une installation des Nations unies. Le nouveau Premier ministre israélien, Gadi Eisenkot, a exprimé de profonds regrets et ordonné une enquête.",
+   "pourquoi": "Cet incident tragique accentue les tensions géographiques dans la région du Golan et pose un défi sécuritaire majeur au nouveau gouvernement israélien face à la communauté internationale.",
+   "a_retenir": [
+    "Quatre Casques bleus népalais ont perdu la vie.",
+    "L'armée israélienne a qualifié le tir d'accidentel."
+   ],
+   "notion": {
+    "terme": "Casques bleus",
+    "definition": "Membres des forces de maintien de la paix de l'ONU, déployés dans les zones de conflit pour surveiller les cessez-le-feu et protéger les populations."
+   },
+   "nb_medias": 11,
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+     "langue": "en",
+     "publie": "2026-12-16T16:46:13Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Several UN peacekeepers from Nepal killed in Israeli strike in Syria",
+     "url": "https://www.dw.com/en/several-un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384",
+     "langue": "en",
+     "publie": "2026-12-16T16:30:00Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Syrie: au moins quatre Casques bleus de l'ONU tués dans une frappe accidentelle d'Israël",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20261216-syrie-des-membres-de-l-onu-tu%C3%A9s-dans-une-frappe-accidentelle-d-isra%C3%ABl",
+     "langue": "fr",
+     "publie": "2026-12-16T16:13:48Z"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+     "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+     "langue": "en",
+     "publie": "2026-12-16T16:58:54Z"
+    }
+   ]
+  },
+  {
+   "rang": 8,
+   "categorie": "International",
+   "theme": "Europe",
+   "titre": "Accord de libre-échange historique signé entre l'Union européenne et l'Inde",
+   "resume": "Le Premier ministre indien Narendra Modi et les dirigeants européens ont paraphé à Bruxelles un vaste accord de libre-échange. Ce pacte commercial d'envergure englobe environ deux milliards de personnes et pèse près d'un quart du PIB mondial.",
+   "pourquoi": "Cet accord redéfinit les flux commerciaux internationaux et renforce les partenariats stratégiques de l'Union européenne face aux incertitudes protectionnistes américaines.",
+   "a_retenir": [
+    "Narendra Modi s'est déplacé à Bruxelles pour la signature.",
+    "L'accord concerne un quart de l'économie mondiale."
+   ],
+   "notion": {
+    "terme": "Libre-échange",
+    "definition": "Système économique international visant à supprimer les barrières douanières et les restrictions quantitatives aux échanges entre pays."
+   },
+   "nb_medias": 10,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Le Premier ministre indien Narendra Modi se rend à Bruxelles pour signer l'accord de libre-échange Inde-UE",
+     "url": "https://www.rfi.fr/fr/europe/20261216-le-premier-ministre-indien-narendra-modi-se-rend-%C3%A0-bruxelles-pour-signer-l-accord-de-libre-%C3%A9change-inde-ue",
+     "langue": "fr",
+     "publie": "2026-12-16T04:06:45Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "European Union and India sign 'landmark' trade deal",
+     "url": "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556",
+     "langue": "en",
+     "publie": "2026-12-16T16:12:00Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "L'Union européenne et l'Inde signent un accord commercial \"historique\" établissant une zone de libre-échange reliant deux milliards d'habitants",
+     "url": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-et-l-inde-signent-un-accord-commercial-historique-etablissant-une-zone-de-libre-echange-reliant-deux-milliards-d-habitants_8332182.html",
+     "langue": "fr",
+     "publie": "2026-12-16T16:53:42Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Les dessous de l'accord commercial «historique» signé entre l'Union européenne et l'Inde",
+     "url": "https://www.rfi.fr/fr/europe/20261216-les-dessous-de-l-accord-commercial-historique-sign%C3%A9-entre-l-union-europ%C3%A9enne-et-l-inde",
+     "langue": "fr",
+     "publie": "2026-12-16T22:28:47Z"
+    }
+   ]
+  },
+  {
+   "rang": 9,
+   "categorie": "France",
+   "theme": "Sport",
+   "titre": "Football : le Paris Saint-Germain conserve sa Coupe intercontinentale",
+   "resume": "Le Paris Saint-Germain a remporté la finale de la Coupe intercontinentale de la FIFA en s'imposant 2-0 face aux Sud-Africains des Mamelodi Sundowns au Qatar. Grâce à des buts de Ferran Torres et du jeune Quentin Ndjantou, le club parisien conserve un trophée déjà conquis l'année précédente.",
+   "pourquoi": "Ce succès permet au club de la capitale d'étoffer son palmarès international et de s'affirmer durablement au sommet des compétitions intercontinentales de clubs.",
+   "a_retenir": [
+    "Le score final de la rencontre est de 2 à 0.",
+    "Les buts ont été inscrits par Ferran Torres et Quentin Ndjantou.",
+    "L'adversaire du PSG était le club sud-africain des Mamelodi Sundowns."
+   ],
+   "notion": {
+    "terme": "Compétition internationale",
+    "definition": "Tournoi sportif opposant des équipes ou des sélections issues de différents pays ou continents."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Face aux Sud-Africains du Mamelodi Sundowns, le PSG s'offre la Coupe intercontinentale",
+     "url": "https://www.rfi.fr/fr/sports/20261216-face-aux-sud-africains-du-mamelodi-sundowns-le-psg-s-offre-la-coupe-intercontinentale",
+     "langue": "fr",
+     "publie": "2026-12-16T17:56:17Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Le PSG conserve la Coupe intercontinentale en enrayant les Sud-Africains des Mamelodi Sundowns",
+     "url": "https://www.franceinfo.fr/sports/foot/le-psg-conserve-la-coupe-intercontinentale-en-dominant-le-club-sud-africain-des-mamelodi-sundowns_8332266.html",
+     "langue": "fr",
+     "publie": "2026-12-16T17:57:46Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Coupe intercontinentale : le PSG domine sans forcer les Mamelodi Sundowns et remporte le titre",
+     "url": "https://www.france24.com/fr/sports/20261216-coupe-intercontinentale-le-psg-domine-sans-forcer-les-mamelodi-sundowns-et-remporte-le-titre",
+     "langue": "fr",
+     "publie": "2026-12-16T18:00:41Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Le PSG remporte sa deuxième Coupe intercontinentale et étoffe un peu plus sa collection de trophées",
+     "url": "https://www.lemonde.fr/sport/article/2026/12/16/le-psg-remporte-sa-deuxieme-coupe-intercontinentale-et-etoffe-un-peu-plus-sa-collection-de-trophees_6822270_3242.html",
+     "langue": "fr",
+     "publie": "2026-12-16T19:10:34Z"
+    }
+   ]
+  },
+  {
+   "rang": 10,
+   "categorie": "France",
+   "theme": "Économie",
+   "titre": "Budget 2027 : Sébastien Lecornu active de nouveaux 49.3 à l'Assemblée",
+   "resume": "Le Premier ministre Sébastien Lecornu a engagé la responsabilité de son gouvernement en activant deux derniers articles 49.3 pour assurer l'adoption des projets de budget de l'État et de la Sécurité sociale pour 2027. De nouvelles motions de censure ont été déposées par les oppositions de gauche.",
+   "pourquoi": "Cette séquence confirme la difficulté chronique de l'exécutif à bâtir des majorités stables pour faire voter les lois de finances dans un Parlement fragmenté.",
+   "a_retenir": [
+    "Les textes budgétaires concernent l'année 2027.",
+    "Plusieurs motions de censure ont été déposées par la gauche en réaction."
+   ],
+   "notion": {
+    "terme": "Article 49 alinéa 3 de la Constitution",
+    "definition": "Disposition permettant au Premier ministre de faire adopter un texte de loi sans vote à l'Assemblée nationale, sauf si une motion de censure est adoptée."
+   },
+   "nb_medias": 5,
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Sébastien Lecornu active deux derniers 49.3 sur le budget de l'Etat et le budget de la Sécu pour 2027, leur adoption définitive attendue vendredi",
+     "url": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-le-premier-ministre-sebastien-lecornu-fait-face-a-quatre-nouvelles-motions-de-censure-mercredi_8331321.html",
+     "langue": "fr",
+     "publie": "2026-12-16T06:33:59Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Sébastien Lecornu active les deux derniers 49.3 pour l'adoption définitive du budget 2027",
+     "url": "https://www.france24.com/fr/france/20261216-france-budget-securit%C3%A9-sociale-adopte-nouvelle-lecture-apr%C3%A8s-echec-motions-censure",
+     "langue": "fr",
+     "publie": "2026-12-16T11:55:03Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Budget : Sébastien Lecornu active les deux derniers 49.3 pour son adoption avant 2027",
+     "url": "https://www.lefigaro.fr/politique/budget-lecornu-active-les-deux-derniers-49-3-pour-son-adoption-avant-2027-20261216",
+     "langue": "fr",
+     "publie": "2026-12-16T20:32:13Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Sébastien Lecornu active deux derniers 49.3 sur le budget de l'Etat et le budget de la Sécu pour 2027, leur adoption définitive attendue vendredi",
+     "url": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-active-deux-derniers-49-3-sur-le-budget-de-l-etat-et-le-budget-de-la-secu-pour-2027-leur-adoption-definitive-attendue-vendredi_8332641.html",
+     "langue": "fr",
+     "publie": "2026-12-16T21:52:36Z"
+    }
+   ]
+  }
+ ]
+}

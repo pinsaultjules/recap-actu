@@ -1,0 +1,484 @@
+{
+ "version": 1,
+ "rubrique": "agri",
+ "date": "2026-12-17",
+ "titre": "Édition du jeudi 17 décembre 2026",
+ "jour": "jeudi",
+ "speciale": false,
+ "periode": {
+  "debut": "2026-12-15T04:00:00Z",
+  "fin": "2026-12-17T05:06:51Z",
+  "texte": "du mardi 15 décembre à 5 h au jeudi 17 décembre à 6 h"
+ },
+ "generee_le": "2026-12-17T05:06:51Z",
+ "mode": "ia",
+ "modele": "gemini-3.8-flash",
+ "accroche": "Entre les lourdes pertes économiques laissées par la sécheresse de 2026 en France et les grandes manœuvres coopératives, les marchés agricoles restent sous tension face à la rude concurrence mondiale sur les céréales.",
+ "avertissement": null,
+ "stats": {
+  "articles": 323,
+  "medias": 26,
+  "envoyes_ia": 323
+ },
+ "infos": [
+  {
+   "rang": 1,
+   "categorie": "France",
+   "theme": "Climat & récoltes",
+   "titre": "Sécheresse : la production agricole française a chuté de 5,7 % en 2026",
+   "resume": "Selon le compte prévisionnel de l'agriculture pour 2026 publié le 16 décembre par l'Insee, le volume de la production agricole française s'est contracté de 5,7 % sous l'effet des canicules et du manque de pluie. Les pertes économiques globales sont estimées à 6 milliards d'euros, les productions végétales étant les plus sévèrement frappées. Bien que les prix agricoles aient progressé, le PIB de la branche agricole recule de 5,4 % en raison de la hausse persistante des consommations intermédiaires.",
+   "pourquoi": "Cette chute des récoltes fragilise lourdement la trésorerie des exploitations qui ne parviennent pas à compenser la cherté des intrants par des volumes suffisants. Pour l'ensemble de la filière et les consommateurs, ces tensions à la production maintiennent des prix alimentaires élevés.",
+   "a_retenir": [
+    "Chute de 5,7 % des volumes de production agricole française en 2026",
+    "6 milliards d'euros de pertes et PIB agricole en baisse de 5,4 %",
+    "Productions végétales particulièrement touchées par les canicules"
+   ],
+   "notion": {
+    "terme": "Consommations intermédiaires",
+    "definition": "Ensemble des biens et services détruits ou transformés au cours de la production (engrais, carburant, alimentation du bétail) et qui constituent des charges pour l'agriculteur."
+   },
+   "nb_medias": 5,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Compte de l’agriculture : 6 Md€ de pertes, volumes en baisse et prix en hausse",
+     "url": "https://www.terre-net.fr/revenus-agricoles/article/907510/compte-de-l-agriculture-6-md-de-pertes-volumes-en-baisse-et-prix-en-hausse",
+     "langue": "fr",
+     "publie": "2026-12-16T13:52:00Z"
+    },
+    {
+     "media": "La Croix",
+     "titre": "Production agricole : la sécheresse a fait chuter les volumes et monter les prix",
+     "url": "https://www.la-croix.com/economie/production-agricole-la-secheresse-a-fait-chuter-les-volumes-et-monter-les-prix-20261216",
+     "langue": "fr",
+     "publie": "2026-12-16T12:02:50Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "La production agricole a chuté de près de 6% en 2026 à cause de la sécheresse, les prix en nette hausse, selon une estimation de l'Insee",
+     "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/la-production-agricole-a-chute-de-pres-de-6-en-2026-a-cause-de-la-secheresse-les-prix-en-nette-hausse-selon-une-estimation-de-l-insee_8331831.html",
+     "langue": "fr",
+     "publie": "2026-12-16T13:06:39Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "Le PIB agricole attendu en baisse de 5,4% en 2026, après le rebond de 2025",
+     "url": "https://www.reussir.fr/articles/le-pib-agricole-attendu-en-baisse-de-54-en-2026-apres-le-rebond-de-2025",
+     "langue": "fr",
+     "publie": "2026-12-16T12:33:00Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Blé, maïs, fruits et légumes, viande : la hausse des prix agricoles ne compense pas l’été catastrophique dans les champs",
+     "url": "https://www.lefigaro.fr/economie/ble-mais-fruits-et-legumes-viande-la-hausse-des-prix-agricoles-ne-compense-pas-l-ete-catastrophique-dans-les-champs-20261216",
+     "langue": "fr",
+     "publie": "2026-12-16T19:02:05Z"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "categorie": "France",
+   "theme": "Entreprises agroalimentaires",
+   "titre": "L'Autorité de la concurrence valide la fusion géante entre Agrial et Terrena",
+   "resume": "Après avoir obtenu l'aval de l'Autorité de la concurrence, les conseils d'administration des coopératives Agrial et Terrena doivent officiellement valider leur rapprochement ce vendredi 19 décembre. Cette fusion donnera naissance au tout premier groupe coopératif agricole de France et à un acteur majeur de l'agroalimentaire européen. L'opération vise à unir leurs forces dans les filières animales et végétales face aux aléas climatiques et aux pressions de marché.",
+   "pourquoi": "Ce géant mutualise les investissements pour mieux peser dans les négociations face à la grande distribution et amortir les coûts de la transition écologique. Pour les adhérents, le défi sera de conserver une gouvernance de proximité malgré la taille colossale de l'ensemble.",
+   "a_retenir": [
+    "Feu vert de l'Autorité de la concurrence obtenu mi-décembre",
+    "Entérinement prévu vendredi 19 décembre 2026",
+    "Création du premier groupe coopératif agricole français"
+   ],
+   "notion": {
+    "terme": "Coopérative agricole",
+    "definition": "Entreprise collective gérée par des agriculteurs associés pour mutualiser le stockage, la transformation et la commercialisation de leurs récoltes et troupeaux."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Agrial et Terrena en passe de devenir la plus grande coopérative de France",
+     "url": "https://www.terre-net.fr/cooperatives-agricoles/article/907474/agrial-et-terrena-sur-le-point-de-fusionner",
+     "langue": "fr",
+     "publie": "2026-12-16T08:20:00Z"
+    },
+    {
+     "media": "Sud Ouest",
+     "titre": "Agriculture : les coopératives Agrial et Terrena en passe de fusionner pour former un géant de l’agroalimentaire",
+     "url": "https://www.sudouest.fr/economie/agriculture-les-cooperatives-agrial-et-terrena-en-passe-de-fusionner-pour-former-un-geant-de-l-agroalimentaire-31937661.php",
+     "langue": "fr",
+     "publie": "2026-12-16T07:23:30Z"
+    },
+    {
+     "media": "World Grain",
+     "titre": "French regulators approve cooperatives’ merger",
+     "url": "https://www.world-grain.com/articles/23570-french-regulators-approve-cooperatives-merger",
+     "langue": "en",
+     "publie": "2026-12-16T14:02:38Z"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "categorie": "International",
+   "theme": "Commerce international",
+   "titre": "Accord UE-Mercosur : pas d'impact négatif grave selon le premier bilan européen",
+   "resume": "La Commission européenne a publié le 14 décembre son premier rapport d'étape sur l'accord commercial conclu avec le Mercosur, appliqué provisoirement depuis le 1er mai 2026. Bruxelles y affirme n'avoir constaté à ce stade aucun effet négatif grave sur les filières agricoles européennes sensibles. Au cours des cinq premiers mois d'application, les importations de viande bovine sont restées sous les plafonds prévus, avec 3 038 tonnes de bœuf frais sur un contingent de 6 050 tonnes et 2 323 tonnes de bœuf congelé sur 4 950 tonnes.",
+   "pourquoi": "Ces données provisoires visent à désamorcer l'opposition syndicale en Europe en montrant que les marchés n'ont pas été déstabilisés par des flux massifs. Les éleveurs maintiennent néanmoins leur vigilance sur le risque d'une concurrence accrue à mesure que les quotas d'importation monteront en puissance.",
+   "a_retenir": [
+    "Premier bilan officiel de la Commission publié le 14 décembre",
+    "3 038 t de bœuf frais importées sur un quota ouvert de 6 050 t",
+    "Accord appliqué à titre provisoire depuis le 1er mai 2026"
+   ],
+   "notion": {
+    "terme": "Contingent tarifaire",
+    "definition": "Volume déterminé d'un produit qu'un pays autorise à importer sur son marché avec des droits de douane nuls ou préférentiels pendant une période donnée."
+   },
+   "nb_medias": 4,
+   "sources": [
+    {
+     "media": "Réussir",
+     "titre": "Accord UE-Mercosur : les agriculteurs européens ne sont pas gravement pénalisés pour le moment, selon un rapport de la Commission européenne",
+     "url": "https://www.reussir.fr/articles/accord-ue-mercosur-les-agriculteurs-europeens-ne-sont-pas-gravement-penalises-pour-le",
+     "langue": "fr",
+     "publie": "2026-12-16T12:19:49Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "La Commission européenne ne constate pas \"d'effets négatifs graves\" sur les filières agricoles sensibles à ce stade, depuis l'accord entre l'UE et le Mercosur",
+     "url": "https://www.franceinfo.fr/economie/commerce/mercosur/la-commission-europeenne-ne-constate-pas-d-effets-negatifs-graves-sur-les-filieres-agricoles-sensibles-a-ce-stade-depuis-l-accord-entre-l-ue-et-le-mercosur_8330223.html",
+     "langue": "fr",
+     "publie": "2026-12-15T12:03:43Z"
+    },
+    {
+     "media": "La Croix",
+     "titre": "Mercosur : après 6 mois, quels sont les effets de cet accord controversé ?",
+     "url": "https://www.la-croix.com/economie/mercosur-apres-6-mois-quels-sont-les-effets-de-cet-accord-controverse-20261216",
+     "langue": "fr",
+     "publie": "2026-12-16T07:00:11Z"
+    },
+    {
+     "media": "Agriland",
+     "titre": "EU-Mercosur: How much of the fresh beef quota was used in first 5 months?",
+     "url": "https://www.agriland.ie/farming-news/eu-mercosur-how-much-of-the-fresh-beef-quota-was-used-in-first-5-months/",
+     "langue": "en",
+     "publie": "2026-12-15T19:00:00Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "\"Pour le Brésil, ça ne vaut pas le coup\" : pourquoi la catastrophe redoutée de l'accord avec le Mercosur n'a finalement pas eu lieu",
+     "url": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/pour-le-bresil-ca-ne-vaut-pas-le-coup-pourquoi-la-catastrophe-redoutee-de-l-accord-avec-le-mercosur-n-a-finalement-pas-eu-lieu_8310273.html",
+     "langue": "fr",
+     "publie": "2026-12-16T17:39:43Z"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "categorie": "France",
+   "theme": "Céréales & oléagineux",
+   "titre": "France : les semis de colza d'hiver chutent de 19 % selon Agreste",
+   "resume": "Le service de statistique agricole du ministère, Agreste, a dévoilé le 16 décembre ses premières estimations de surfaces pour 2027, prévoyant une baisse de près de 19 % pour le colza d'hiver. Cette chute marquée résulte de conditions de sécheresse très pénalisantes lors des semis de la fin d'été et d'une intense pression de ravageurs d'automne ayant imposé le retournement de parcelles. En revanche, les emblavements d'automne pour les céréales à paille, notamment le blé tendre, restent globalement stables.",
+   "pourquoi": "Ce décrochage des surfaces réduit considérablement le potentiel de récolte française d'huile et de tourteaux pour 2027. Pour les céréaliers, le colza représente une tête d'assolement rémunératrice, dont la perte fragilise la rotation agronomique et dégrade l'équilibre financier des exploitations.",
+   "a_retenir": [
+    "Recul de près de 19 % de la sole française de colza d'hiver",
+    "Difficultés d'implantation liées à la sécheresse et aux insectes",
+    "Stabilité générale des surfaces de céréales à paille pour 2027"
+   ],
+   "notion": {
+    "terme": "Assolement",
+    "definition": "Division des terres labourables d'une exploitation en parcelles distinctes dédiées à différentes cultures selon un plan de rotation pluriannuel."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Des surfaces de colza 2027 attendues en fort recul",
+     "url": "https://www.terre-net.fr/colza/article/907492/des-surfaces-de-colza-2027-attendues-en-fort-recul",
+     "langue": "fr",
+     "publie": "2026-12-16T11:15:00Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Agreste confirme la chute des surfaces de colza",
+     "url": "https://www.terre-net.fr/partenaire-lemarketlive/article/907517/agreste-confirme-la-chute-des-surfaces-de-colza",
+     "langue": "fr",
+     "publie": "2026-12-16T15:00:00Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Un recul des surfaces de colza, qui dégrade encore les perspectives économiques pour 2027",
+     "url": "https://www.terre-net.fr/recoltes/article/907532/un-recul-des-surfaces-de-colza-qui-degrade-encore-les-perspectives-economiques-p",
+     "langue": "fr",
+     "publie": "2026-12-16T15:52:00Z"
+    },
+    {
+     "media": "La France Agricole",
+     "titre": "La sole de colza chute, celle de blé progresse légèrement",
+     "url": "https://www.lafranceagricole.fr/conjoncture-cultures/article/907525/la-sole-de-colza-chute-celle-de-ble-progresse-legerement",
+     "langue": "fr",
+     "publie": "2026-12-16T15:47:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 5,
+   "categorie": "International",
+   "theme": "Pêche",
+   "titre": "Pêche européenne : accord des Vingt-Sept pour 2027 avec une baisse pour la sole",
+   "resume": "À l'issue de négociations tendues, les ministres de la Pêche des Vingt-Sept sont parvenus à un accord le 16 décembre sur les quotas de capture pour l'année 2027. Le compromis conclu impose notamment une diminution du quota de capture pour la sole dans le golfe de Gascogne, espèce fragilisée par la dégradation des stocks marins. Les autorisations de pêche sont en revanche revues à la hausse pour le maquereau, tandis que le dossier des sardines a été laissé en suspens.",
+   "pourquoi": "Cette décision répond aux impératifs scientifiques de préservation de la biodiversité mais pèsera lourdement sur les recettes de la pêche côtière artisanale française. Moins de captures autorisées signifie également une disponibilité plus restreinte et des cours plus fermes sur les étals des poissonneries.",
+   "a_retenir": [
+    "Accord des ministres de l'UE conclu le 16 décembre pour la saison 2027",
+    "Baisse des autorisations de pêche pour la sole dans le golfe de Gascogne",
+    "Hausse des volumes admissibles pour le maquereau"
+   ],
+   "notion": {
+    "terme": "Total admissible de captures (TAC)",
+    "definition": "Plafond réglementaire annuel de prises fixé par l'Union européenne pour une espèce de poisson donnée afin d'empêcher la surexploitation des stocks."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "L’UE conclut un accord sur les quotas de pêche en 2027, avec une baisse pour la sole",
+     "url": "https://www.lemonde.fr/planete/article/2026/12/16/l-union-europeenne-conclut-un-accord-sur-les-quotas-de-peche-en-2027-avec-une-baisse-pour-la-sole_6822176_3244.html",
+     "langue": "fr",
+     "publie": "2026-12-16T09:46:07Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "Sole en baisse, maquereau en hausse… Que comprend l’accord sur les quotas de pêche trouvé par les pays de l’UE pour la saison 2027 ?",
+     "url": "https://www.liberation.fr/environnement/biodiversite/sole-en-baisse-maquereau-en-hausse-que-comprend-laccord-sur-les-quotas-de-peche-trouve-par-les-pays-de-lue-pour-la-saison-2027-20261216_AH7YLFEYRRERNASVGQIAOUNFFQ/",
+     "langue": "fr",
+     "publie": "2026-12-16T19:17:23Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Pourquoi a-t-il fallu instaurer des quotas de pêche?",
+     "url": "https://www.rfi.fr/fr/podcasts/questions-d-environnement/20261216-pourquoi-a-t-il-fallu-instaurer-des-quotas-de-p%C3%AAche",
+     "langue": "fr",
+     "publie": "2026-12-16T05:56:48Z"
+    }
+   ]
+  },
+  {
+   "rang": 6,
+   "categorie": "International",
+   "theme": "Céréales & oléagineux",
+   "titre": "Céréales : le blé Euronext glisse sous 235 €/t face à l'Argentine",
+   "resume": "Les cours du blé tendre sur le marché à terme Euronext sont passés sous le seuil des 235 €/t le 15 décembre sous l'effet d'une rude concurrence mondiale. Le dernier appel d'offres de l'Algérie a été massivement remporté par l'Argentine grâce à des prix très agressifs, écartant une nouvelle fois les grains européens. Portée par de bons rendements révisés en hausse par les bourses locales de Rosario et Buenos Aires, l'offre argentine bénéficie de la désorganisation du trafic maritime en mer Noire pour conquérir des parts de marché.",
+   "pourquoi": "Cette offensive commerciale sud-américaine accentue le retard d'exportation de la France vers ses clients traditionnels du pourtour méditerranéen. La pression sur les cours à terme se traduit immédiatement par une baisse des prix payés aux agriculteurs sur le marché physique européen.",
+   "a_retenir": [
+    "Cours du blé sur Euronext en baisse sous 235 €/t",
+    "Appel d'offres algérien remporté par l'Argentine",
+    "Exportations argentines stimulées par les blocages en mer Noire"
+   ],
+   "notion": {
+    "terme": "Appel d'offres céréalier",
+    "definition": "Procédure d'achat centralisée par laquelle un pays importateur met en concurrence les négociants internationaux pour obtenir le meilleur prix sur de gros volumes."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Le blé Euronext recule sous les 235 €/t",
+     "url": "https://www.terre-net.fr/prix-des-cereales/article/907449/le-ble-euronext-recule-sous-les-235-t",
+     "langue": "fr",
+     "publie": "2026-12-15T13:00:00Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Le blé Euronext cède encore du terrain",
+     "url": "https://www.terre-net.fr/prix-des-cereales/article/907515/le-ble-euronext-cede-encore-du-terrain",
+     "langue": "fr",
+     "publie": "2026-12-16T13:00:00Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Le blé argentin s’impose déjà à l’international",
+     "url": "https://www.terre-net.fr/partenaire-lemarketlive/article/907451/le-ble-argentin-s-impose-deja-a-l-international",
+     "langue": "fr",
+     "publie": "2026-12-15T15:00:00Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "Les prix du blé, de l’orge et du maïs en baisse ces derniers jours",
+     "url": "https://www.reussir.fr/articles/les-prix-du-ble-de-lorge-et-du-mais-en-baisse-ces-derniers-jours",
+     "langue": "fr",
+     "publie": "2026-12-15T13:04:29Z"
+    },
+    {
+     "media": "Grain Central",
+     "titre": "Argentina’s wheat export finds strong demand",
+     "url": "https://www.graincentral.com/markets/argentinas-wheat-export-finds-strong-demand/",
+     "langue": "en",
+     "publie": "2026-12-15T04:16:43Z"
+    }
+   ]
+  },
+  {
+   "rang": 7,
+   "categorie": "France",
+   "theme": "Vins & spiritueux",
+   "titre": "Vins de Bordeaux : Valérie Murat condamnée en appel à 125 000 euros",
+   "resume": "La cour d'appel de Bordeaux a confirmé le 15 décembre la condamnation de la militante Valérie Murat et de l'association Alerte aux toxiques à 125 000 euros de dommages et intérêts. La justice a estimé que l'étude publiée en 2020 pointant la présence de résidus de pesticides dans des vins certifiés HVE relevait d'un dénigrement collectif fautif. Vingt-six syndicats et interprofessions de la filière viticole bordelaise s'étaient constitués parties civiles, tandis que la porte-parole dénonce une procédure bâillon et prépare un pourvoi en cassation.",
+   "pourquoi": "Ce jugement apporte un réconfort juridique aux producteurs soucieux de protéger la valeur commerciale de leurs appellations en pleine crise de surproduction. Il met en lumière le tiraillement juridique grandissant entre liberté d'alerte environnementale et préjudice économique pour les filières agricoles.",
+   "a_retenir": [
+    "Condamnation en appel confirmée le 15 décembre à Bordeaux",
+    "125 000 euros d'amende pour dénigrement envers la filière viticole",
+    "Plainte collective initiale portée par 26 organismes professionnels"
+   ],
+   "notion": {
+    "terme": "Haute Valeur Environnementale (HVE)",
+    "definition": "Label officiel français attribué aux exploitations agricoles respectant des exigences environnementales en matière de biodiversité, phytosanitaires et gestion de l'eau."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "Vitisphere",
+     "titre": "Valérie Murat recondamnée à 125 000 € pour dénigrement des vins de Bordeaux : \"ce n’est pas une victoire, c’est une histoire qui date, mais le mal a été fait\"",
+     "url": "https://www.vitisphere.com/actualite-107928-la-justice-tranche-lappel-de-la-militante-antiphyto-valerie-murat-condamnee-pour-denigrement-des-vins-de-bordeaux-il-y-a-5-ans.html",
+     "langue": "fr",
+     "publie": "2026-12-15T11:57:00Z"
+    },
+    {
+     "media": "La Dépêche",
+     "titre": "\"Une communication alarmiste\" : Elle dénonçait la présence de pesticides dans les vins de Bordeaux, Valérie Murat est condamnée en appel à 125 000 euros d'amende",
+     "url": "https://www.ladepeche.fr/2026/12/16/une-communication-alarmiste-elle-denoncait-la-presence-de-pesticides-dans-les-vins-de-bordeaux-valerie-murat-est-condamnee-en-appel-a-125-000-euros-13706028.php",
+     "langue": "fr",
+     "publie": "2026-12-16T11:11:02Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "« Une procédure bâillon » : Valérie Murat condamnée en appel à une amende de 125 000 euros pour avoir alerté sur les pesticides dans les vins de Bordeaux",
+     "url": "https://www.lemonde.fr/planete/article/2026/12/16/une-procedure-baillon-valerie-murat-condamnee-en-appel-a-une-amende-de-125-000-euros-pour-avoir-alerte-sur-les-pesticides-dans-les-vins-de-bordeaux_6822248_3244.html",
+     "langue": "fr",
+     "publie": "2026-12-16T17:19:26Z"
+    },
+    {
+     "media": "Vitisphere",
+     "titre": "Valérie Murat met au défi \"les lobbies de la bourgeoisie et de la viticulture luxueuse du Bordelais\" de se convertir à la bio",
+     "url": "https://www.vitisphere.com/actualite-107940-valerie-murat-met-au-defi-les-lobbies-de-la-bourgeoisie-et-de-la-viticulture-luxueuse-du-bordelais-.html",
+     "langue": "fr",
+     "publie": "2026-12-16T08:15:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 8,
+   "categorie": "France",
+   "theme": "Intrants & énergie",
+   "titre": "Eau potable : Générations Futures accuse l'État d'invisibiliser les pesticides",
+   "resume": "Dans un rapport publié le 15 décembre, l'ONG Générations Futures affirme que les autorités françaises dissimulent une fraction importante de la pollution de l'eau du robinet due aux produits phytosanitaires. Selon des données analysées avec Le Monde, près de 40 % de la population a été alimentée en 2025 par une eau qui dépasserait les normes si certains métabolites de pesticides n'étaient pas exclus des contrôles réglementaires. L'association exige une stricte transparence et la fin des dérogations sanitaires sur les captages.",
+   "pourquoi": "Cette alerte relance le débat sur le coût de dépollution de l'eau facturé aux usagers et sur la responsabilité des pratiques agricoles intensives. Elle pourrait conduire à de nouvelles interdictions ou à des restrictions d'usage d'herbicides dans les zones de captage d'eau potable.",
+   "a_retenir": [
+    "Rapport de Générations Futures publié le 15 décembre",
+    "Près de 40 % des Français potentiellement concernés par une eau non conforme en 2025",
+    "Critique des seuils dérogatoires appliqués aux métabolites de pesticides"
+   ],
+   "notion": {
+    "terme": "Métabolite de pesticide",
+    "definition": "Molécule issue de la dégradation chimique ou microbiologique d'une substance active de pesticide dans l'environnement, notamment dans l'eau et les sols."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Les autorités « masquent » une part de la pollution de l'eau, estime une ONG",
+     "url": "https://www.terre-net.fr/environnement/article/907416/les-autorites-masquent-une-part-de-la-pollution-de-l-eau-estime-une-ong",
+     "langue": "fr",
+     "publie": "2026-12-15T08:56:00Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "L’ONG Générations Futures accuse les pouvoirs publics d’«invisibiliser» une partie de la pollution aux pesticides",
+     "url": "https://www.liberation.fr/environnement/long-generations-futures-accuse-les-pouvoirs-publics-dinvisibiliser-une-partie-de-la-pollution-aux-pesticides-20261215_CXSQR2INTFB2RGLAJN7B2IHNVM/",
+     "langue": "fr",
+     "publie": "2026-12-15T14:43:18Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Pesticides : comment les pouvoirs publics normalisent peu à peu la pollution de l’eau potable",
+     "url": "https://www.lemonde.fr/planete/article/2026/12/15/pesticides-comment-les-pouvoirs-publics-normalisent-peu-a-peu-la-pollution-de-l-eau-potable_6821780_3244.html",
+     "langue": "fr",
+     "publie": "2026-12-15T05:00:30Z"
+    }
+   ]
+  },
+  {
+   "rang": 9,
+   "categorie": "International",
+   "theme": "Lait",
+   "titre": "Irlande : les coopératives laitières Lakeland Dairies et Tirlán négocient leur fusion",
+   "resume": "Les géants coopératifs irlandais Lakeland Dairies et Tirlán ont annoncé conjointement le 15 décembre l'ouverture de discussions officielles en vue d'une fusion. Ce rapprochement donnerait naissance à une entité industrielle colossale dominant la collecte et la transformation laitière en République d'Irlande et en Irlande du Nord. Les organisations syndicales irlandaises ont réagi en insistant pour que cette union renforce véritablement le prix du lait payé aux éleveurs sociétaires.",
+   "pourquoi": "Face à la volatilité des cours mondiaux du beurre et de la poudre et aux lourds investissements de décarbonation, cette consolidation vise des économies d'échelle massives. Elle illustre la course à la taille critique des transformateurs européens pour rivaliser sur les marchés d'exportation.",
+   "a_retenir": [
+    "Discussions de fusion annoncées le 15 décembre par Lakeland et Tirlán",
+    "Création potentielle du premier acteur laitier transfrontalier irlandais",
+    "Vigilance des syndicats agricoles sur le maintien du prix payé aux producteurs"
+   ],
+   "notion": {
+    "terme": "Collecte laitière",
+    "definition": "Opération logistique assurée par une laiterie ou coopérative consistant à ramasser le lait cru produit dans les fermes pour le transporter vers les usines de transformation."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "Agriland",
+     "titre": "Lakeland Dairies and Tirlán enter discussions on potential merger",
+     "url": "https://www.agriland.ie/farming-news/lakeland-dairies-and-tirlan-enter-discussions-on-potential-merger/",
+     "langue": "en",
+     "publie": "2026-12-15T10:58:59Z"
+    },
+    {
+     "media": "Just Food",
+     "titre": "Ireland dairy co-ops Lakeland Dairies, Tirlán enter merger talks",
+     "url": "https://www.just-food.com/news/ireland-dairy-co-ops-lakeland-dairies-tirlan-enter-merger-talks/",
+     "langue": "en",
+     "publie": "2026-12-15T14:09:12Z"
+    },
+    {
+     "media": "Agriland",
+     "titre": "Farm groups react to potential Lakeland and Tirlán merger",
+     "url": "https://www.agriland.ie/farming-news/farm-groups-react-to-potential-lakeland-and-tirlan-merger/",
+     "langue": "en",
+     "publie": "2026-12-15T15:00:17Z"
+    }
+   ]
+  },
+  {
+   "rang": 10,
+   "categorie": "International",
+   "theme": "Politique agricole",
+   "titre": "Émissions industrielles : le Parlement européen vote un allègement pour l'élevage",
+   "resume": "Le Parlement européen a voté le 15 décembre sa position sur la révision de la directive relative aux émissions industrielles (IED). Les députés ont approuvé un allègement du dispositif pour le secteur agricole, en réduisant la portée des contraintes et des obligations de permis d'émissions prévues pour les grands élevages. Ce vote a été chaleureusement accueilli par les syndicats agricoles européens, qui dénonçaient une surcharge bureaucratique excessive.",
+   "pourquoi": "Ce recul réglementaire épargne aux filières porcine et avicole de lourdes charges administratives et des coûts d'adaptation technique immédiats. Les ONG de protection de l'environnement déplorent en revanche une décision qui freine la lutte contre les pollutions à l'ammoniac et les émissions de gaz à effet de serre.",
+   "a_retenir": [
+    "Position adoptée par le Parlement européen le 15 décembre",
+    "Réduction de la portée de la directive IED pour les élevages intensifs",
+    "Soulagement des fédérations d'éleveurs porcins et avicoles"
+   ],
+   "notion": {
+    "terme": "Directive sur les émissions industrielles (IED)",
+    "definition": "Réglementation de l'Union européenne qui impose aux grandes installations industrielles et aux élevages intensifs de respecter des normes strictes de prévention des pollutions."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "Réussir",
+     "titre": "Elevage et émissions industrielles : le Parlement européen allège la directive IED",
+     "url": "https://www.reussir.fr/articles/elevage-et-emissions-industrielles-le-parlement-europeen-en-faveur-de-nouveaux-allegements",
+     "langue": "fr",
+     "publie": "2026-12-16T10:56:08Z"
+    },
+    {
+     "media": "Agriland",
+     "titre": "MEPs welcome vote to reduce scope of emissions permit rules",
+     "url": "https://www.agriland.ie/farming-news/meps-welcome-vote-to-reduce-scope-of-emissions-permit-rules/",
+     "langue": "en",
+     "publie": "2026-12-16T12:15:00Z"
+    }
+   ]
+  }
+ ]
+}
