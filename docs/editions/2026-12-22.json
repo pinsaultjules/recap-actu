@@ -1,0 +1,568 @@
+{
+ "version": 1,
+ "rubrique": "actu",
+ "date": "2026-12-22",
+ "titre": "Édition du mardi 22 décembre 2026",
+ "jour": "mardi",
+ "speciale": false,
+ "periode": {
+  "debut": "2026-12-17T04:00:00Z",
+  "fin": "2026-12-22T05:08:28Z",
+  "texte": "du jeudi 17 décembre à 5 h au mardi 22 décembre à 6 h"
+ },
+ "generee_le": "2026-12-22T05:08:28Z",
+ "mode": "ia",
+ "modele": "gemini-3.8-flash",
+ "accroche": "La fin de l'année 2026 est marquée par l'adoption définitive du budget en France au terme d'une longue crise parlementaire, tandis que le Congrès américain inflige un revers historique à Donald Trump et que les tensions politiques secouent Israël et les Philippines.",
+ "avertissement": null,
+ "stats": {
+  "articles": 4596,
+  "medias": 16,
+  "envoyes_ia": 600
+ },
+ "infos": [
+  {
+   "rang": 1,
+   "categorie": "France",
+   "theme": "Économie",
+   "titre": "Adoption définitive des budgets 2027 de l'État et de la Sécurité sociale",
+   "resume": "Les budgets de l'État et de la Sécurité sociale pour 2027 ont été définitivement adoptés vendredi 18 décembre par l'Assemblée nationale. Le Premier ministre Sébastien Lecornu a surmonté les quatre dernières motions de censure déposées par la gauche grâce au choix du Rassemblement national de ne pas les voter. Cette issue clôt un feuilleton législatif de près de trois mois marqué par sept recours à l'article 49.3.",
+   "pourquoi": "L'exécutif évite ainsi une paralysie financière de l'État avant la fin de l'année, mais le gouvernement reste politiquement dépendant du vote ou de l'abstention du RN.",
+   "a_retenir": [
+    "Adoption définitive le 18 décembre 2026",
+    "Sept recours à l'article 49.3",
+    "Rejet des motions de censure faute des voix du RN"
+   ],
+   "notion": {
+    "terme": "Motion de censure",
+    "definition": "Procédure parlementaire par laquelle les députés peuvent sanctionner la politique du gouvernement et contraindre le Premier ministre à démissionner si elle réunit la majorité absolue des membres de l'Assemblée nationale."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "France: le budget 2027 définitivement adopté au terme d'un long marathon",
+     "url": "https://www.rfi.fr/fr/france/20261218-france-le-budget-2027-d%C3%A9finitivement-adopt%C3%A9-au-terme-d-un-long-marathon",
+     "langue": "fr",
+     "publie": "2026-12-18T20:32:59Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Les budgets de l'État et de la Sécurité sociale adoptés grâce à la non-censure du RN et sept 49.3",
+     "url": "https://www.france24.com/fr/france/20261217-s%C3%A9bastien-lecornu-parvient-%C3%A0-clore-la-s%C3%A9quence-budg%C3%A9taire-gr%C3%A2ce-%C3%A0-la-non-censure-du-rn-et-sept-49-3",
+     "langue": "fr",
+     "publie": "2026-12-17T23:27:46Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Le budget de l'Etat pour 2027 est définitivement adopté, après un marathon de près de trois mois au Parlement",
+     "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-en-meeting-en-guadeloupe-jean-luc-melenchon-s-inquiete-de-la-bonne-tenue-de-l-election-menacee-selon-lui-de-chaos_8334453.html",
+     "langue": "fr",
+     "publie": "2026-12-18T07:20:21Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Après deux mois de blocage parlementaire, les budgets de l’État et de la Sécu définitivement adoptés",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/apres-deux-mois-de-blocage-parlementaire-les-budgets-de-l-etat-et-de-la-secu-definitivement-adoptes-20261218",
+     "langue": "fr",
+     "publie": "2026-12-18T20:20:33Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Le budget 2027 adopté, Sébastien Lecornu salue un budget «solide, sérieux et sincère»",
+     "url": "https://www.lefigaro.fr/conjoncture/en-direct-budget-2027-sebastien-lecornu-article-49-3-impots-mesures-retraites-contrats-indemnites-rupture-20261218",
+     "langue": "fr",
+     "publie": "2026-12-18T09:09:02Z"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "categorie": "International",
+   "theme": "Politique",
+   "titre": "Affaire Epstein : le Congrès américain annule le veto de Donald Trump",
+   "resume": "Jeudi 17 décembre, le Congrès américain a massivement voté pour contourner le veto opposé par Donald Trump à une loi imposant la divulgation de dossiers secrets sur l'affaire Jeffrey Epstein. La Chambre des représentants puis le Sénat se sont prononcés à de très larges majorités bipartites contre la décision présidentielle. Donald Trump avait bloqué le texte à la dernière minute en affirmant qu'il portait atteinte aux victimes et violait la Constitution.",
+   "pourquoi": "Cet échec cuisant, orchestré avec le ralliement d'une grande majorité de son propre camp républicain, constitue un camouflet exceptionnel qui démontre les limites de l'autorité de Donald Trump sur le Capitole.",
+   "a_retenir": [
+    "Veto présidentiel annulé par un vote bipartisan",
+    "415 voix contre 5 à la Chambre des représentants",
+    "Promulgation forcée de la loi sur la transparence"
+   ],
+   "notion": {
+    "terme": "Veto présidentiel (override)",
+    "definition": "Aux États-Unis, prérogative constitutionnelle accordée au président de bloquer une loi votée par le Parlement, que le Congrès peut néanmoins outrepasser grâce à une majorité des deux tiers dans chacune des deux chambres."
+   },
+   "nb_medias": 14,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Affaire Epstein: le Congrès contourne officiellement le veto de Trump et lui inflige un revers humiliant",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-affaire-epstein-le-congr%C3%A8s-contourne-officiellement-le-veto-de-trump-apr%C3%A8s-un-vote-au-s%C3%A9nat",
+     "langue": "fr",
+     "publie": "2026-12-17T19:21:04Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Affaire Epstein : Donald Trump subit un revers cinglant face au Congrès",
+     "url": "https://www.lefigaro.fr/international/affaire-epstein-donald-trump-subit-un-revers-cinglant-face-au-congres-20261217",
+     "langue": "fr",
+     "publie": "2026-12-17T19:14:22Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Affaire Epstein : le Congrès américain contourne à la quasi-unanimité le veto de Donald Trump, qui s'opposait à une loi visant plus de transparence",
+     "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/le-congres-americain-contourne-a-la-quasi-unanimite-le-veto-de-donald-trump-qui-s-opposait-a-une-loi-visant-plus-de-transparence-dans-l-affaire-epstein_8334078.html",
+     "langue": "fr",
+     "publie": "2026-12-17T20:50:53Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Affaire Epstein : le Congrès américain vote à la quasi-unanimité pour annuler le veto de Donald Trump sur une loi exigeant plus de transparence",
+     "url": "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-une-large-majorite-de-deputes-republicains-et-democrates-votent-pour-contourner-le-veto-de-donald-trump-a-une-loi-sur-la-transparence_6822583_3210.html",
+     "langue": "fr",
+     "publie": "2026-12-17T16:27:27Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "US Congress overrides Trump's veto of Epstein files bill",
+     "url": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955",
+     "langue": "en",
+     "publie": "2026-12-17T19:15:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "categorie": "International",
+   "theme": "Politique",
+   "titre": "Philippines : la vice-présidente Sara Duterte destituée et rendue inéligible",
+   "resume": "Le Sénat des Philippines a voté jeudi 17 décembre la destitution et l'inéligibilité définitive de la vice-présidente Sara Duterte au terme d'un procès politique. Les sénateurs l'ont reconnue coupable d'enrichissement inexpliqué portant sur des fonds non justifiés évalués à près de 12 millions d'euros. Sara Duterte a déclaré accepter sa révocation tout en dénonçant un procès à motivation politique.",
+   "pourquoi": "Cette décision exclut la fille de l'ancien président Rodrigo Duterte de la course présidentielle de 2028 dont elle était la favorite, consacrant la rupture entre les grandes dynasties politiques de l'archipel.",
+   "a_retenir": [
+    "Destitution et inéligibilité à vie votées le 17 décembre",
+    "Accusation d'enrichissement inexpliqué de 12 millions d'euros",
+    "Élection présidentielle de 2028 totalement rebattue"
+   ],
+   "notion": {
+    "terme": "Impeachment",
+    "definition": "Procédure d'accusation et de jugement politique par laquelle un Parlement peut démettre un dirigeant exécutif ou un magistrat reconnu coupable de manquements graves à ses fonctions."
+   },
+   "nb_medias": 14,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Philippines: le Sénat vote la destitution et l'inéligibilité de la vice-présidente Sara Duterte",
+     "url": "https://www.rfi.fr/fr/asie-pacifique/20261217-philippines-le-s%C3%A9nat-vote-la-destitution-et-l-in%C3%A9ligibilit%C3%A9-de-la-vice-pr%C3%A9sidente-sara-duterte",
+     "langue": "fr",
+     "publie": "2026-12-17T10:36:28Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Philippine Senate ousts VP Sara Duterte from office",
+     "url": "https://www.dw.com/en/philippine-senate-ousts-vp-sara-duterte-from-office/a-80247305",
+     "langue": "en",
+     "publie": "2026-12-17T09:14:00Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "La vice-présidente des Philippines, Sara Duterte, destituée par le Sénat pour \"enrichissement inexpliqué\"",
+     "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/la-vice-presidente-des-philippines-sara-duterte-destituee-par-le-senat-pour-enrichissement-inexplique_8332911.html",
+     "langue": "fr",
+     "publie": "2026-12-17T10:36:24Z"
+    },
+    {
+     "media": "BBC News",
+     "titre": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+     "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
+     "langue": "en",
+     "publie": "2026-12-17T11:20:14Z"
+    },
+    {
+     "media": "The New York Times",
+     "titre": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+     "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+     "langue": "en",
+     "publie": "2026-12-17T07:08:24Z"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "categorie": "International",
+   "theme": "Politique",
+   "titre": "Israël : violentes émeutes pro-Netanyahu contre le gouvernement Eisenkot",
+   "resume": "Des milliers de partisans de l'ancien dirigeant Benyamin Netanyahu ont manifesté à Tel-Aviv samedi 19 décembre pour contester le nouveau gouvernement dirigé par Gadi Eisenkot. Le rassemblement a dégénéré en affrontements avec les forces de l'ordre, faisant des dizaines de policiers blessés et débouchant sur de multiples arrestations. Les contestataires dénoncent la composition de la coalition gouvernementale, qui s'appuie notamment sur des parlementaires arabes.",
+   "pourquoi": "La mobilisation de rue attisée par l'opposition de droite met sous haute pression le gouvernement nouvellement investi et aggrave les fractures communautaires au sein de la société israélienne.",
+   "a_retenir": [
+    "Jusqu'à 43 policiers blessés lors des heurts à Tel-Aviv",
+    "Gadi Eisenkot refuse de céder aux violences de rue",
+    "Opposition virulente menée par Benyamin Netanyahu"
+   ],
+   "notion": {
+    "terme": "Gouvernement de coalition",
+    "definition": "Forme d'exécutif réunissant plusieurs partis politiques différents afin de constituer une majorité parlementaire stable lorsque aucune formation n'a obtenu la majorité absolue des sièges."
+   },
+   "nb_medias": 15,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Israël: violents heurts à Tel-Aviv lors d'une manifestation pro-Netanyahu contre le gouvernement Eisenkot",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-violents-heurts-%C3%A0-tel-aviv-lors-d-une-manifestation-pro-netanyahu-contre-le-gouvernement-eisenkot",
+     "langue": "fr",
+     "publie": "2026-12-20T00:03:42Z"
+    },
+    {
+     "media": "BBC News",
+     "titre": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+     "langue": "en",
+     "publie": "2026-12-20T00:05:23Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Israël: après les manifestations pro-Netanyahu, Gadi Eisenkot appelle l'opposition à la responsabilité",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-apr%C3%A8s-les-manifestations-pro-netanyahu-gadi-eisenkot-appelle-l-opposition-%C3%A0-la-responsabilit%C3%A9",
+     "langue": "fr",
+     "publie": "2026-12-20T16:19:04Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Israël : violents heurts entre manifestants et policiers à Tel-Aviv lors d’une mobilisation lancée par Benyamin Nétanyahou contre le gouvernement Eisenkot",
+     "url": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
+     "langue": "fr",
+     "publie": "2026-12-19T20:05:41Z"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "À Tel-Aviv, une manifestation des partisans de Nétanyahou tourne à l’émeute",
+     "url": "https://www.courrierinternational.com/article/israel-a-tel-aviv-une-manifestation-des-partisans-de-netanyahou-tourne-a-l-emeute_296706",
+     "langue": "fr",
+     "publie": "2026-12-20T11:53:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 5,
+   "categorie": "France",
+   "theme": "Conflits & diplomatie",
+   "titre": "Jean-Noël Barrot effectue une entrée symbolique dans la bande de Gaza",
+   "resume": "En visite diplomatique en Israël, le ministre français des Affaires étrangères Jean-Noël Barrot est brièvement entré dans la bande de Gaza lundi 21 décembre. Cette visite constitue une première pour un chef de la diplomatie occidentale depuis le début des hostilités en 2023. Sur place pour superviser l'acheminement d'une aide humanitaire, le ministre a réitéré ses condamnations des bombardements sur les civils et appelé au retrait de l'armée israélienne du Liban.",
+   "pourquoi": "Ce geste hautement symbolique illustre les efforts de Paris pour renouer le dialogue avec les nouvelles autorités israéliennes et faire pression en faveur d'un allègement du blocus humanitaire.",
+   "a_retenir": [
+    "Première visite d'un ministre des Affaires étrangères à Gaza",
+    "Entrée symbolique le 21 décembre pour l'aide humanitaire",
+    "Rencontre bilatérale avec son homologue Yaïr Lapid"
+   ],
+   "notion": {
+    "terme": "Aide humanitaire",
+    "definition": "Assistance matérielle, médicale et alimentaire apportée d'urgence aux populations civiles touchées par des catastrophes naturelles, des famines ou des conflits armés."
+   },
+   "nb_medias": 8,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Gaza: Jean-Noël Barrot dit être entré «symboliquement» dans l'enclave, une première depuis le début de la guerre",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20261221-territoires-palestiniens-jean-no%C3%ABl-barrot-entre-bri%C3%A8vement-%C3%A0-gaza-une-premi%C3%A8re-depuis-le-d%C3%A9but-de-la-guerre",
+     "langue": "fr",
+     "publie": "2026-12-21T08:59:19Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
+     "url": "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-est-brievement-entre-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_8338296.html",
+     "langue": "fr",
+     "publie": "2026-12-21T08:19:48Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Jean-Noël Barrot entre « symboliquement » dans la bande de Gaza, une première pour un ministre des affaires étrangères depuis le début de la guerre",
+     "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/21/gaza-jean-noel-barrot-entre-symboliquement-dans-l-enclave-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_6824054_6325529.html",
+     "langue": "fr",
+     "publie": "2026-12-21T08:55:46Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
+     "url": "https://www.lefigaro.fr/international/jean-noel-barrot-entre-brievement-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre-20261221",
+     "langue": "fr",
+     "publie": "2026-12-21T09:27:01Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Jean-Noël Barrot effectue une entrée courte mais symbolique dans la bande de Gaza",
+     "url": "https://www.lemonde.fr/international/article/2026/12/21/jean-noel-barrot-effectue-une-entree-courte-mais-symbolique-dans-la-bande-de-gaza_6824127_3210.html",
+     "langue": "fr",
+     "publie": "2026-12-21T18:50:03Z"
+    }
+   ]
+  },
+  {
+   "rang": 6,
+   "categorie": "France",
+   "theme": "Justice",
+   "titre": "Terrorisme : deux adolescents écroués pour un projet d'attentat visant LFI",
+   "resume": "Deux jeunes âgés de 17 et 18 ans ont été mis en examen et placés en détention provisoire pour « association de malfaiteurs terroriste criminelle », a confirmé dimanche 20 décembre le Parquet national antiterroriste. Interpellés fin novembre dans les Yvelines et les Bouches-du-Rhône, ils sont soupçonnés de planifier des attaques contre plusieurs cibles politiques, notamment le siège de La France insoumise, ainsi que des médias. Selon le ministre de l'Intérieur Laurent Nuñez, des liens avec l'idéologie d'ultradroite et du néonazisme ont été identifiés chez l'un d'eux.",
+   "pourquoi": "L'affaire souligne les risques croissants de radicalisation violente parmi de très jeunes profils sur Internet et suscite de vives critiques de LFI, qui dénonce un retard de communication des autorités.",
+   "a_retenir": [
+    "Deux suspects de 17 et 18 ans écroués",
+    "Cibles prévues : siège de LFI, rédactions et lieux de culte",
+    "Mise en cause de la mouvance de l'ultradroite"
+   ],
+   "notion": {
+    "terme": "Association de malfaiteurs terroriste",
+    "definition": "Infraction du Code pénal français réprimant tout regroupement ou entente préalable visant à préparer des actes de terrorisme, avant même leur passage à l'acte."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Deux adolescents écroués pour avoir élaboré un projet d’attaque terroriste visant notamment le siège de La France insoumise",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/20/deux-adolescents-ecroues-pour-avoir-elabore-un-projet-d-attaque-terroriste-visant-notamment-le-siege-de-la-france-insoumise_6823737_3224.html",
+     "langue": "fr",
+     "publie": "2026-12-20T11:27:20Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Deux jeunes, dont un mineur, mis en examen pour un projet d'attentat visant \"des personnalités de LFI et de tout autre bord politique\", annonce Laurent Nuñez",
+     "url": "https://www.franceinfo.fr/faits-divers/terrorisme/deux-jeunes-hommes-mis-en-examen-pour-un-projet-d-attentat-dejoue-visant-des-personnalites-de-lfi-et-de-tout-autre-bord-politique-annonce-laurent-nunez-dans-franc-jeu_8337534.html",
+     "langue": "fr",
+     "publie": "2026-12-20T12:59:16Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Ce que l’on sait des deux adolescents mis en examen pour un projet «terroriste» ciblant des politiques, des médias et le siège de LFI",
+     "url": "https://www.lefigaro.fr/actualite-france/deux-jeunes-hommes-de-17-et-18-ans-mis-en-examen-pour-un-projet-terroriste-ciblant-des-personnalites-politiques-des-medias-siege-lfi-20261220",
+     "langue": "fr",
+     "publie": "2026-12-20T13:23:43Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Laurent Nuñez confirme un projet d’attentat déjoué visant des politiques et des médias",
+     "url": "https://www.france24.com/fr/france/20261220-france-laurent-nu%C3%B1ez-confirme-un-projet-d-attentat-d%C3%A9jou%C3%A9-visant-des-politiques-et-des-m%C3%A9dias",
+     "langue": "fr",
+     "publie": "2026-12-20T13:27:12Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: deux jeunes mis en examen pour un projet «terroriste» visant notamment le siège de LFI",
+     "url": "https://www.rfi.fr/fr/france/20261220-france-deux-jeunes-mis-en-examen-pour-un-projet-terroriste-visant-notamment-le-si%C3%A8ge-de-lfi",
+     "langue": "fr",
+     "publie": "2026-12-20T15:39:07Z"
+    }
+   ]
+  },
+  {
+   "rang": 7,
+   "categorie": "International",
+   "theme": "Justice",
+   "titre": "États-Unis : Luigi Mangione condamné à 35 ans de prison",
+   "resume": "Vendredi 18 décembre, un tribunal fédéral de Manhattan a condamné Luigi Mangione à un peu plus de 35 ans de prison pour avoir assassiné en pleine rue le patron d'UnitedHealthcare, Brian Thompson, fin 2024. Le jeune homme de 28 ans avait plaidé coupable d'un chef fédéral de traque criminelle ayant entraîné la mort, bien que les procureurs aient requis la réclusion à perpétuité. Luigi Mangione doit encore être jugé par la justice de l'État de New York lors d'un second procès prévu en février.",
+   "pourquoi": "Ce meurtre ciblé a suscité une vive controverse politique aux États-Unis, révélant la rancœur et l'exaspération profonde de nombreux citoyens envers les dérives du système d'assurance maladie privé.",
+   "a_retenir": [
+    "Condamnation à 35 ans et 5 mois de détention fédérale",
+    "Meurtre du dirigeant d'UnitedHealthcare Brian Thompson à New York",
+    "Procès d'État pour meurtre prévu en février"
+   ],
+   "notion": {
+    "terme": "Plaidoyer de culpabilité",
+    "definition": "Dispositif juridique américain par lequel un prévenu reconnaît formellement sa responsabilité criminelle afin d'éviter un procès avec jury et d'obtenir une réduction de peine négociée."
+   },
+   "nb_medias": 13,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "États-Unis: Luigi Mangione condamné à 35 ans de prison pour le meurtre du patron d'UnitedHealthcare",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-luigi-mangione-condamn%C3%A9-%C3%A0-35-ans-de-prison-pour-le-meurtre-du-patron-d-unitedhealthcare",
+     "langue": "fr",
+     "publie": "2026-12-19T06:29:03Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Luigi Mangione sentenced to 35 years for health care CEO's killing",
+     "url": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-for-health-care-ceo-s-killing/a-80263160",
+     "langue": "en",
+     "publie": "2026-12-18T21:30:00Z"
+    },
+    {
+     "media": "The New York Times",
+     "titre": "Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO",
+     "url": "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html",
+     "langue": "en",
+     "publie": "2026-12-19T01:00:25Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Luigi Mangione condamné à 35 ans de prison pour le meurtre d'un patron d'assurance santé américain en pleine rue à New York en 2024",
+     "url": "https://www.franceinfo.fr/faits-divers/justice-proces/luigi-mangione-condamne-a-35-ans-de-prison-pour-le-meurtre-d-un-patron-d-assurance-sante-americain-en-pleine-rue-a-new-york-en-2024_8335845.html",
+     "langue": "fr",
+     "publie": "2026-12-18T21:51:19Z"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
+     "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+     "langue": "en",
+     "publie": "2026-12-18T08:00:03Z"
+    }
+   ]
+  },
+  {
+   "rang": 8,
+   "categorie": "International",
+   "theme": "Europe",
+   "titre": "TikTok sanctionné par l'Union européenne d'une amende de 1,9 milliard d'euros",
+   "resume": "La Commission européenne a infligé jeudi 17 décembre une amende record de 1,91 milliard d'euros au réseau social TikTok en raison de son fonctionnement jugé addictif. Les autorités reprochent à la plateforme d'utiliser des algorithmes et des mécanismes de recommandation qui incitent à une consommation compulsive et dérèglent le sommeil des mineurs. Bruxelles exige que l'application modifie en profondeur ces fonctionnalités sur le territoire communautaire.",
+   "pourquoi": "Cette décision sans précédent illustre la fermeté de l'Union européenne face aux géants de la tech pour imposer la protection de la santé mentale et le bien-être des jeunes utilisateurs.",
+   "a_retenir": [
+    "Sanction record de 1,91 milliard d'euros imposée par Bruxelles",
+    "Mise en cause de la conception addictive et des algorithmes",
+    "Obligation d'adapter les fonctions perturbant le sommeil des enfants"
+   ],
+   "notion": {
+    "terme": "Conception persuasive",
+    "definition": "Ensemble de méthodes technologiques et ergonomiques conçues pour retenir l'attention de l'usager le plus longtemps possible au risque d'engendrer une dépendance psychologique."
+   },
+   "nb_medias": 11,
+   "sources": [
+    {
+     "media": "Deutsche Welle",
+     "titre": "EU hits TikTok with record fine over addictive design",
+     "url": "https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730",
+     "langue": "en",
+     "publie": "2026-12-17T13:38:00Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "TikTok : la Commission européenne inflige une amende record de 1,91 milliard d’euros pour sa « conception addictive »",
+     "url": "https://www.lemonde.fr/pixels/article/2026/12/17/la-commission-europeenne-inflige-a-tiktok-une-amende-record-de-1-91-milliard-d-euros_6822530_4408996.html",
+     "langue": "fr",
+     "publie": "2026-12-17T11:00:03Z"
+    },
+    {
+     "media": "The New York Times",
+     "titre": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’",
+     "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+     "langue": "en",
+     "publie": "2026-12-17T12:33:15Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "TikTok : l’UE inflige une amende d’1,9 milliard d’euros à la plateforme pour atteinte au bien-être des utilisateurs",
+     "url": "https://www.liberation.fr/economie/economie-numerique/tiktok-lue-inflige-une-amende-d19-milliard-deuros-a-la-plateforme-pour-atteinte-au-bien-etre-des-utilisateurs-20261217_C3MDQWU4JFHXDJRSIU7ZGFJN3Y/",
+     "langue": "fr",
+     "publie": "2026-12-17T11:20:20Z"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+     "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+     "langue": "en",
+     "publie": "2026-12-17T13:16:11Z"
+    }
+   ]
+  },
+  {
+   "rang": 9,
+   "categorie": "France",
+   "theme": "Société",
+   "titre": "Le Parlement supprime le « devoir conjugal » du Code civil français",
+   "resume": "Le Sénat a définitivement validé jeudi 17 décembre une proposition de loi inscrivant expressément dans le Code civil que le mariage n'oblige en aucun cas à avoir des relations sexuelles. Ce texte met fin à la notion juridique traditionnelle de « devoir conjugal », qui permettait parfois d'imputer le divorce aux torts exclusifs du conjoint refusant les rapports intimes. L'initiative parlementaire fait suite à une décision de la Cour européenne des droits de l'homme ayant condamné la France sur ce motif.",
+   "pourquoi": "Cette réforme aligne la législation sur la protection stricte de l'intégrité corporelle en consacrant le principe incontournable du consentement permanent entre époux.",
+   "a_retenir": [
+    "Abrogation définitive votée au Sénat le 17 décembre",
+    "Fin de la qualification de faute matrimoniale pour refus de rapports",
+    "Conformité avec les arrêts de la CEDH"
+   ],
+   "notion": {
+    "terme": "Consentement",
+    "definition": "Accord donné de manière libre, volontaire et éclairée par une personne, révocable à tout instant et indispensable à la légalité de tout acte intime."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "En France, le Parlement met fin au «devoir conjugal»",
+     "url": "https://www.rfi.fr/fr/france/20261217-en-france-le-parlement-met-fin-au-devoir-conjugal",
+     "langue": "fr",
+     "publie": "2026-12-17T17:11:36Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "\"C'est une victoire pour la société et pour la République\" : le \"devoir conjugal\" va disparaître du Code civil",
+     "url": "https://www.franceinfo.fr/societe/harcelement-sexuel/c-est-une-victoire-pour-la-societe-et-pour-la-republique-le-devoir-conjugal-va-disparaitre-du-code-civil_8332392.html",
+     "langue": "fr",
+     "publie": "2026-12-17T06:04:56Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "France drops 'conjugal duty' from civil code",
+     "url": "https://www.dw.com/en/france-drops-conjugal-duty-from-civil-code/a-80263733",
+     "langue": "en",
+     "publie": "2026-12-18T16:29:00Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Le Parlement met fin au « devoir conjugal » et inscrit dans le code civil que le mariage n’implique aucune obligation d’avoir des relations sexuelles",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/17/le-parlement-met-fin-au-devoir-conjugal-et-inscrit-dans-le-code-civil-que-le-mariage-n-implique-aucune-obligation-d-avoir-des-relations-sexuelles_6822565_823448.html",
+     "langue": "fr",
+     "publie": "2026-12-17T15:12:11Z"
+    }
+   ]
+  },
+  {
+   "rang": 10,
+   "categorie": "France",
+   "theme": "Justice",
+   "titre": "Assistants parlementaires du MoDem : François Bayrou à nouveau relaxé en appel",
+   "resume": "La cour d'appel de Paris a confirmé jeudi 17 décembre la relaxe générale de François Bayrou dans le dossier des assistants parlementaires des eurodéputés du MoDem. Les magistrats ont conclu à l'absence de preuves matérielles suffisantes pour établir une complicité de détournement de fonds publics européens. Le dirigeant centriste était poursuivi pour avoir supposément fait rémunérer des salariés de son parti par le Parlement européen entre 2005 et 2017.",
+   "pourquoi": "Ce dénouement judiciaire met un terme à une affaire de près de dix ans qui avait contraint François Bayrou à démissionner du ministère de la Justice en 2017.",
+   "a_retenir": [
+    "Confirmation de la relaxe en appel le 17 décembre",
+    "Motif retenu : absence de preuve suffisante de culpabilité",
+    "Fin de dix ans de procédure judiciaire pour le leader centriste"
+   ],
+   "notion": {
+    "terme": "Relaxe",
+    "definition": "Décision de justice rendue par un tribunal correctionnel ou une cour d'appel qui constate qu'une infraction n'est pas établie et déclare le prévenu non coupable."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "François Bayrou à nouveau relaxé en appel dans l'affaire des assistants parlementaires d'eurodéputés du MoDem",
+     "url": "https://www.franceinfo.fr/politique/modem/assistants-parlementaires-du-modem/francois-bayrou-a-nouveau-relaxe-en-appel-dans-l-affaire-des-assistants-parlementaires-d-eurodeputes-du-modem_8333589.html",
+     "langue": "fr",
+     "publie": "2026-12-17T13:04:08Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: François Bayrou à nouveau relaxé en appel dans l'affaire des assistants d'eurodéputés du MoDem",
+     "url": "https://www.rfi.fr/fr/france/20261217-france-fran%C3%A7ois-bayrou-%C3%A0-nouveau-relax%C3%A9-en-appel-dans-l-affaire-des-assistants-d-eurod%C3%A9put%C3%A9s-du-modem",
+     "langue": "fr",
+     "publie": "2026-12-17T16:33:31Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Assistants d'eurodéputés du MoDem : François Bayrou, à nouveau relaxé en appel, salue une «victoire judiciaire»",
+     "url": "https://www.lefigaro.fr/actualite-france/assistants-d-eurodeputes-du-modem-francois-bayrou-a-nouveau-relaxe-en-appel-20261217",
+     "langue": "fr",
+     "publie": "2026-12-17T13:15:15Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Procès en appel des assistants parlementaires européens du MoDem : François Bayrou relaxé en l’« absence de preuve suffisante »",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/17/proces-en-appel-des-assistants-parlementaires-europeens-du-modem-francois-bayrou-relaxe-en-l-absence-de-preuve-suffisante_6822614_823448.html",
+     "langue": "fr",
+     "publie": "2026-12-17T19:11:08Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "François Bayrou, à nouveau relaxé en appel dans le dossier des assistants d’eurodéputés du MoDem, dénonce un « gâchis » pour sa « réputation »",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/17/francois-bayrou-a-nouveau-relaxe-en-appel-dans-le-dossier-des-assistants-d-eurodeputes-du-modem_6822549_3224.html",
+     "langue": "fr",
+     "publie": "2026-12-17T13:51:41Z"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,456 @@
+{
+ "version": 1,
+ "rubrique": "agri",
+ "date": "2026-12-22",
+ "titre": "Édition du mardi 22 décembre 2026",
+ "jour": "mardi",
+ "speciale": false,
+ "periode": {
+  "debut": "2026-12-17T04:00:00Z",
+  "fin": "2026-12-22T05:09:58Z",
+  "texte": "du jeudi 17 décembre à 5 h au mardi 22 décembre à 6 h"
+ },
+ "generee_le": "2026-12-22T05:09:58Z",
+ "mode": "ia",
+ "modele": "gemini-3.8-flash",
+ "accroche": "La fin d'année est marquée par la concrétisation de la fusion géante des coopératives Agrial et Terrena en France et par l'adoption d'un nouveau Farm Bill aux États-Unis.",
+ "avertissement": null,
+ "stats": {
+  "articles": 478,
+  "medias": 25,
+  "envoyes_ia": 478
+ },
+ "infos": [
+  {
+   "rang": 1,
+   "categorie": "France",
+   "theme": "Entreprises agroalimentaires",
+   "titre": "Agrial et Terrena approuvent leur fusion pour créer le géant Orizera",
+   "resume": "Les agriculteurs adhérents d'Agrial et de Terrena ont formellement approuvé le 18 décembre la fusion des deux coopératives de l'ouest de la France. Cette opération donnera naissance au 1er janvier à Orizera, qui devient la première coopérative agricole et agroalimentaire française avec environ 13,5 milliards d'euros de chiffre d'affaires. Le nouvel ensemble réunit des marques grand public comme Paysan Breton, Père Dodu, Tipiak, Soignon, Florette ou Danao. L'entité entend peser davantage dans les négociations face aux géants industriels et à la grande distribution.",
+   "pourquoi": "Cette méga-fusion renforce le poids économique du groupe sur les marchés, mais suscite des interrogations sur la gouvernance coopérative et la proximité avec les agriculteurs de base.",
+   "a_retenir": [
+    "Nom : Orizera",
+    "13,5 milliards d'euros de chiffre d'affaires",
+    "Entrée en vigueur au 1er janvier 2027"
+   ],
+   "notion": {
+    "terme": "Coopérative agricole",
+    "definition": "Entreprise collective appartenant aux agriculteurs adhérents, qui mutualisent la collecte, la transformation et la vente de leurs productions selon le principe « un homme, une voix »."
+   },
+   "nb_medias": 4,
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Agriculture : Agrial et Terrena fusionnent pour former Orizera, la première coopérative de France",
+     "url": "https://www.lemonde.fr/economie-francaise/article/2026/12/18/agriculture-agrial-et-terrena-fusionnent-pour-former-orizera-la-premiere-cooperative-de-france_6822857_1656968.html",
+     "langue": "fr",
+     "publie": "2026-12-18T16:11:14Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "La fusion de Terrena et Agrial confirmée pour devenir « Orizera », la première coopérative de France",
+     "url": "https://www.reussir.fr/articles/la-fusion-de-terrena-et-agrial-confirmee-pour-devenir-orizera-la-premiere-cooperative-de",
+     "langue": "fr",
+     "publie": "2026-12-18T13:38:40Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Agrial et Terrena fusionnent pour former la première coopérative de France",
+     "url": "https://www.terre-net.fr/cooperatives-agricoles/article/907692/agrial-et-terrena-fusionnent-pour-former-la-premiere-cooperative-agricole-de-france",
+     "langue": "fr",
+     "publie": "2026-12-18T14:30:00Z"
+    },
+    {
+     "media": "La Croix",
+     "titre": "Coopératives agricoles : ce qui se cache derrière la fusion entre Agrial et Terrena",
+     "url": "https://www.la-croix.com/economie/cooperatives-agricoles-ce-qui-se-cache-derriere-la-fusion-entre-agrial-et-terrena-20261221",
+     "langue": "fr",
+     "publie": "2026-12-21T18:56:12Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Dans l’agroalimentaire, la fusion entre Agrial et Terrena donne naissance à une coopérative agricole géante qui bouscule les groupements paysans",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/21/dans-l-agroalimentaire-la-fusion-entre-agrial-et-terrena-donne-naissance-a-une-cooperative-agricole-geante-qui-bouscule-les-groupements-paysans_6823981_3234.html",
+     "langue": "fr",
+     "publie": "2026-12-21T05:00:34Z"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "categorie": "International",
+   "theme": "Politique agricole",
+   "titre": "Le Congrès américain adopte définitivement son nouveau Farm Bill",
+   "resume": "Le Sénat des États-Unis a voté à une très large majorité bipartisane (88 voix contre 9) le texte final du Farm Bill, la grande loi d'orientation agricole américaine, après son passage à la Chambre. Ce texte pluriannuel, d'un montant de plusieurs centaines de milliards de dollars, fixe le cadre des politiques agricoles jusqu'en 2031. Il autorise notamment la vente d'éthanol E15 toute l'année, relève les plafonds de prêts aux exploitants et renforce les filets de sécurité pour les producteurs après plusieurs années de pertes économiques. La loi a été transmise à la présidence pour promulgation.",
+   "pourquoi": "Ce texte apporte une visibilité financière essentielle aux agriculteurs américains et soutient les débouchés énergétiques des producteurs de maïs via l'éthanol.",
+   "a_retenir": [
+    "Vote du Sénat par 88 voix contre 9",
+    "Validité de la loi jusqu'en 2031",
+    "Autorisation de l'éthanol E15 à l'année"
+   ],
+   "notion": {
+    "terme": "Farm Bill",
+    "definition": "Loi-cadre pluriannuelle votée par le Congrès américain régissant l'ensemble des subventions agricoles, des programmes alimentaires et de la gestion des risques."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "Farm Progress",
+     "titre": "Senate passes farm bill 88-9",
+     "url": "https://www.farmprogress.com/farm-policy/senate-passes-farm-bill-88-9",
+     "langue": "en",
+     "publie": "2026-12-18T17:48:08Z"
+    },
+    {
+     "media": "Farm Progress",
+     "titre": "New farm bill clears Congress with year-round E15 sales",
+     "url": "https://www.farmprogress.com/tv-and-radio/new-farm-bill-clears-congress-with-year-round-e15-sales",
+     "langue": "en",
+     "publie": "2026-12-21T13:38:45Z"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "US Senate passes multibillion-dollar farm bill and sends it to Trump’s desk",
+     "url": "https://www.theguardian.com/us-news/2026/dec/18/us-senate-farm-bill",
+     "langue": "en",
+     "publie": "2026-12-18T16:45:20Z"
+    },
+    {
+     "media": "World Grain",
+     "titre": "US farm bill passage draws praise from ag groups",
+     "url": "https://www.world-grain.com/articles/23587-us-farm-bill-passage-draws-praise-from-ag-groups",
+     "langue": "en",
+     "publie": "2026-12-21T14:50:22Z"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "categorie": "France",
+   "theme": "Céréales & oléagineux",
+   "titre": "La France contrainte d'importer 800 000 tonnes de maïs après une récolte divisée par deux",
+   "resume": "Selon les dernières données d'Agreste, la récolte française de maïs grain pour 2026 est de nouveau révisée à la baisse de 340 000 tonnes, s'établissant à seulement 6,8 millions de tonnes. Cette estimation traduit un effondrement de plus de 50 % par rapport à l'année précédente, provoqué par la sécheresse estivale. Face à ce déficit exceptionnel, la France prévoit d'importer environ 800 000 tonnes de maïs, un volume qualifié d'historiquement haut pour le pays traditionnellement exportateur. À l'échelle communautaire, la Commission européenne a elle aussi raboté sa prévision de récolte de maïs de 1,2 million de tonnes.",
+   "pourquoi": "Le manque d'offre nationale pèse lourdement sur les filières d'élevage et d'alimentation animale qui doivent acheter du grain sur les marchés extérieurs à des cours fermes.",
+   "a_retenir": [
+    "Récolte française tombée à 6,8 Mt (-50 %)",
+    "800 000 tonnes d'importations prévues",
+    "Production européenne amputée de 1,2 Mt"
+   ],
+   "notion": {
+    "terme": "Bilan céréalier",
+    "definition": "Tableau comptable qui met en regard les ressources en grains d'un pays (récolte, stocks initiaux, importations) et ses utilisations (alimentation animale, humaine, industrie, exportations)."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "L’offre française de maïs est encore plus faible qu’annoncé",
+     "url": "https://www.terre-net.fr/partenaire-lemarketlive/article/907585/l-offre-francaise-de-mais-est-encore-plus-faible-qu-annonce",
+     "langue": "fr",
+     "publie": "2026-12-17T15:00:00Z"
+    },
+    {
+     "media": "La France Agricole",
+     "titre": "La France importerait 800 000 tonnes de maïs, un niveau « historiquement haut »",
+     "url": "https://www.lafranceagricole.fr/conjoncture-cultures/article/907600/la-france-importerait-800-000-tonnes-de-mais-un-niveau-historiquement-haut",
+     "langue": "fr",
+     "publie": "2026-12-17T15:55:00Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Les stocks européens de céréales chutent lourdement",
+     "url": "https://www.terre-net.fr/partenaire-lemarketlive/article/907658/les-stocks-europeens-de-cereales-chutent-lourdement",
+     "langue": "fr",
+     "publie": "2026-12-18T15:00:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "categorie": "France",
+   "theme": "Politique agricole",
+   "titre": "Pollution aux nitrates : la France lourdement condamnée par la justice européenne",
+   "resume": "La Cour de justice de l'Union européenne a rendu le 17 décembre une décision condamnant la France pour manquement à ses obligations de protection de l'eau potable contre les nitrates. La juridiction européenne pointe des défaillances dans une centaine d'unités de distribution d'eau potable, particulièrement en Bourgogne-Franche-Comté. Les juges soulignent notamment l'insuffisance des mesures prises pour protéger les populations vulnérables comme les femmes enceintes et les nourrissons. La pollution est directement liée aux pratiques agricoles intensives et aux épandages d'engrais et d'effluents d'élevage.",
+   "pourquoi": "Cette condamnation judiciaire met l'État sous pression pour durcir les règles imposées aux agriculteurs sur la gestion des fertilisants azotés dans les zones vulnérables.",
+   "a_retenir": [
+    "Arrêt de la CJUE du 17 décembre 2026",
+    "Une centaine de réseaux d'eau incriminés",
+    "Bourgogne-Franche-Comté en première ligne"
+   ],
+   "notion": {
+    "terme": "Directive Nitrates",
+    "definition": "Réglementation européenne de 1991 visant à réduire la pollution des eaux par les nitrates d'origine agricole par l'encadrement des périodes et doses d'épandage."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "Réussir",
+     "titre": "Nitrates dans l’eau potable : la France condamnée par la Cour de justice de l’Union européenne",
+     "url": "https://www.reussir.fr/articles/nitrates-dans-leau-potable-la-france-condamnee-par-la-cour-de-justice-de-lunion-europeenne",
+     "langue": "fr",
+     "publie": "2026-12-18T10:48:35Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "Nitrates dans l’eau potable : la France condamnée pour manquements à la protection de femmes enceintes et de nourrissons",
+     "url": "https://www.liberation.fr/environnement/pollution/nitrates-dans-leau-potable-la-france-condamnee-pour-manquements-a-la-protection-de-femmes-enceintes-et-de-nourrissons-20261218_4UPOK2NMZNE2ZIFC7IYHFGORQY/",
+     "langue": "fr",
+     "publie": "2026-12-18T10:48:29Z"
+    }
+   ]
+  },
+  {
+   "rang": 5,
+   "categorie": "France",
+   "theme": "Élevage & viande",
+   "titre": "Prédation du loup : deux nouveaux arrêtés assouplissent les règles de tirs",
+   "resume": "Le gouvernement français a publié au Journal officiel du 18 décembre deux nouveaux arrêtés ministériels visant à faciliter la défense des troupeaux face au loup. Le texte simplifie les démarches administratives des éleveurs et autorise pour la première fois le report sur l'année suivante de la part non consommée du quota de tirs. Les nouvelles règles permettent également d'utiliser des lunettes à visée thermique et d'étendre les tirs de défense dans certaines réserves naturelles. Cette décision intervient alors que le nombre de loups est désormais évalué à 1 360 individus en France, en hausse de 25 % sur un an.",
+   "pourquoi": "Ces mesures répondent aux revendications syndicales des éleveurs confrontés aux attaques, mais suscitent de vives critiques de la part des associations de défense de la biodiversité.",
+   "a_retenir": [
+    "1 360 loups recensés en France (+25 %)",
+    "Arrêtés publiés le 18 décembre au JO",
+    "Report possible des quotas de tirs non utilisés"
+   ],
+   "notion": {
+    "terme": "Tir de défense",
+    "definition": "Dérogation administrative autorisant un éleveur ou un lieutenant de louveterie à abattre un prédateur protégé pour interrompre une attaque sur un troupeau domestique."
+   },
+   "nb_medias": 4,
+   "sources": [
+    {
+     "media": "Web-agri",
+     "titre": "Loup : deux nouveaux arrêtés pour « mieux défendre les élevages »",
+     "url": "https://www.web-agri.fr/nuisibles/article/907647/loup-deux-nouveaux-arretes-pour-mieux-defendre-les-elevages",
+     "langue": "fr",
+     "publie": "2026-12-18T13:19:00Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "L’Etat assouplit encore un peu plus les règles de tirs sur les loups, accédant aux demandes des agriculteurs",
+     "url": "https://www.lemonde.fr/planete/article/2026/12/18/l-etat-assouplit-encore-un-peu-plus-les-regles-de-tirs-sur-les-loups-accedant-aux-demandes-des-agriculteurs_6822855_3244.html",
+     "langue": "fr",
+     "publie": "2026-12-18T16:03:37Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Face à l'inquiétude des éleveurs, le gouvernement assouplit les règles d'abattage pour les loups",
+     "url": "https://www.franceinfo.fr/environnement/biodiversite/animaux/face-a-l-inquietude-des-eleveurs-le-gouvernement-assouplit-les-regles-d-abattage-pour-les-loups_8336883.html",
+     "langue": "fr",
+     "publie": "2026-12-19T21:43:22Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "Prédation du loup : deux nouveaux arrêtés pour mieux défendre les élevages",
+     "url": "https://www.reussir.fr/articles/predation-du-loup-deux-nouveaux-arretes-pour-mieux-defendre-les-elevages",
+     "langue": "fr",
+     "publie": "2026-12-18T13:28:18Z"
+    }
+   ]
+  },
+  {
+   "rang": 6,
+   "categorie": "France",
+   "theme": "Prix alimentaires & distribution",
+   "titre": "Amazon se lance dans la livraison de produits frais en Île-de-France",
+   "resume": "Amazon a officialisé le 18 décembre le lancement en direct de son service de livraison de produits alimentaires frais et surgelés en France. L'offre couvre les fruits et légumes, la viande, la crèmerie et les surgelés, initialement déployée en Île-de-France avant une extension envisagée en province. L'entreprise assure désormais cette logistique en son nom propre, tournant ainsi la page de son partenariat historique de livraison avec les magasins Monoprix. Le géant américain entend livrer les commandes des consommateurs dans un délai de quatre heures.",
+   "pourquoi": "L'arrivée d'Amazon en direct intensifie la guerre commerciale contre la grande distribution traditionnelle sur le segment porteur mais complexe du drive et de la livraison à domicile.",
+   "a_retenir": [
+    "Lancement officiel le 18 décembre",
+    "Déploiement initial en Île-de-France",
+    "Livraison en 4 heures de frais et surgelés"
+   ],
+   "notion": {
+    "terme": "Commerce en ligne alimentaire",
+    "definition": "Vente de denrées alimentaires et produits de grande consommation sur Internet, avec livraison à domicile ou retrait en point de collecte (drive)."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "Le Figaro",
+     "titre": "Livrer des produits frais et surgelés en quatre heures : comment Amazon veut relever ce défi logistique en Île-de-France",
+     "url": "https://www.lefigaro.fr/conso/livrer-des-produits-frais-et-surgeles-en-quatre-heures-comment-amazon-veut-relever-ce-defi-logistique-en-ile-de-france-20261218",
+     "langue": "fr",
+     "publie": "2026-12-18T17:45:00Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Fruits et légumes, viande, œufs, surgelés… Amazon se lance dans la vente de produits frais",
+     "url": "https://www.franceinfo.fr/internet/amazon/fruits-legumes-viande-ufs-amazon-se-lance-dans-la-vente-de-produits-frais_8334495.html",
+     "langue": "fr",
+     "publie": "2026-12-18T06:36:49Z"
+    },
+    {
+     "media": "La Croix",
+     "titre": "Amazon : le géant du commerce en ligne se lance dans la livraison de produits frais",
+     "url": "https://www.la-croix.com/economie/amazon-le-geant-du-commerce-en-ligne-se-lance-dans-la-livraison-de-produits-frais-20261218",
+     "langue": "fr",
+     "publie": "2026-12-18T07:25:21Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Fruits, légumes, viandes… Amazon se lance dans la livraison de produits frais",
+     "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/fruits-legumes-viandes-amazon-se-lance-dans-la-livraison-de-produits-frais_8335203.html",
+     "langue": "fr",
+     "publie": "2026-12-18T14:45:02Z"
+    }
+   ]
+  },
+  {
+   "rang": 7,
+   "categorie": "International",
+   "theme": "Sécurité alimentaire",
+   "titre": "Soudan du Sud : la FAO alerte sur un risque imminent de famine",
+   "resume": "La FAO et les agences des Nations unies ont tiré la sonnette d'alarme le 21 décembre sur la dégradation critique de la sécurité alimentaire au Soudan du Sud. Selon les projections des experts, la famine menace désormais directement trois comtés de l'État de Jonglei. Cette situation dramatique résulte du cumul d'inondations dévastatrices, d'une instabilité économique majeure et de conflits locaux qui détruisent les moyens d'existence des ménages agricoles. Les agences internationales appellent à une mobilisation financière et logistique urgente pour acheminer des vivres et éviter une catastrophe humanitaire.",
+   "pourquoi": "L'insécurité alimentaire aiguë expose des dizaines de milliers de personnes à la malnutrition sévère et nécessite une réaction d'urgence des bailleurs de fonds internationaux.",
+   "a_retenir": [
+    "Trois comtés menacés dans l'État de Jonglei",
+    "Alerte conjointe de la FAO et de l'ONU le 21 décembre",
+    "Choc combiné des inondations et des conflits"
+   ],
+   "notion": {
+    "terme": "Famine",
+    "definition": "Stade le plus grave de l'insécurité alimentaire (phase 5 de l'échelle IPC), caractérisé par une privation extrême de nourriture, des décès massifs et une dénutrition aiguë."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "FAO",
+     "titre": "Famine projected in three areas of South Sudan as UN agencies call for urgent action",
+     "url": "https://www.fao.org/newsroom/detail/famine-projected-in-three-areas-of-south-sudan-as-un-agencies-call-for-urgent-action/en",
+     "langue": "en",
+     "publie": "2026-12-21T12:00:00Z"
+    },
+    {
+     "media": "ONU Info",
+     "titre": "Soudan du Sud : la famine aux portes de trois comtés de Jonglei",
+     "url": "https://news.un.org/feed/view/fr/story/2026/12/1160048",
+     "langue": "fr",
+     "publie": "2026-12-21T12:00:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 8,
+   "categorie": "International",
+   "theme": "Entreprises agroalimentaires",
+   "titre": "Beyond Meat évince son PDG et fondateur face aux difficultés financières",
+   "resume": "L'entreprise américaine Beyond Meat, pionnière des substituts végétaux à la viande, a annoncé le départ forcé de son fondateur et directeur général Ethan Brown le 21 décembre. Cette décision de la direction intervient après des trimestres successifs de lourdes pertes financières et de baisse des ventes sur le marché de la viande alternative. L'ancien directeur des opérations Brijesh Krishnaswamy a été désigné pour assurer l'intérim pendant que l'entreprise prépare un nouveau plan de réduction d'emplois. Le secteur subit le reflux de la demande des consommateurs, rebutés par des prix jugés élevés et des interrogations sur la valeur nutritionnelle.",
+   "pourquoi": "Cette restructuration brutale confirme l'essoufflement du modèle économique des protéines végétales ultra-transformées, contraintes de revoir leurs coûts de production.",
+   "a_retenir": [
+    "Départ du fondateur Ethan Brown",
+    "Brijesh Krishnaswamy nommé directeur général par intérim",
+    "Nouvelle vague de suppressions d'emplois annoncée"
+   ],
+   "notion": {
+    "terme": "Substituts végétaux de viande",
+    "definition": "Produits alimentaires industriels formulés à partir de protéines végétales (pois, soja, blé) imitant l'aspect, le goût et la texture de la viande animale."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "FoodNavigator",
+     "titre": "Beyond Meat CEO ousted",
+     "url": "https://www.foodnavigator.com/Article/2026/12/21/beyond-meat-ceo-ousted/",
+     "langue": "en",
+     "publie": "2026-12-21T10:56:10Z"
+    },
+    {
+     "media": "Just Food",
+     "titre": "Beyond Meat founder leaves CEO role, more jobs to go",
+     "url": "https://www.just-food.com/news/beyond-meat-founder-leaves-ceo-role/",
+     "langue": "en",
+     "publie": "2026-12-21T09:29:22Z"
+    }
+   ]
+  },
+  {
+   "rang": 9,
+   "categorie": "International",
+   "theme": "Commerce international",
+   "titre": "L'UE relève ses droits de douane sur la lysine chinoise",
+   "resume": "La Commission européenne a décidé de relever les droits de douane appliqués aux importations de lysine en provenance de Chine, à la suite d'une enquête pour concurrence déloyale. La lysine est un acide aminé de synthèse indispensable à l'alimentation des élevages porcins et avicoles pour enrichir les rations protéiques. Toutefois, le fabricant français Eurolysine et le groupe agro-industriel Avril ont vivement critiqué l'arbitrage de Bruxelles, estimant la hausse tarifaire très insuffisante pour stopper le dumping des industriels chinois. Les industriels européens alertent sur les risques de faillite et de perte d'autonomie stratégique de l'UE pour cet intrant critique.",
+   "pourquoi": "Ce dossier illustre le dilemme entre protéger les fabricants européens d'ingrédients face aux prix cassés chinois et préserver les coûts d'approvisionnement des éleveurs de bétail.",
+   "a_retenir": [
+    "Relèvement des droits antidumping par Bruxelles",
+    "Plainte portée par le producteur français Eurolysine",
+    "Contestation du groupe Avril sur le niveau de taxation"
+   ],
+   "notion": {
+    "terme": "Droits antidumping",
+    "definition": "Taxes douanières correctrices imposées par une autorité pour compenser l'importation de produits vendus en dessous de leur coût réel de fabrication."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "Réussir",
+     "titre": "Lysine : la Commission reconnait les pratiques anticoncurrentielles chinoises mais ne sévit pas assez selon Eurolysine",
+     "url": "https://www.reussir.fr/articles/lysine-la-commission-reconnait-les-pratiques-anticoncurrentielles-chinoises-mais-ne-sevit",
+     "langue": "fr",
+     "publie": "2026-12-18T09:36:26Z"
+    },
+    {
+     "media": "Web-agri",
+     "titre": "Lysine chinoise : Avril déplore une hausse des droits de douane insuffisante de Bruxelles",
+     "url": "https://www.web-agri.fr/alimentation-animale/article/907698/avril-deplore-une-hausse-des-droits-de-douane-insuffisante-de-bruxelles",
+     "langue": "fr",
+     "publie": "2026-12-18T16:50:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 10,
+   "categorie": "International",
+   "theme": "Céréales & oléagineux",
+   "titre": "Les cours des céréales et du colza rebondissent sur Euronext",
+   "resume": "Après un passage sous pression en début de semaine, les prix des céréales et des oléagineux ont opéré une nette remontée sur le marché à terme Euronext. Le contrat sur le blé tendre s'est approché de la barre des 240 €/t, soutenu par la tension sur les disponibilités européennes et une demande internationale active. Parallèlement, le colza a bondi pour dépasser les 515 €/t, porté par la flambée des cours mondiaux de l'huile de palme et un regain du marché pétrolier. Les opérateurs surveillent également les pluies excessives en Argentine, qui risquent de dégrader la qualité des grains lors de la moisson en cours.",
+   "pourquoi": "La fermeté des cotations offre un soulagement temporaire aux producteurs encore vendeurs, mais renchérit le coût des matières premières pour les meuniers et les fabricants d'aliments.",
+   "a_retenir": [
+    "Blé tendre Euronext proche de 240 €/t",
+    "Colza au-dessus des 515 €/t (+10 €/t sur la séance)",
+    "Inquiétudes météo sur la moisson en Argentine"
+   ],
+   "notion": {
+    "terme": "Marché à terme agricole",
+    "definition": "Bourse de commerce (comme Euronext ou le CBOT) où s'échangent des contrats standardisés de matières premières pour livraison à une date future, permettant de fixer un prix à l'avance."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Le blé Euronext se rapproche des 240 €/t",
+     "url": "https://www.terre-net.fr/prix-des-cereales/article/907733/le-ble-euronext-se-rapproche-des-240-t",
+     "langue": "fr",
+     "publie": "2026-12-21T13:00:00Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Le colza Euronext bondit de près de 10 €/t",
+     "url": "https://www.terre-net.fr/prix-des-oleagineux/article/907734/le-colza-euronext-bondit-de-pres-de-10-t",
+     "langue": "fr",
+     "publie": "2026-12-21T13:10:00Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Le colza Euronext se hisse au-dessus des 515 €/t",
+     "url": "https://www.terre-net.fr/prix-des-oleagineux/article/907664/le-colza-euronext-se-hisse-au-dessus-des-515-t",
+     "langue": "fr",
+     "publie": "2026-12-18T13:05:00Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Les pluies argentines menacent la qualité des grains",
+     "url": "https://www.terre-net.fr/partenaire-lemarketlive/article/907732/les-pluies-argentines-menacent-la-qualite-des-grains",
+     "langue": "fr",
+     "publie": "2026-12-21T15:00:00Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "Les prix du blé et du maïs font volte-face à la hausse sur le marché physique français dans le sillage d'Euronext",
+     "url": "https://www.reussir.fr/articles/les-prix-du-ble-et-du-mais-font-volte-face-la-hausse-sur-le-marche-physique-francais-dans",
+     "langue": "fr",
+     "publie": "2026-12-21T13:52:20Z"
+    }
+   ]
+  }
+ ]
+}

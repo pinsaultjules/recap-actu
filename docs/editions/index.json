@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T05:01:28Z",
+ "maj": "2026-12-22T05:08:28Z",
  "medias": [
   {
    "nom": "Le Monde",
@@ -67,6 +67,16 @@
   }
  ],
  "editions": [
+  {
+   "date": "2026-12-22",
+   "fichier": "2026-12-22.json",
+   "titre": "Édition du mardi 22 décembre 2026",
+   "speciale": false,
+   "accroche": "La fin de l'année 2026 est marquée par l'adoption définitive du budget en France au terme d'une longue crise parlementaire, tandis que le Congrès américain inflige un revers historique à Donald Trump et que les tensions politiques secouent Israël et les Philippines.",
+   "mode": "ia",
+   "nb_infos": 10,
+   "generee_le": "2026-12-22T05:08:28Z"
+  },
   {
    "date": "2026-12-17",
    "fichier": "2026-12-17.json",

@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T05:06:51Z",
+ "maj": "2026-12-22T05:09:58Z",
  "medias": [
   {
    "nom": "Terre-net",
@@ -111,6 +111,16 @@
   }
  ],
  "editions": [
+  {
+   "date": "2026-12-22",
+   "fichier": "2026-12-22.json",
+   "titre": "Édition du mardi 22 décembre 2026",
+   "speciale": false,
+   "accroche": "La fin d'année est marquée par la concrétisation de la fusion géante des coopératives Agrial et Terrena en France et par l'adoption d'un nouveau Farm Bill aux États-Unis.",
+   "mode": "ia",
+   "nb_infos": 10,
+   "generee_le": "2026-12-22T05:09:58Z"
+  },
   {
    "date": "2026-12-17",
    "fichier": "2026-12-17.json",
