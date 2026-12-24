@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22T05:08:28Z",
+ "maj": "2026-12-24T05:11:06Z",
  "medias": [
   {
    "nom": "Le Monde",
@@ -67,6 +67,16 @@
   }
  ],
  "editions": [
+  {
+   "date": "2026-12-24",
+   "fichier": "2026-12-24.json",
+   "titre": "Édition du jeudi 24 décembre 2026",
+   "speciale": false,
+   "accroche": "Entre le calendrier chamboulé de la présidentielle française, la diplomatie américaine au défi du Proche-Orient et l'actualité spatiale historique, l'actualité de cette fin d'année se révèle particulièrement dense.",
+   "mode": "ia",
+   "nb_infos": 10,
+   "generee_le": "2026-12-24T05:11:06Z"
+  },
   {
    "date": "2026-12-22",
    "fichier": "2026-12-22.json",

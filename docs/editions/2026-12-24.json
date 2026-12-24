@@ -1,0 +1,575 @@
+{
+ "version": 1,
+ "rubrique": "actu",
+ "date": "2026-12-24",
+ "titre": "Édition du jeudi 24 décembre 2026",
+ "jour": "jeudi",
+ "speciale": false,
+ "periode": {
+  "debut": "2026-12-22T04:00:00Z",
+  "fin": "2026-12-24T05:11:06Z",
+  "texte": "du mardi 22 décembre à 5 h au jeudi 24 décembre à 6 h"
+ },
+ "generee_le": "2026-12-24T05:11:06Z",
+ "mode": "ia",
+ "modele": "gemini-3.5-flash-lite",
+ "accroche": "Entre le calendrier chamboulé de la présidentielle française, la diplomatie américaine au défi du Proche-Orient et l'actualité spatiale historique, l'actualité de cette fin d'année se révèle particulièrement dense.",
+ "avertissement": null,
+ "stats": {
+  "articles": 1972,
+  "medias": 16,
+  "envoyes_ia": 600
+ },
+ "infos": [
+  {
+   "rang": 1,
+   "categorie": "France",
+   "theme": "Politique",
+   "titre": "Présidentielle 2027 : l'Élysée avance les deux tours aux 11 et 25 avril",
+   "resume": "L'Élysée a officialisé mercredi le changement des dates de l'élection présidentielle française. Le premier tour se tiendra le 11 avril et le second le 25 avril 2027, soit une semaine plus tôt que prévu initialement.",
+   "pourquoi": "Ce report d'une semaine vise à éviter qu'un second tour ne se tienne au lendemain des traditionnels défilés politiques et syndicaux du 1er-Mai, une décision diversement appréciée par les candidats.",
+   "a_retenir": [
+    "11 avril 2027 : premier tour",
+    "25 avril 2027 : second tour",
+    "Décision annoncée par l'Élysée le 23 décembre"
+   ],
+   "notion": {
+    "terme": "Calendrier électoral",
+    "definition": "Fixation juridique des dates de scrutin qui s'avère stratégique pour organiser la campagne et mobiliser l'électorat en évitant les interférences avec les jours fériés ou les vacances scolaires."
+   },
+   "nb_medias": 8,
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "Le premier tour de la présidentielle avancé au 11 avril, le second tour au 25 avril",
+     "url": "https://www.france24.com/fr/france/20261223-le-premier-tour-de-la-pr%C3%A9sidentielle-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril",
+     "langue": "fr",
+     "publie": "2026-12-23T15:07:53Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: les deux tours de l'élection présidentielle avancés aux 11 et 25 avril 2027",
+     "url": "https://www.rfi.fr/fr/france/20261223-france-l-%C3%A9lection-pr%C3%A9sidentielle-avanc%C3%A9e-aux-11-et-25-avril",
+     "langue": "fr",
+     "publie": "2026-12-23T15:09:36Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Présidentielle 2027 : le premier tour de l’élection avancé au 11 avril et le second tour au 25 avril",
+     "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/23/presidentielle-2027-le-premier-tour-de-l-election-avance-au-11-avril-et-le-second-tour-au-25-avril_6824886_6205049.html",
+     "langue": "fr",
+     "publie": "2026-12-23T15:11:07Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Présidentielle 2027 : Jean-Luc Mélenchon fustige «une situation insupportable» après le changement des dates de l’élection",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-fustige-ceux-qui-perdent-leur-temps-a-emettre-des-reserves-sur-son-projet-20261223",
+     "langue": "fr",
+     "publie": "2026-12-23T09:04:03Z"
+    },
+    {
+     "media": "La Croix",
+     "titre": "Présidentielle 2027 : les dates de l’élection avancées aux 11 et 25 avril",
+     "url": "https://www.la-croix.com/politique/presidentielle-2027-les-dates-de-l-election-avancees-au-11-et-25-avril-20261223",
+     "langue": "fr",
+     "publie": "2026-12-23T15:09:01Z"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "categorie": "International",
+   "theme": "Conflits & diplomatie",
+   "titre": "Première rencontre entre Donald Trump et le Premier ministre israélien Gadi Eisenkot",
+   "resume": "Le nouveau Premier ministre israélien Gadi Eisenkot s'est rendu en Floride pour s'entretenir pour la première fois avec le président américain Donald Trump à Mar-a-Lago. L'Iran, la Syrie et la situation à Gaza ont dominé les discussions.",
+   "pourquoi": "Cette visite marque le début des relations entre la nouvelle administration israélienne et Washington, Donald Trump ayant notamment minimisé les risques d'une offensive militaire imminente contre l'Iran.",
+   "a_retenir": [
+    "Gadi Eisenkot en poste depuis le 10 décembre",
+    "Rencontre à la résidence de Mar-a-Lago",
+    "L'Iran au centre des discussions"
+   ],
+   "notion": {
+    "terme": "Alliance stratégique",
+    "definition": "Relation privilégiée unissant deux États dans les domaines de la défense et de la géopolitique, caractérisée par une coopération militaire et diplomatique étroite."
+   },
+   "nb_medias": 15,
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Le nouveau Premier ministre israélien Gadi Eisenkot va rencontrer Donald Trump aux Etats-Unis, l'Iran \"principal sujet à l'ordre du jour\"",
+     "url": "https://www.franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-va-rencontrer-donald-trump-aux-etats-unis-l-iran-principal-sujet-a-l-ordre-du-jour_8339531.html",
+     "langue": "fr",
+     "publie": "2026-12-22T05:25:04Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Gadi Eisenkot aux États-Unis pour rencontrer Donald Trump",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-gadi-eisenkot-aux-%C3%A9tats-unis-pour-rencontrer-donald-trump",
+     "langue": "fr",
+     "publie": "2026-12-22T16:17:29Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "'No immediate plan' for Iran strikes, Trump says after Eisenkot talks",
+     "url": "https://www.dw.com/en/no-immediate-plan-for-iran-strikes-trump-says-after-eisenkot-talks/a-80282555",
+     "langue": "en",
+     "publie": "2026-12-22T22:22:00Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Gadi Eisenkot face à Donald Trump: reconstruire la relation spéciale entre Israël et Washington",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20261222-gadi-eisenkot-face-%C3%A0-donald-trump-reconstruire-la-relation-sp%C3%A9ciale-entre-isra%C3%ABl-et-washington",
+     "langue": "fr",
+     "publie": "2026-12-22T09:13:42Z"
+    },
+    {
+     "media": "The New York Times",
+     "titre": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’",
+     "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+     "langue": "en",
+     "publie": "2026-12-22T10:02:40Z"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "categorie": "International",
+   "theme": "Conflits & diplomatie",
+   "titre": "Intensification des frappes russes en Ukraine à l'approche de la trêve de Noël",
+   "resume": "La Russie a mené de vastes bombardements nocturnes de missiles et de drones contre Kiev et Zaporijjia, faisant au moins une dizaine de morts et provoquant des pannes de courant. Ces attaques précèdent l'entrée en vigueur d'une trêve de Noël.",
+   "pourquoi": "Malgré l'annonce de ces courtes pauses humanitaires de fin d'année négociées entre belligérants, les combats restent d'une extrême violence et les infrastructures ukrainiennes continuent d'être massivement ciblées.",
+   "a_retenir": [
+    "Frappes massives sur Kiev et Zaporijjia",
+    "Trêve de Noël de 48 heures",
+    "Coupures de courant pour des centaines de milliers de foyers"
+   ],
+   "notion": {
+    "terme": "Cessez-le-feu",
+    "definition": "Arrêt temporaire des combats convenu entre des parties belligérantes, souvent à des fins humanitaires ou diplomatiques, sans pour autant valoir accord de paix définitif."
+   },
+   "nb_medias": 14,
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "Guerre en Ukraine : frappes russes meurtrières à quelques heures de la trêve de Noël",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-guerre-en-ukraine-frappes-russes-meurtri%C3%A8res-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl",
+     "langue": "fr",
+     "publie": "2026-12-23T09:49:16Z"
+    },
+    {
+     "media": "BBC News",
+     "titre": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+     "langue": "en",
+     "publie": "2026-12-23T03:54:52Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
+     "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545",
+     "langue": "en",
+     "publie": "2026-12-23T06:21:00Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "EN DIRECT, guerre en Ukraine : des bombardements nocturnes russes font au moins dix morts dans le pays, à quelques heures de la trêve de Noël",
+     "url": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-un-mort-a-kiev-dans-une-attaque-de-missiles-plus-de-800-drones-ukrainiens-abattus-par-la-russie-avant-la-treve-de-noel_6823647_3210.html",
+     "langue": "fr",
+     "publie": "2026-12-23T05:45:00Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Ukraine : après une journée de frappes russes massives, la trêve de Noël a commencé",
+     "url": "https://www.france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky",
+     "langue": "fr",
+     "publie": "2026-12-23T22:42:56Z"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "categorie": "International",
+   "theme": "Sciences & tech",
+   "titre": "SpaceX réalise une double récupération historique des deux étages du Starship",
+   "resume": "L'entreprise américaine SpaceX est parvenue à rattraper avec succès le deuxième étage de sa mégafusée Starship au Texas, au lendemain de la récupération du propulseur. C'est la première fois qu'un lanceur orbital réussit ce doublé.",
+   "pourquoi": "Cette prouesse technologique rapproche considérablement l'entreprise d'Elon Musk de son objectif ultime de concevoir des fusées entièrement et rapidement réutilisables pour abaisser drastiquement les coûts spatiaux.",
+   "a_retenir": [
+    "Double récupération validée au Texas",
+    "Étude de la réutilisabilité intégrale du lanceur",
+    "Étape majeure pour le programme Starship"
+   ],
+   "notion": {
+    "terme": "Réutilisabilité",
+    "definition": "Capacité pour un lanceur spatial à revenir sur Terre intact afin d'être remis en état de vol, réduisant ainsi les coûts de fabrication et les déchets spatiaux."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "SpaceX se rapproche des fusées entièrement réutilisables",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-spacex-se-rapproche-des-fus%C3%A9es-enti%C3%A8rement-r%C3%A9utilisables",
+     "langue": "fr",
+     "publie": "2026-12-23T16:40:09Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "SpaceX a récupéré le deuxième étage de sa mégafusée Starship, réussissant un doublé historique",
+     "url": "https://www.franceinfo.fr/internet/spacex/spacex-a-recupere-le-deuxieme-etage-de-sa-megafusee-starship-reussissant-un-double-historique_8340656.html",
+     "langue": "fr",
+     "publie": "2026-12-22T20:38:43Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "SpaceX rattrape le deuxième étage de sa fusée Starship, une double récupération historique",
+     "url": "https://www.france24.com/fr/%C3%A9co-tech/20261222-spacex-musk-rattrape-deuxi%C3%A8me-%C3%A9tage-fus%C3%A9e-starship-double-r%C3%A9cup%C3%A9ration-historique",
+     "langue": "fr",
+     "publie": "2026-12-22T20:11:20Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "SpaceX réalise une prouesse scientifique en parvenant à rattraper le deuxième étage de sa mégafusée Starship",
+     "url": "https://www.lefigaro.fr/secteur/high-tech/spacex-realise-une-prouesse-scientifique-en-parvenant-a-rattraper-le-deuxieme-etage-de-sa-megafusee-starship-20261222",
+     "langue": "fr",
+     "publie": "2026-12-22T20:30:11Z"
+    },
+    {
+     "media": "La Croix",
+     "titre": "SpaceX réussit un doublé historique en récupérant le deuxième étage de sa mégafusée Starship",
+     "url": "https://www.la-croix.com/international/spacex-reussit-un-double-historique-en-recuperant-le-deuxieme-etage-de-sa-megafusee-starship-20261222",
+     "langue": "fr",
+     "publie": "2026-12-22T21:30:12Z"
+    }
+   ]
+  },
+  {
+   "rang": 5,
+   "categorie": "France",
+   "theme": "Politique",
+   "titre": "Le militant anti-narcotrafic Amine Kessaci quitte Les Écologistes et soutient Raphaël Glucksmann",
+   "resume": "Figure marseillaise de la lutte contre le narcotrafic et adjoint au maire, Amine Kessaci a annoncé son départ des Écologistes pour protester contre l'alliance conclue avec La France insoumise. Il a acté son ralliement à Raphaël Glucksmann pour la présidentielle.",
+   "pourquoi": "Ce départ illustre les recompositions profondes et les tensions au sein de la gauche à l'approche de l'élection présidentielle de 2027 autour des choix d'alliance et des questions de sécurité.",
+   "a_retenir": [
+    "Amine Kessaci quitte Les Écologistes",
+    "Soutien officiel à Raphaël Glucksmann",
+    "Mise au cœur de la campagne de la lutte contre le narcotrafic"
+   ],
+   "notion": {
+    "terme": "Ralliement",
+    "definition": "Action de se ranger du côté d'un autre responsable politique ou d'un candidat, modifiant les équilibres des forces au sein d'une même famille politique ou d'une campagne."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "Le Figaro",
+     "titre": "EN DIRECT - Présidentielle 2027 : Amine Kessaci rejoint Raphaël Glucksmann",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-edouard-philippe-sondage-david-lisnard-raphael-glucksmann-amine-kessaci-20261222",
+     "langue": "fr",
+     "publie": "2026-12-22T07:21:03Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "VIDEO. Le militant marseillais anti-narcotrafic Amine Kessaci apporte son soutien à Raphaël Glucksmann et quitte Les Ecologistes",
+     "url": "https://www.franceinfo.fr/elections/video-le-militant-marseillais-anti-narcotrafic-amine-kessaci-apporte-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_8340191.html",
+     "langue": "fr",
+     "publie": "2026-12-22T15:23:07Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Présidentielle 2027 : à Marseille, Raphaël Glucksmann acte le ralliement d’Amine Kessaci pour lutter contre le narcotrafic",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/22/a-marseille-raphael-glucksmann-acte-le-ralliement-d-amine-kessaci-pour-lutter-contre-le-narcotrafic_6824570_823448.html",
+     "langue": "fr",
+     "publie": "2026-12-22T21:08:55Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: Amine Kessaci quitte totalement le parti des Écologistes, en désaccord avec l'alliance avec LFI",
+     "url": "https://www.rfi.fr/fr/france/20261222-france-amine-kessaci-quitte-totalement-le-parti-des-%C3%A9cologistes-en-d%C3%A9saccord-avec-l-alliance-avec-lfi",
+     "langue": "fr",
+     "publie": "2026-12-22T13:40:33Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Présidentielle en France: à Marseille, Raphaël Glucksmann place la lutte contre le narcotrafic au cœur de sa campagne",
+     "url": "https://www.rfi.fr/fr/france/20261223-pr%C3%A9sidentielle-en-france-%C3%A0-marseille-rapha%C3%ABl-glucksmann-place-la-lutte-contre-le-narcotrafic-au-c%C5%93ur-de-sa-campagne",
+     "langue": "fr",
+     "publie": "2026-12-23T08:11:26Z"
+    }
+   ]
+  },
+  {
+   "rang": 6,
+   "categorie": "International",
+   "theme": "Europe",
+   "titre": "Le Congrès américain adopte de strictes restrictions sur l'exportation de puces électroniques",
+   "resume": "Le Congrès américain a voté un texte de loi renforçant les contrôles sur l'exportation des semi-conducteurs avancés indispensables à l'intelligence artificielle. Pékin a immédiatement menacé de prendre de fermes contre-mesures.",
+   "pourquoi": "Cette décision s'inscrit dans la guerre commerciale et technologique que se livrent Washington et la Chine, tout en suscitant l'inquiétude des alliés européens quant aux répercussions sur leur propre souveraineté industrielle.",
+   "a_retenir": [
+    "Loi adoptée par le Congrès",
+    "Cible principale : les puces pour l'intelligence artificielle",
+    "Risques de représailles de la Chine"
+   ],
+   "notion": {
+    "terme": "Semi-conducteur",
+    "definition": "Composant électronique essentiel à la fabrication de puces informatiques, au cœur de la puissance numérique et géopolitique contemporaine."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "Restrictions sur l'exportation des puces américaines : Pékin menace de prendre des \"contre-mesures\"",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-restrictions-sur-l-exportation-des-puces-am%C3%A9ricaines-p%C3%A9kin-menace-de-prendre-des-contre-mesures",
+     "langue": "fr",
+     "publie": "2026-12-22T16:44:30Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Puces électroniques : après le scandale Nvidia, Washington durcit le ton face à la Chine",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-puces-%C3%A9lectroniques-apr%C3%A8s-le-scandale-nvidia-washington-durcit-le-ton-face-%C3%A0-la-chine",
+     "langue": "fr",
+     "publie": "2026-12-22T12:37:11Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "États-Unis : Le Congrès adopte des restrictions à l'exportation de puces",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-%C3%A9tats-unis-le-congr%C3%A8s-adopte-des-restrictions-%C3%A0-l-exportation-de-puces",
+     "langue": "fr",
+     "publie": "2026-12-22T16:41:07Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Après l’affaire Nvidia, les Etats-Unis durcissent le contrôle des exportations des puces électroniques pour freiner la Chine dans la course à l’IA",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-durcissent-le-controle-des-exportations-des-puces-electroniques-pour-freiner-la-chine-dans-la-course-a-l-intelligence-artificielle_6824549_3234.html",
+     "langue": "fr",
+     "publie": "2026-12-22T17:38:50Z"
+    },
+    {
+     "media": "La Croix",
+     "titre": "Scandale Nvidia : le Congrès américain adopte des restrictions à l’exportation de puces",
+     "url": "https://www.la-croix.com/affaire-nvidia-singapour-elargit-l-enquete-pekin-reagit-aux-restrictions-americaines-20261221",
+     "langue": "fr",
+     "publie": "2026-12-22T05:23:38Z"
+    }
+   ]
+  },
+  {
+   "rang": 7,
+   "categorie": "International",
+   "theme": "Europe",
+   "titre": "La diplomate Catherine Pollard nommée secrétaire générale de l'ONU par intérim",
+   "resume": "En raison de désaccords persistants et d'un droit de veto bloquant le Conseil de sécurité pour désigner le successeur d'Antonio Guterres, l'Assemblée générale de l'ONU a élu Catherine Pollard comme secrétaire générale par intérim pour deux mois.",
+   "pourquoi": "Cette nomination temporaire permet d'éviter une crise institutionnelle majeure à la tête de l'organisation internationale en attendant qu'un consensus émerge entre les grandes puissances.",
+   "a_retenir": [
+    "Catherine Pollard en poste du 1er janvier au 28 février",
+    "Blocage du Conseil de sécurité",
+    "Première femme à diriger l'ONU, même à titre provisoire"
+   ],
+   "notion": {
+    "terme": "Droit de veto",
+    "definition": "Faculté accordée aux cinq membres permanents du Conseil de sécurité de l'ONU de bloquer unilatéralement toute résolution ou décision."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "Le Figaro",
+     "titre": "Divisé sur la succession d’Antonio Guterres, le Conseil de sécurité de l’ONU nomme Catherine Pollard secrétaire générale par intérim",
+     "url": "https://www.lefigaro.fr/international/la-crise-reflete-l-epoque-dans-laquelle-nous-vivons-le-conseil-de-securite-de-l-onu-se-divise-sur-la-succession-d-antonio-guterres-20261221",
+     "langue": "fr",
+     "publie": "2026-12-22T08:10:15Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "La diplomate guyanienne Catherine Pollard officiellement nommée secrétaire générale de l'ONU par intérim",
+     "url": "https://www.rfi.fr/fr/monde/20261223-onu-la-diplomate-guyanienne-catherine-pollard-nomm%C3%A9e-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim",
+     "langue": "fr",
+     "publie": "2026-12-23T20:38:25Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "La diplomate guyanienne Catherine Pollard nommée secrétaire générale de l'ONU par intérim",
+     "url": "https://www.franceinfo.fr/monde/onu/la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-de-l-onu-par-interim_8342042.html",
+     "langue": "fr",
+     "publie": "2026-12-23T20:50:53Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Catherine Pollard, officiellement nommée secrétaire générale par intérim de l'ONU, a prêté serment",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261223-assembl%C3%A9e-g%C3%A9n%C3%A9rale-onu-nomme-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim-antonio-guterres",
+     "langue": "fr",
+     "publie": "2026-12-23T21:09:35Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Le Conseil de sécurité de l'ONU recommande Catherine Pollard pour prendre la direction par intérim",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-recommande-catherine-pollard-pour-prendre-la-direction-par-int%C3%A9rim",
+     "langue": "fr",
+     "publie": "2026-12-22T10:23:27Z"
+    }
+   ]
+  },
+  {
+   "rang": 8,
+   "categorie": "France",
+   "theme": "Justice",
+   "titre": "La Commission de la carte de presse victime d'une cyberattaque massive exposant des journalistes",
+   "resume": "La Commission de la carte d'identité des journalistes professionnels (CCIJP) a subi un piratage informatique ayant entraîné la fuite de dizaines de milliers de données personnelles de professionnels. Un jeune homme de 19 ans a été interpellé à Tours.",
+   "pourquoi": "Cet incident met en lumière la vulnérabilité des organismes stockant des données sensibles, faisant courir des risques réels sur la sécurité des journalistes concernés par la fuite.",
+   "a_retenir": [
+    "Fuite de données concernant des milliers de journalistes",
+    "Enquête ouverte par le parquet de Paris",
+    "Interpellation d'un suspect de 19 ans à Tours"
+   ],
+   "notion": {
+    "terme": "Fuite de données",
+    "definition": "Divulgation non autorisée d'informations confidentielles ou personnelles, généralement à la suite d'une cyberattaque ou d'une faille de sécurité informatique."
+   },
+   "nb_medias": 6,
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "\"Cela me met en danger réel\" : pourquoi le vol de données visant la Commission de la carte de presse inquiète de nombreux journalistes",
+     "url": "https://www.franceinfo.fr/economie/medias/cela-me-met-en-danger-reel-pourquoi-le-vol-de-donnees-de-la-commission-de-la-carte-de-presse-inquiete-de-nombreux-journalistes_8341526.html",
+     "langue": "fr",
+     "publie": "2026-12-23T17:16:49Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Cyberattaques en France: des milliers de journalistes exposés après un piratage du site de la CCIJP",
+     "url": "https://www.rfi.fr/fr/france/20261222-cyberattaques-en-france-des-milliers-de-journalistes-expos%C3%A9s-apr%C3%A8s-un-piratage-du-site-de-la-ccijp",
+     "langue": "fr",
+     "publie": "2026-12-22T15:50:25Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Les informations personnelles de milliers de journalistes divulguées après une cyberattaque contre la Commission de la carte de presse",
+     "url": "https://www.lemonde.fr/pixels/article/2026/12/22/les-informations-personnelles-de-milliers-de-journalistes-divulguees-apres-une-cyberattaque-contre-la-commission-de-la-carte-de-presse_6824125_4408997.html",
+     "langue": "fr",
+     "publie": "2026-12-22T13:21:58Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Un suspect interpellé à Tours pour la cyberattaque de la Commission de la carte de presse",
+     "url": "https://www.lefigaro.fr/faits-divers/un-suspect-interpelle-pour-la-cyberattaque-de-la-commission-de-la-carte-de-presse-20261223",
+     "langue": "fr",
+     "publie": "2026-12-23T20:26:11Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Victime d’une cyberattaque, la Commission de la carte de presse reconnaît une fuite de données et appelle les journalistes à la vigilance",
+     "url": "https://www.lemonde.fr/pixels/article/2026/12/22/victime-d-une-cyberattaque-la-commission-de-la-carte-de-presse-reconnait-une-fuite-de-donnees-et-appelle-les-journalistes-a-la-vigilance_6824562_4408996.html",
+     "langue": "fr",
+     "publie": "2026-12-22T19:39:22Z"
+    }
+   ]
+  },
+  {
+   "rang": 9,
+   "categorie": "International",
+   "theme": "Culture",
+   "titre": "Disparition à l'âge de 96 ans de la légende du cinéma américain Clint Eastwood",
+   "resume": "L'acteur, réalisateur et producteur américain Clint Eastwood s'est éteint à l'âge de 96 ans. Figure majeure d'Hollywood, il a marqué l'histoire du septième art à travers de nombreux westerns et drames couronnés d'Oscars.",
+   "pourquoi": "C'est un pan entier de l'histoire du cinéma mondial et américain qui disparaît, marquant des décennies de pop culture et d'engagement artistique salué internationalement.",
+   "a_retenir": [
+    "Mort de Clint Eastwood à 96 ans",
+    "Carrière iconique d'acteur et de réalisateur",
+    "Œuvres marquantes dont *Impitoyable* et *Million Dollar Baby*"
+   ],
+   "notion": {
+    "terme": "Auteur",
+    "definition": "Réalisateur de cinéma qui imprime une vision personnelle, des thématiques récurrentes et un style reconnaissable à l'ensemble de son œuvre."
+   },
+   "nb_medias": 10,
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "Le géant du cinéma américain Clint Eastwood est mort à l'âge de 96 ans",
+     "url": "https://www.france24.com/fr/culture/20261223-cinema-hollywood-clint-eastwood-mort-deces-96-ans",
+     "langue": "fr",
+     "publie": "2026-12-23T01:57:43Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Clint Eastwood, légende du cinéma américain, est mort à l’âge de 96 ans",
+     "url": "https://www.lefigaro.fr/cinema/clint-eastwood-geant-de-hollywood-est-mort-a-l-age-de-96-ans-20261223",
+     "langue": "fr",
+     "publie": "2026-12-23T04:36:14Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
+     "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027",
+     "langue": "en",
+     "publie": "2026-12-23T04:01:00Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Clint Eastwood, légende du cinéma américain, est mort à l'âge de 96 ans",
+     "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/clint-eastwood-legende-du-cinema-americain-est-mort-a-l-age-de-96-ans_4074195.html",
+     "langue": "fr",
+     "publie": "2026-12-23T05:19:26Z"
+    },
+    {
+     "media": "The New York Times",
+     "titre": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
+     "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+     "langue": "en",
+     "publie": "2026-12-23T01:36:34Z"
+    }
+   ]
+  },
+  {
+   "rang": 10,
+   "categorie": "International",
+   "theme": "Justice",
+   "titre": "Procès de la mort de Diego Maradona : de lourdes peines de prison pour les soignants",
+   "resume": "Un tribunal argentin a condamné trois principaux professionnels de santé à des peines de prison allant de huit à dix ans pour homicide par négligence dans le cadre de la mort de la légende du football Diego Maradona.",
+   "pourquoi": "Ce jugement clos un volet judiciaire très médiatisé en Argentine visant à établir les responsabilités médicales et morales dans les conditions ayant conduit à la mort de l'ancien joueur en novembre 2020.",
+   "a_retenir": [
+    "Peines de 10, 9 et 8 ans prononcées",
+    "Reconnus coupables de négligence",
+    "Décès survenu en novembre 2020"
+   ],
+   "notion": {
+    "terme": "Homicide par négligence",
+    "definition": "Infraction pénale consistant à causer la mort d'autrui par maladresse, imprudence, inattention ou manquement à une obligation de sécurité."
+   },
+   "nb_medias": 12,
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Des peines allant de huit à dix ans de prison pour les trois principaux accusés dans le procès de la mort de Diego Maradona",
+     "url": "https://www.franceinfo.fr/sports/foot/mort-de-diego-maradona/des-peines-allant-de-huit-a-dix-ans-de-prison-pour-les-trois-principaux-accuses-dans-le-proces-de-la-mort-de-diego-maradona_8340347.html",
+     "langue": "fr",
+     "publie": "2026-12-22T16:05:02Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Maradona's personal doctor sentenced to 10 years in prison",
+     "url": "https://www.dw.com/en/maradona-s-personal-doctor-sentenced-to-10-years-in-prison/a-80280952",
+     "langue": "en",
+     "publie": "2026-12-22T16:46:00Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Procès de la mort du footballeur Diego Maradona: dix, neuf et huit ans de prison pour les trois professionnels de santé",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-proc%C3%A8s-de-la-mort-du-footballeur-diego-maradona-dix-neuf-et-huit-ans-de-prison-pour-les-trois-professionnels-de-sant%C3%A9",
+     "langue": "fr",
+     "publie": "2026-12-22T15:51:59Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "🔴 Mort de Maradona : jusqu'à 10 ans de prison pour homicide par négligence à l'encontre de ses médecins",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261222-proc%C3%A8s-maradona-la-justice-rend-son-verdict-sur-les-responsabilit%C3%A9s-dans-la-mort-du-pibe-de-oro",
+     "langue": "fr",
+     "publie": "2026-12-22T05:13:48Z"
+    },
+    {
+     "media": "Financial Times",
+     "titre": "Diego Maradona medical team sentenced to prison for role in footballer’s death",
+     "url": "https://www.ft.com/content/e443f5ba-ea74-4c92-9c3e-eb5efdc6cc8d?syn-25a6b1a6=1",
+     "langue": "en",
+     "publie": "2026-12-22T19:11:55Z"
+    }
+   ]
+  }
+ ]
+}

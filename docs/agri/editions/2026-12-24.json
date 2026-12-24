@@ -1,0 +1,393 @@
+{
+ "version": 1,
+ "rubrique": "agri",
+ "date": "2026-12-24",
+ "titre": "Édition du jeudi 24 décembre 2026",
+ "jour": "jeudi",
+ "speciale": false,
+ "periode": {
+  "debut": "2026-12-22T04:00:00Z",
+  "fin": "2026-12-24T05:15:16Z",
+  "texte": "du mardi 22 décembre à 5 h au jeudi 24 décembre à 6 h"
+ },
+ "generee_le": "2026-12-24T05:15:16Z",
+ "mode": "ia",
+ "modele": "gemini-3.5-flash-lite",
+ "accroche": "Entre la trêve commerciale entre les États-Unis et la Chine, les tensions douanières sur les produits laitiers à l'OMC et les difficultés persistantes des éleveurs face aux sécheresses et aux coûts, les marchés agricoles abordent la fin d'année sous le signe de l'incertitude.",
+ "avertissement": null,
+ "stats": {
+  "articles": 236,
+  "medias": 22,
+  "envoyes_ia": 236
+ },
+ "infos": [
+  {
+   "rang": 1,
+   "categorie": "International",
+   "theme": "Commerce international",
+   "titre": "Les États-Unis et la Chine prolongent leur trêve commerciale jusqu'en juillet 2027",
+   "resume": "Les États-Unis et la Chine ont convenu de prolonger leur trêve commerciale de six mois, jusqu'au 10 juillet 2027. Pékin maintient ainsi son engagement à accroître ses achats de produits agricoles américains tandis que les surtaxes douanières restent suspendues.",
+   "pourquoi": "Cette décision offre un répit aux agriculteurs américains, notamment les producteurs de céréales et de soja, en garantissant un débouché stable sur le marché chinois et en évitant une escalade tarifaire préjudiciable aux flux mondiaux.",
+   "a_retenir": [
+    "Trêve prolongée jusqu'au 10 juillet 2027.",
+    "Maintien des engagements d'achats agricoles chinois.",
+    "Suspension des hausses de droits de douane."
+   ],
+   "notion": {
+    "terme": "Guerre commerciale",
+    "definition": "Conflit économique caractérisé par l'instauration réciproque de barrières douanières et de taxes entre pays pour protéger leurs marchés intérieurs."
+   },
+   "nb_medias": 1,
+   "sources": [
+    {
+     "media": "Farm Progress",
+     "titre": "U.S., China to extend trade truce by six months, Bessent says",
+     "url": "https://www.farmprogress.com/farm-policy/u-s-china-to-extend-trade-truce-by-six-months-bessent-says",
+     "langue": "en",
+     "publie": "2026-12-23T22:23:17Z"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "categorie": "International",
+   "theme": "Commerce international",
+   "titre": "L'Union européenne saisit l'OMC contre les droits de douane chinois sur le lait",
+   "resume": "L'Union européenne a officiellement engagé une procédure à l'Organisation mondiale du commerce (OMC) pour contester les droits de douane jugés « injustifiés » imposés par Pékin sur certains produits laitiers européens. En réponse, la Chine a promis de défendre fermement ses intérêts.",
+   "pourquoi": "Cette procédure touche directement les exportateurs européens de fromages et de crème, dont les volumes vers la Chine reculent, fragilisant des filières laitières européennes déjà confrontées à une vive concurrence.",
+   "a_retenir": [
+    "Procédure de l'UE lancée à l'OMC fin décembre 2026.",
+    "Cibles : les droits de douane chinois sur des produits laitiers européens.",
+    "La Chine conteste et promet de défendre ses intérêts."
+   ],
+   "notion": {
+    "terme": "Organisation mondiale du commerce (OMC)",
+    "definition": "Institution internationale qui règle les différends commerciaux entre les États et veille au respect des accords de libre-échange."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "Web-agri",
+     "titre": "Produits laitiers UE : la Chine veut « défendre fermement » ses intérêts à l'OMC",
+     "url": "https://www.web-agri.fr/exportations/article/907769/produits-laitiers-ue-la-chine-veut-defendre-fermement-ses-interets-a-l-omc",
+     "langue": "fr",
+     "publie": "2026-12-22T09:12:00Z"
+    },
+    {
+     "media": "FoodNavigator",
+     "titre": "EU takes China to World Trade Organization over dairy tariffs",
+     "url": "https://www.dairyreporter.com/Article/2026/12/23/eu-takes-china-to-world-trade-organization-over-dairy-tariffs/",
+     "langue": "en",
+     "publie": "2026-12-23T12:03:03Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Droits de douane sur les produits laitiers européens : Pékin promet de «défendre fermement» ses intérêts devant l’OMC",
+     "url": "https://www.lefigaro.fr/conjoncture/droits-de-douane-sur-les-produits-laitiers-europeens-pekin-promet-de-defendre-fermement-ses-interets-devant-l-omc-20261222",
+     "langue": "fr",
+     "publie": "2026-12-22T08:18:02Z"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "categorie": "France",
+   "theme": "Santé animale & végétale",
+   "titre": "Betteraves : consultation publique sur la réintroduction controversée de la flupyradifurone",
+   "resume": "L'Anses a ouvert le 21 décembre une consultation publique, jusqu'au 12 janvier 2027, sur un projet de dérogation autorisant l'utilisation de la flupyradifurone sur les semences de betteraves à sucre. Cette exception à l'interdiction française susitse une vive controverse auprès des associations écologistes.",
+   "pourquoi": "Ce projet oppose la défense des rendements des producteurs de betteraves face aux ravageurs et la protection des insectes pollinisateurs, ravivant le débat sur l'usage des pesticides dits « tueurs d'abeilles ».",
+   "a_retenir": [
+    "Consultation publique ouverte par l'Anses jusqu'au 12 janvier 2027.",
+    "Concerne le traitement des semences de betteraves à sucre.",
+    "Mesure dérogatoire prévue par la loi d'urgence agricole."
+   ],
+   "notion": {
+    "terme": "Anses",
+    "definition": "Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail, chargée notamment d'évaluer les risques liés aux pesticides."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Flupyradifurone : une consultation publique avant la réautorisation en betteraves",
+     "url": "https://www.terre-net.fr/betterave/article/907775/flupyradifurone-une-consultation-publique-avant-la-reautorisation-en-betteraves",
+     "langue": "fr",
+     "publie": "2026-12-22T09:57:00Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "Flupyradifurone et betterave : une consultation publique ouverte jusqu’au 12 janvier 2027",
+     "url": "https://www.reussir.fr/articles/flupyradifurone-en-betterave-une-consultation-publique-ouverte-jusquau-12-janvier-2027",
+     "langue": "fr",
+     "publie": "2026-12-23T14:50:04Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Le projet d’avis portant dérogation d’usage d’un insecticide « tueur d’abeilles » suscite la controverse",
+     "url": "https://www.lemonde.fr/planete/article/2026/12/23/le-projet-d-avis-portant-derogation-d-usage-d-un-insecticide-tueur-d-abeilles-suscite-la-controverse_6824916_3244.html",
+     "langue": "fr",
+     "publie": "2026-12-23T18:29:43Z"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "categorie": "France",
+   "theme": "Élevage & viande",
+   "titre": "Dermatose nodulaire contagieuse : allègement des restrictions dans le Sud-Ouest au 1er janvier",
+   "resume": "Le ministère de l'Agriculture a annoncé le passage en zone de surveillance assouplie dans le Sud-Ouest à compter du 1er janvier 2027, un an après le pic de la crise de la dermatose nodulaire contagieuse bovine (DNC). Cette évolution fait suite aux campagnes de revaccination et doit permettre aux éleveurs de retrouver plus de liberté dans les mouvements de bestiaux.",
+   "pourquoi": "Ces assouplissements allègent les charges logistiques et financières des éleveurs bovins concernés et constituent une étape clé pour retrouver progressivement le statut sanitaire « indemne ».",
+   "a_retenir": [
+    "Entrée en vigueur des assouplissements le 1er janvier 2027.",
+    "Concerne les départements du Sud-Ouest (dont le Gers).",
+    "Objectif : regagner le statut sanitaire indemne de DNC."
+   ],
+   "notion": {
+    "terme": "Statut indemne",
+    "definition": "Reconnaissance officielle qu'un territoire est totalement débarrassé d'une maladie animale contagieuse, facilitant le commerce des animaux."
+   },
+   "nb_medias": 4,
+   "sources": [
+    {
+     "media": "Réussir",
+     "titre": "Dermatose nodulaire contagieuse bovine (DNC) : des assouplissements des restrictions aux mouvements de bovins prévus dans le Sud-Ouest à partir du 1er janvier 2027",
+     "url": "https://www.reussir.fr/articles/dermatose-nodulaire-contagieuse-bovine-dnc-quelles-evolutions-pour-les-mouvements-de",
+     "langue": "fr",
+     "publie": "2026-12-22T13:48:50Z"
+    },
+    {
+     "media": "Web-agri",
+     "titre": "Dermatose bovine : début d'une phase de surveillance en 2027 pour retrouver le statut « indemne »",
+     "url": "https://www.web-agri.fr/epizooties/article/907795/debut-d-une-phase-de-surveillance-en-2027-pour-retrouver-le-statut-indemne",
+     "langue": "fr",
+     "publie": "2026-12-22T15:00:00Z"
+    },
+    {
+     "media": "Sud Ouest",
+     "titre": "Dermatose nodulaire contagieuse : les restrictions des mouvements bovins s’assouplissent dans le Sud-Ouest après la campagne de revaccination",
+     "url": "https://www.sudouest.fr/economie/agriculture/dermatose-nodulaire-contagieuse-les-restrictions-des-mouvements-bovins-s-assouplissent-dans-le-sud-ouest-apres-la-campagne-de-revaccination-32008129.php",
+     "langue": "fr",
+     "publie": "2026-12-22T13:32:58Z"
+    },
+    {
+     "media": "La Dépêche",
+     "titre": "Dermatose nodulaire contagieuse : les restrictions s’allègent dans le Gers, la vaccination prendra fin le 31 décembre",
+     "url": "https://www.ladepeche.fr/2026/12/23/dermatose-nodulaire-contagieuse-les-restrictions-sallegent-dans-le-gers-la-vaccination-prendra-fin-le-31-decembre-13717411.php",
+     "langue": "fr",
+     "publie": "2026-12-23T13:30:03Z"
+    }
+   ]
+  },
+  {
+   "rang": 5,
+   "categorie": "France",
+   "theme": "Prix alimentaires & distribution",
+   "titre": "Tensions sur les prix : Intermarché suspend des commandes de grandes multinationales",
+   "resume": "La centrale d'achat européenne d'Intermarché et de Netto a annoncé la suspension des commandes de certains produits de grandes multinationales (Danone, Mondelez, Kronenbourg, etc.) en raison de désaccords profonds sur les tarifs. Cette décision intervient dans un contexte d'inflation alimentaire persistante.",
+   "pourquoi": "Ce rapport de force entre la grande distribution et les géants de l'agroalimentaire pèse sur la composition des rayons et vise à limiter la répercussion des hausses de prix sur les consommateurs.",
+   "a_retenir": [
+    "Annonce faite fin décembre 2026 par la centrale d'achat d'Intermarché.",
+    "Produits visés : marques de grands groupes multinationaux.",
+    "Motif : désaccords sur les négociations tarifaires."
+   ],
+   "notion": {
+    "terme": "Centrale d'achat",
+    "definition": "Structure qui négocie en gros les prix et les conditions d'achat auprès des fournisseurs pour le compte de plusieurs enseignes de distribution."
+   },
+   "nb_medias": 1,
+   "sources": [
+    {
+     "media": "Le Figaro",
+     "titre": "Des produits Danone, Magnum, Mondelez et Kronenbourg bientôt plus en rayons chez Intermarché",
+     "url": "https://www.lefigaro.fr/conso/des-produits-danone-magnum-mondelez-et-kronenbourg-bientot-plus-en-rayons-chez-intermarche-20261223",
+     "langue": "fr",
+     "publie": "2026-12-23T15:47:57Z"
+    }
+   ]
+  },
+  {
+   "rang": 6,
+   "categorie": "International",
+   "theme": "Céréales & oléagineux",
+   "titre": "Céréales et soja : repli des cours à Chicago et Euronext face au calme des marchés",
+   "resume": "Les cours du blé et du maïs ont poursuivi leur correction ou tourné au ralenti à l'approche des fêtes de fin d'année, le blé Euronext oscillant autour de 235 à 240 €/t. À Chicago, le soja et le blé ont également enregistré des pertes notables malgré les craintes climatiques au Brésil.",
+   "pourquoi": "Ce ralentissement s'explique par la faiblesse de l'activité commerciale avant la trêve de Noël et des conditions d'approvisionnement jugées globalement confortables par les opérateurs mondiaux.",
+   "a_retenir": [
+    "Blé Euronext stabilisé sous les 240 €/t.",
+    "Baisse marquée du soja et du blé sur le marché de Chicago (CBOT).",
+    "Marchés pénalisés par un net ralentissement de l'activité."
+   ],
+   "notion": {
+    "terme": "Cours boursier",
+    "definition": "Prix d'une matière première agricole fixé en temps réel sur un marché à terme (comme Euronext ou le CBOT) en fonction de l'offre et de la demande."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Les céréales repartent à la hausse à Chicago",
+     "url": "https://www.terre-net.fr/prix-des-cereales/article/907770/les-cereales-repartent-a-la-hausse-a-chicago",
+     "langue": "fr",
+     "publie": "2026-12-22T08:00:00Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Le blé Euronext reprend son souffle sous les 240 €/t",
+     "url": "https://www.terre-net.fr/prix-des-cereales/article/907790/le-ble-euronext-reprend-son-souffle-sous-les-240-t",
+     "langue": "fr",
+     "publie": "2026-12-22T13:10:00Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Le blé et le soja subissent des pertes marquées à Chicago",
+     "url": "https://www.terre-net.fr/prix-des-cereales/article/907819/le-ble-et-le-soja-subissent-des-pertes-marquees-a-chicago",
+     "langue": "fr",
+     "publie": "2026-12-23T08:30:00Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "Marché des céréales du 22 décembre 2026 – Baisse générale des cours en blé et en maïs sur le CBOT comme sur Euronext",
+     "url": "https://www.reussir.fr/articles/marche-des-cereales-du-22-decembre-2026-baisse-generale-des-cours-en-ble-et-en-mais-sur-le",
+     "langue": "fr",
+     "publie": "2026-12-23T09:11:41Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Le blé Euronext regagne timidement les 235 €/t",
+     "url": "https://www.terre-net.fr/prix-des-cereales/article/907831/le-ble-euronext-regagne-timidement-les-235-t",
+     "langue": "fr",
+     "publie": "2026-12-23T13:10:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 7,
+   "categorie": "France",
+   "theme": "Élevage & viande",
+   "titre": "Crise de la filière porcine : les éleveurs français alertent sur une production à perte",
+   "resume": "La filière porcine française tire de nouveau la sonnette d'alarme en cette fin d'année 2026, déclarant produire à perte face à la faiblesse des prix payés aux producteurs et à la hausse des charges. Les éleveurs réclament des soutiens urgents pour éviter un effet domino sur les abattoirs locaux.",
+   "pourquoi": "Cette situation critique menace la pérennité des exploitations porcines tricolores, prises en étau entre la hausse des coûts de production et la concurrence des importations européennes.",
+   "a_retenir": [
+    "Appel à l'aide lancé en décembre 2026 par les producteurs de porcs français.",
+    "Constat partagé : une production réalisée à perte.",
+    "Risque de répercussion sur l'aval et les abattoirs régionaux."
+   ],
+   "notion": {
+    "terme": "Prix payé au producteur",
+    "definition": "Tarif perçu par l'agriculteur pour la vente de sa production brute, souvent négocié ou indexé sur les tendances des marchés de gros."
+   },
+   "nb_medias": 1,
+   "sources": [
+    {
+     "media": "Réussir",
+     "titre": "Filière porcine : l'appel à l'aide des producteurs de porcs français, « on produit à perte ! »",
+     "url": "https://www.reussir.fr/articles/filiere-porcine-lappel-laide-des-producteurs-de-porcs-francais-produit-perte",
+     "langue": "fr",
+     "publie": "2026-12-22T12:50:42Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "Abattoir : le porc, poids lourd discret de l'abattoir d'Issoire",
+     "url": "https://www.reussir.fr/articles/abattoir-le-porc-poids-lourd-discret-de-labattoir-dissoire",
+     "langue": "fr",
+     "publie": "2026-12-23T08:20:23Z"
+    }
+   ]
+  },
+  {
+   "rang": 8,
+   "categorie": "France",
+   "theme": "Climat & récoltes",
+   "titre": "Sécheresse 2026 : les éleveurs face à la flambée du prix des fourrages et des stocks",
+   "resume": "Après un été 2026 marqué par une sécheresse historique, l'alimentation des troupeaux reste une source d'inquiétude majeure pour les éleveurs français. La raréfaction de l'offre de fourrages et de paille pousse les prix à des niveaux difficilement soutenables pour les exploitations.",
+   "pourquoi": "La hausse des coûts d'alimentation pèse lourdement sur la rentabilité des élevages bovins et ovins, fragilisant des trésoreries déjà épuisées par les aléas climatiques répétés.",
+   "a_retenir": [
+    "Conséquence directe de la sécheresse estivale de 2026.",
+    "Forte raréfaction et cherté de la paille et des fourrages.",
+    "Menace directe sur l'équilibre financier de nombreux élevages."
+   ],
+   "notion": {
+    "terme": "Fourrage",
+    "definition": "Aliments grossiers (herbe, foin, ensilage) récoltés pour nourrir les animaux d'élevage (bovins, ovins, caprins)."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "La France Agricole",
+     "titre": "Fourrages : « À ce prix-là, mieux vaut acheter de la paille »",
+     "url": "https://www.lafranceagricole.fr/prairies-et-fourrages/article/907771/fourrages-a-ce-prix-la-mieux-vaut-acheter-de-la-paille",
+     "langue": "fr",
+     "publie": "2026-12-22T09:33:00Z"
+    },
+    {
+     "media": "Sud Ouest",
+     "titre": "Face à la sécheresse historique 2026 : « Beaucoup ne survivront pas à deux années comme celle-là »",
+     "url": "https://www.sudouest.fr/economie/agriculture/face-a-la-secheresse-historique-2026-beaucoup-ne-survivront-pas-a-deux-annees-comme-celle-la-31919572.php",
+     "langue": "fr",
+     "publie": "2026-12-22T17:30:00Z"
+    },
+    {
+     "media": "Sud Ouest",
+     "titre": "Pays basque. « En donnant un peu moins d’aliments, les animaux produisent beaucoup moins » : inflation, sécheresse, et gestion de l’eau, le sort des agriculteurs après une année infernale",
+     "url": "https://www.sudouest.fr/economie/agriculture/pays-basque-en-donnant-un-peu-moins-d-aliments-les-animaux-produisent-beaucoup-moins-inflation-secheresse-et-gestion-de-l-eau-le-sort-des-agriculteurs-apres-une-annee-infernale-32006120.php",
+     "langue": "fr",
+     "publie": "2026-12-23T18:24:23Z"
+    }
+   ]
+  },
+  {
+   "rang": 9,
+   "categorie": "International",
+   "theme": "Sécurité alimentaire",
+   "titre": "Pêche du krill en Antarctique : la grande distribution pointée du doigt pour son impact",
+   "resume": "Un rapport récent met en lumière l'essor de la pêche intensive du krill en Antarctique par des navires-usines chinois et norvégiens. Ce petit crustacé, maillon indispensable de la chaîne alimentaire marine qui nourrit notamment les baleines et les poissons, est transformé pour l'aquaculture et les compléments alimentaires, tandis que la grande distribution est interpellée sur ses approvisionnements.",
+   "pourquoi": "L'intensification de cette pêche menace les équilibres écologiques fragiles des écosystèmes austraux et interroge la responsabilité des acheteurs de la filière agroalimentaire et de la grande distribution.",
+   "a_retenir": [
+    "Cible principale : les navires-usines asiatiques et norvégiens.",
+    "Krill principalement utilisé pour nourrir les saumons d'élevage.",
+    "Risque majeur pour les baleines et la vie sous-marine."
+   ],
+   "notion": {
+    "terme": "Aquaculture",
+    "definition": "Elevage d'organismes aquatiques (poissons, crustacés, mollusques) nécessitant souvent des farines et des huiles animales ou marines pour l'alimentation."
+   },
+   "nb_medias": 1,
+   "sources": [
+    {
+     "media": "Libération",
+     "titre": "A qui profite le krill ? Comment la pêche de ce crustacé, qui nourrit les saumons d’élevage, menace les baleines et la vie sous-marine",
+     "url": "https://www.liberation.fr/environnement/biodiversite/a-qui-profite-le-krill-comment-la-peche-de-ce-crustace-qui-nourrit-les-saumons-delevage-menace-les-baleines-et-la-vie-sous-marine-20261223_6FLREQ4OT5C6HMJNTFR6W6VFBY/",
+     "langue": "fr",
+     "publie": "2026-12-23T06:23:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 10,
+   "categorie": "France",
+   "theme": "Vins & spiritueux",
+   "titre": "Fraude aux vins du Rhône : le procès géant de l'affaire Raphaël Michel fixé au printemps 2027",
+   "resume": "L'affaire de la fraude massive portant sur 480 000 hectolitres de vins du Rhône (AOC Côtes-du-Rhône et Châteauneuf-du-Pape) s'apprête à être jugée au printemps 2027 devant le tribunal de Carpentras, dix ans après les faits.",
+   "pourquoi": "Ce procès attendu doit faire la lumière sur l'un des plus grands scandales de tromperie de la filière viticole, qui avait lourdement entaché la réputation des appellations concernées et pénalisé l'économie locale.",
+   "a_retenir": [
+    "Audience programmée au printemps 2027 à Carpentras.",
+    "Volume concerné : 480 000 hectolitres (fraude géante).",
+    "Concerne les appellations Côtes-du-Rhône et Châteauneuf-du-Pape."
+   ],
+   "notion": {
+    "terme": "Appellation d'Origine Protégée (AOP)",
+    "definition": "Signe européen garantissant que le produit a été élaboré dans une zone géographique précise selon un savoir-faire reconnu et un cahier des charges strict."
+   },
+   "nb_medias": 1,
+   "sources": [
+    {
+     "media": "Vitisphere",
+     "titre": "La fraude aux 480 000 hl de vins du Rhône en procès en 2027 ! Bientôt la lumière sur l’affaire Raphaël Michel ?",
+     "url": "https://www.vitisphere.com/actualite-107927-la-fraude-aux-480-000-hl-de-vins-du-rhone-a-une-date-de-proces-bientot-la-lumiere-sur-laffaire-raphael-michel-.html",
+     "langue": "fr",
+     "publie": "2026-12-22T05:00:00Z"
+    }
+   ]
+  }
+ ]
+}
