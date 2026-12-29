@@ -1,0 +1,425 @@
+{
+ "version": 1,
+ "rubrique": "actu",
+ "date": "2026-12-29",
+ "titre": "Édition du mardi 29 décembre 2026",
+ "jour": "mardi",
+ "speciale": false,
+ "periode": {
+  "debut": "2026-12-24T04:00:00Z",
+  "fin": "2026-12-29T06:01:00Z",
+  "texte": "du jeudi 24 décembre à 5 h au mardi 29 décembre à 7 h"
+ },
+ "generee_le": "2026-12-29T06:01:00Z",
+ "mode": "ia",
+ "modele": "gemini-3.5-flash-lite",
+ "accroche": "Entre tensions géopolitiques exacerbées à Cuba et au Proche-Orient, avancées thérapeutiques majeures en France et drames humanitaires en série, cette fin d'année 2026 est marquée par de fortes turbulences internationales et nationales.",
+ "avertissement": null,
+ "stats": {
+  "articles": 3389,
+  "medias": 15,
+  "envoyes_ia": 600
+ },
+ "infos": [
+  {
+   "rang": 1,
+   "categorie": "International",
+   "theme": "Conflits & diplomatie",
+   "titre": "Frappes américaines sur Cuba et réunion d'urgence de l'ONU",
+   "resume": "L'armée américaine a mené une frappe de précision ordonnée par le président Donald Trump contre une installation militaire et un programme de drones dans le port de La Havane. Le président cubain a affirmé que le pays ne se rendrait pas face à cette agression, tandis que le Conseil de sécurité des Nations unies s'apprête à tenir une réunion d'urgence ce mardi.",
+   "pourquoi": "Cette action militaire marque une escalade majeure de la pression américaine sur l'île communiste, ravivant les craintes de confrontations régionales et provoquant l'inquiétude de nombreux élus américains.",
+   "a_retenir": [
+    "Frappe menée par les États-Unis sur le port de La Havane",
+    "Réunion d'urgence du Conseil de sécurité de l'ONU prévue ce mardi"
+   ],
+   "notion": {
+    "terme": "Conseil de sécurité de l'ONU",
+    "definition": "Organe principal des Nations unies chargé du maintien de la paix et de la sécurité internationale, doté du pouvoir de prendre des décisions contraignantes pour les États membres."
+   },
+   "nb_medias": 10,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "DIRECT - Frappes américaines sur Cuba: le Conseil de sécurité de l'ONU tiendra une réunion d'urgence ce mardi",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-les-%C3%A9tats-unis-ont-lanc%C3%A9-une-frappe-de-pr%C3%A9cision-contre-cuba-selon-le-pr%C3%A9sident-donald-trump",
+     "langue": "fr",
+     "publie": "2026-12-28T07:27:36Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "EN DIRECT - Frappes américaines à Cuba : une réunion d’urgence du Conseil de sécurité de l’ONU organisée mardi après-midi",
+     "url": "https://www.lefigaro.fr/international/en-direct-cuba-les-etats-unis-lance-une-premiere-frappe-a-la-havane-et-menacent-d-une-attaque-plus-puissante-20261228",
+     "langue": "fr",
+     "publie": "2026-12-28T09:37:02Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Trump says US military launched strike on Cuba",
+     "url": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103",
+     "langue": "en",
+     "publie": "2026-12-28T07:36:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "categorie": "International",
+   "theme": "Conflits & diplomatie",
+   "titre": "Poutine reconnaît qu'un missile russe a violé l'espace aérien finlandais",
+   "resume": "Cinq jours après l'interception d'un engin volant au-dessus du centre de la Finlande, identifié comme un missile de croisière russe Kh-101 chargé d'explosifs, le président russe Vladimir Poutine a reconnu la responsabilité de la Russie lors d'un échange téléphonique avec son homologue Alexander Stubb. Le Kremlin a invoqué une défaillance technique.",
+   "pourquoi": "Cette intrusion dans l'espace aérien d'un pays membre de l'OTAN constitue un incident grave et inédit depuis la Seconde Guerre mondiale, suscitant de vives réactions diplomatiques en Europe.",
+   "a_retenir": [
+    "Un missile de croisière russe Kh-101 abattu en Finlande le 23 décembre",
+    "Vladimir Poutine évoque une défaillance technique et présente ses excuses"
+   ],
+   "notion": {
+    "terme": "Espace aérien souverain",
+    "definition": "Zone atmosphérique surplombant le territoire terrestre et les eaux territoriales d'un État, sur laquelle celui-ci exerce une souveraineté exclusive."
+   },
+   "nb_medias": 8,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Finlande: l'engin abattu mercredi était «probablement» un missile russe transportant des explosifs",
+     "url": "https://www.rfi.fr/fr/europe/20261225-finlande-l-engin-abattu-mercredi-%C3%A9tait-tr%C3%A8s-probablement-un-missile-russe-transportant-des-explosifs",
+     "langue": "fr",
+     "publie": "2026-12-25T12:50:23Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "L'engin volant abattu en Finlande était bien un missile russe Kh-101, confirme l'enquête technique",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-engin-volant-abattu-en-finlande-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_8346299.html",
+     "langue": "fr",
+     "publie": "2026-12-27T19:38:57Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Finlande : Poutine admet une \"défaillance technique\" après qu'un missile russe a été abattu",
+     "url": "https://www.france24.com/fr/europe/20261228-finlande-poutine-admet-d%C3%A9faillance-technique-apr%C3%A8s-missile-russe-abattu-russie-guerre",
+     "langue": "fr",
+     "publie": "2026-12-28T16:21:01Z"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "categorie": "France",
+   "theme": "Santé",
+   "titre": "Accord pour un accès accéléré au Rasonque contre le cancer du pancréas",
+   "resume": "À la suite d'une forte mobilisation citoyenne et d'une pression accrue du gouvernement français, le laboratoire américain Revolution Medicines a accepté de déposer une demande d'accès précoce pour le Rasonque. Ce nouveau traitement contre le cancer du pancréas métastatique, qui double la durée médiane de survie, pourrait être disponible en France dès janvier.",
+   "pourquoi": "Ce médicament représente un espoir immense pour les patients atteints d'un des cancers les plus redoutables et illustre les enjeux de l'accès rapide aux innovations thérapeutiques.",
+   "a_retenir": [
+    "Annonce faite par Emmanuel Macron le 24 décembre 2026",
+    "Traitement destiné aux patients atteints d'un cancer du pancréas métastatique"
+   ],
+   "notion": {
+    "terme": "Accès précoce",
+    "definition": "Procédure dérogatoire permettant à des patients atteints de maladies graves ou rares de bénéficier de médicaments innovants avant leur autorisation de mise sur le marché officielle."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Emmanuel Macron annonce que le Rasonque, nouveau traitement contre le cancer du pancréas, pourrait être disponible \"dès janvier\"",
+     "url": "https://www.franceinfo.fr/sante/cancer/emmanuel-macron-annonce-que-le-rasonque-nouveau-traitement-contre-le-cancer-du-pancreas-pourrait-etre-disponible-des-janvier-apres-l-engagement-du-laboratoire-pour-un-acces-accelere_8343161.html",
+     "langue": "fr",
+     "publie": "2026-12-24T16:08:00Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Cancer du pancréas : Emmanuel Macron annonce un accord pour «un accès accéléré» au nouveau traitement Rasonque en France",
+     "url": "https://sante.lefigaro.fr/cancer-du-pancreas-le-gouvernement-accentue-sa-pression-sur-le-laboratoire-du-rasonque-pour-un-acces-precoce-a-son-traitement-20261224",
+     "langue": "fr",
+     "publie": "2026-12-24T16:30:14Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "\"Je n'arrive pas à réaliser\" : Valérie Paecht, atteinte d'un cancer du pancréas, va recevoir un accès accéléré au Rasonque",
+     "url": "https://www.franceinfo.fr/sante/cancer/je-n-arrive-pas-a-realiser-valerie-paecht-atteinte-d-un-cancer-du-pancreas-va-recevoir-un-acces-accelere-au-rasonque_8343386.html",
+     "langue": "fr",
+     "publie": "2026-12-24T19:41:16Z"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "categorie": "International",
+   "theme": "Conflits & diplomatie",
+   "titre": "Frappe israélienne ciblée au Liban et mort d'un haut responsable du Hezbollah",
+   "resume": "L'armée israélienne a mené une frappe dans la banlieue sud de Beyrouth qui a coûté la vie à Bilal Abou Issa, présenté comme le chef militaire du Hezbollah. En représailles, le mouvement pro-iranien a un temps bloqué les accès à l'aéroport de Beyrouth et menacé la région de lourdes conséquences, tandis que de nouveaux bombardements ont touché l'est du Liban.",
+   "pourquoi": "Cette élimination accroît considérablement les tensions au Proche-Orient et menace la stabilité fragile du Liban, pris en étau dans la crise politique et militaire.",
+   "a_retenir": [
+    "Mort de Bilal Abou Issa, chef militaire du Hezbollah",
+    "Frappes israéliennes dans le sud de Beyrouth et dans l'est du Liban"
+   ],
+   "notion": {
+    "terme": "Guerre asymétrique",
+    "definition": "Conflit opposant des forces armées régulières à des groupements armés non étatiques utilisant des tactiques de guérilla ou des frappes ciblées."
+   },
+   "nb_medias": 12,
+   "sources": [
+    {
+     "media": "Le Figaro",
+     "titre": "Le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne à Beyrouth",
+     "url": "https://www.lefigaro.fr/international/le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne-au-sud-de-beyrouth-20261227",
+     "langue": "fr",
+     "publie": "2026-12-27T05:03:33Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Israel kills Hezbollah chief of staff in strike south of Beirut",
+     "url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524",
+     "langue": "en",
+     "publie": "2026-12-27T06:17:00Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Au Liban, le Hezbollah annonce la mort de son chef militaire, Bilal Abou Issa, dans un bombardement d’Israël au sud de Beyrouth ; l’est du pays également touché par des frappes",
+     "url": "https://www.lemonde.fr/international/article/2026/12/27/liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-d-israel-au-sud-de-beyrouth_6825664_3210.html",
+     "langue": "fr",
+     "publie": "2026-12-27T05:02:32Z"
+    }
+   ]
+  },
+  {
+   "rang": 5,
+   "categorie": "International",
+   "theme": "Politique",
+   "titre": "Le mouvement étudiant remporte la présidentielle en Serbie",
+   "resume": "Radomir Saicic, un professeur de chimie de 65 ans novice en politique et candidat de la Liste étudiante, a remporté l'élection présidentielle en Serbie dès le premier tour avec près de 85 % des voix. Ce scrutin s'est déroulé un mois après la victoire historique du mouvement étudiant aux élections législatives.",
+   "pourquoi": "Cette élection confirme la percée politique de la société civile et marque un tournant démocratique majeur dans la vie politique serbe.",
+   "a_retenir": [
+    "Radomir Saicic élu président avec environ 85 % des suffrages",
+    "Victoire de la Liste étudiante après son succès aux législatives d'octobre"
+   ],
+   "notion": {
+    "terme": "Société civile",
+    "definition": "Ensemble des organisations, associations et citoyens qui agissent en dehors du cadre strictement gouvernemental et partisan pour influencer la vie publique."
+   },
+   "nb_medias": 8,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Serbie: le candidat des étudiants Radomir Saicic donné vainqueur de l'élection présidentielle",
+     "url": "https://www.rfi.fr/fr/europe/20261227-pr%C3%A9sidentielle-en-serbie-le-candidat-des-%C3%A9tudiants-radomir-saicic-revendique-la-victoire",
+     "langue": "fr",
+     "publie": "2026-12-27T20:29:26Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Serbie : Radomir Saicic, candidat de la Liste étudiante, élu président",
+     "url": "https://www.france24.com/fr/europe/20261227-serbie-la-liste-%C3%A9tudiante-revendique-la-victoire-son-candidat-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
+     "langue": "fr",
+     "publie": "2026-12-27T20:41:15Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Serbie : Radomir Saicic, le candidat des étudiants, élu président dès le premier tour avec 86,6% des voix",
+     "url": "https://www.lefigaro.fr/international/serbie-la-liste-etudiante-revendique-la-victoire-de-son-candidat-radomir-saicic-a-la-presidentielle-20261227",
+     "langue": "fr",
+     "publie": "2026-12-27T20:47:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 6,
+   "categorie": "International",
+   "theme": "Société",
+   "titre": "Bousculade meurtrière avant un concert de Tiakola au Cameroun",
+   "resume": "Un mouvement de foule survenu le samedi 26 décembre à l'entrée du stade militaire de Yaoundé, au Cameroun, avant un concert du rappeur français Tiakola, a causé la mort d'au moins 21 personnes et fait 31 blessés. Face à ce drame lié à des défaillances d'organisation et une affluence excessive, l'artiste a annulé le reste de sa tournée africaine.",
+   "pourquoi": "Cette tragédie met en lumière les graves défaillances de sécurité et de gestion des foules lors de grands évènements culturels sur le continent africain.",
+   "a_retenir": [
+    "Bilan provisoire : 21 morts et 31 blessés à Yaoundé",
+    "Annulation de la tournée africaine du rappeur Tiakola"
+   ],
+   "notion": {
+    "terme": "Mouvement de foule",
+    "definition": "Phénomène de panique ou de pression physique intense dans un espace confiné ou surpeuplé, pouvant provoquer des piétinements mortels."
+   },
+   "nb_medias": 8,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Cameroun: de nombreux morts dans un mouvement de foule avant un concert du rappeur français Tiakola",
+     "url": "https://www.rfi.fr/fr/musique/20261227-cameroun-plusieurs-morts-dans-un-mouvement-de-foule-avant-un-concert-du-rappeur-fran%C3%A7ais-tiakola",
+     "langue": "fr",
+     "publie": "2026-12-27T03:08:03Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Au moins 21 morts et 31 blessés au Cameroun dans une bousculade avant un concert du rappeur Tiakola",
+     "url": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html",
+     "langue": "fr",
+     "publie": "2026-12-27T07:23:29Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Tiakola annule sa tournée africaine après la mort de 21 personnes avant son concert",
+     "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261227-tiakola-annule-sa-tourn%C3%A9e-africaine-apr%C3%A8s-la-mort-de-21-personnes-avant-son-concert",
+     "langue": "fr",
+     "publie": "2026-12-27T21:36:21Z"
+    }
+   ]
+  },
+  {
+   "rang": 7,
+   "categorie": "International",
+   "theme": "Conflits & diplomatie",
+   "titre": "Attaque sanglante de Boko Haram contre l'armée tchadienne",
+   "resume": "Un assaut mené par le groupe jihadiste Boko Haram le 24 décembre dans la région du lac Tchad a coûté la vie à 56 militaires tchadiens, tandis que 145 autres ont été blessés. L'état-major tchadien a affirmé avoir abattu plus de 200 assaillants lors des combats qui ont suivi.",
+   "pourquoi": "Cette attaque illustre la persistance et la dangerosité de la menace jihadiste dans la région sahélienne malgré les opérations militaires en cours.",
+   "a_retenir": [
+    "56 soldats tchadiens tués dans la région du lac Tchad",
+    "Plus de 200 combattants de Boko Haram tués selon l'armée"
+   ],
+   "notion": {
+    "terme": "Insurrection armée",
+    "definition": "Révolte armée menée par un groupe contre l'autorité établie dans le but de déstabiliser l'État ou d'imposer un contrôle territorial."
+   },
+   "nb_medias": 10,
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "Tchad : 56 militaires tués dans des combats avec Boko Haram, selon l'armée",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-56-militaires-tu%C3%A9s-dans-des-combats-avec-boko-haram-selon-l-arm%C3%A9e",
+     "langue": "fr",
+     "publie": "2026-12-26T14:09:53Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Boko Haram attack kills 56 Chadian soldiers, army says",
+     "url": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108",
+     "langue": "en",
+     "publie": "2026-12-26T09:45:00Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Tchad : Déby promet de poursuivre les opérations contre Boko Haram",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-d%C3%A9by-promet-de-poursuivre-les-op%C3%A9rations-contre-boko-haram",
+     "langue": "fr",
+     "publie": "2026-12-26T15:50:08Z"
+    }
+   ]
+  },
+  {
+   "rang": 8,
+   "categorie": "France",
+   "theme": "Économie",
+   "titre": "Fermeture définitive du grand magasin parisien le BHV après 170 ans",
+   "resume": "Le Bazar de l'Hôtel de Ville (BHV), situé rue de Rivoli à Paris, ainsi que sa succursale de Parly 2 dans les Yvelines, ont définitivement fermé leurs portes le dimanche 27 décembre au soir, faute de repreneur. Placé en redressement judiciaire, le magasin historique s'achève après 170 ans d'existence.",
+   "pourquoi": "La disparition de cette enseigne emblématique symbolise les difficultés économiques profondes rencontrées par le secteur du commerce traditionnel en centre-ville.",
+   "a_retenir": [
+    "Fermeture définitive le 27 décembre 2026 à 19h",
+    "Un magasin fondé en 1856 à Paris"
+   ],
+   "notion": {
+    "terme": "Redressement judiciaire",
+    "definition": "Procédure collective ouverte pour une entreprise en cessation des paiements afin de permettre de maintenir son activité, d'apurer son passif et d'assurer son maintien dans l'attente d'un repreneur."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "France: le BHV, emblématique grand magasin de Paris, ferme définitivement ses portes",
+     "url": "https://www.rfi.fr/fr/france/20261227-france-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-d%C3%A9finitivement-ses-portes",
+     "langue": "fr",
+     "publie": "2026-12-27T08:54:58Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Clap de fin pour le BHV de Paris après 170 ans d’existence",
+     "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/clap-de-fin-pour-le-bhv-de-paris-apres-170-ans-d-existence_8346026.html",
+     "langue": "fr",
+     "publie": "2026-12-27T12:41:58Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
+     "langue": "fr",
+     "publie": "2026-12-27T09:56:13Z"
+    }
+   ]
+  },
+  {
+   "rang": 9,
+   "categorie": "International",
+   "theme": "Conflits & diplomatie",
+   "titre": "L'ex-Première ministre Sheikh Hasina bloquée à la frontière du Bangladesh",
+   "resume": "L'ancienne cheffe du gouvernement bangladais Sheikh Hasina, en exil en Inde depuis sa destitution en 2024 et condamnée à mort par contumace pour crimes contre l'humanité, a tenté de regagner son pays par la route. Elle a été refoulée à la frontière terrestre par les autorités de Dacca, qui ont réitéré son mandat d'arrêt immédiat.",
+   "pourquoi": "Cette tentative de retour a provoqué d'importantes tensions et des violences de la part de ses partisans, replongeant le pays dans une instabilité politique aiguë.",
+   "a_retenir": [
+    "Sheikh Hasina bloquée et refoulée à la frontière terrestre",
+    "L'ex-dirigeante est condamnée à mort par contumace au Bangladesh"
+   ],
+   "notion": {
+    "terme": "Exil politique",
+    "definition": "Situation d'une personne contrainte de quitter son pays d'origine pour échapper à des persécutions politiques ou judiciaires."
+   },
+   "nb_medias": 11,
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "Sheikh Hasina, ex-Première ministre du Bangladesh, menacée d'arrestation à son retour",
+     "url": "https://www.france24.com/fr/asie-pacifique/20261227-sheikh-hasina-ex-premi%C3%A8re-ministre-du-bangladesh-menac%C3%A9e-d-arrestation-%C3%A0-son-retour",
+     "langue": "fr",
+     "publie": "2026-12-27T11:53:53Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Bangladesh : Sheikh Hasina, ancienne première ministre exilée en Inde, dit s’être vu interdire l’entrée dans son pays",
+     "url": "https://www.lemonde.fr/international/article/2026/12/28/bangladesh-sheikh-hasina-ancienne-premiere-ministre-exilee-en-inde-declare-vouloir-rentrer-dans-son-pays-pour-retablir-la-democratie_6826039_3210.html",
+     "langue": "fr",
+     "publie": "2026-12-28T07:39:37Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Ousted PM Sheikh Hasina fails to cross into Bangladesh",
+     "url": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475",
+     "langue": "en",
+     "publie": "2026-12-28T02:53:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 10,
+   "categorie": "International",
+   "theme": "Environnement",
+   "titre": "Des inondations et glissements de terrain meurtriers en RDC et en Équateur",
+   "resume": "De violentes intempéries ont frappé plusieurs régions du monde, notamment à Kinshasa en République démocratique du Congo, où des pluies diluviennes ont fait au moins 115 morts et 12 disparus. En Équateur, le phénomène climatique El Niño a provoqué des glissements de terrain meurtriers faisant au moins 17 victimes.",
+   "pourquoi": "Ces catastrophes soulignent la vulnérabilité des populations face aux aléas climatiques extrêmes et aux carences chroniques en infrastructures d'évacuation et de prévention.",
+   "a_retenir": [
+    "Au moins 115 morts à Kinshasa suite à des inondations",
+    "17 morts en Équateur en raison du phénomène El Niño"
+   ],
+   "notion": {
+    "terme": "El Niño",
+    "definition": "Phénomène climatique cyclique caractérisé par des températures anormalement élevées de l'eau dans le Pacifique Sud, entraînant d'importants bouleversements météorologiques mondiaux."
+   },
+   "nb_medias": 9,
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "Au moins 115 morts suite à des pluies et inondations en RD Congo",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-au-moins-115-morts-suite-%C3%A0-des-pluies-et-inondations-en-rd-congo",
+     "langue": "fr",
+     "publie": "2026-12-25T13:32:39Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "En Équateur, des glissements de terrain causés par des pluies diluviennes font plusieurs morts",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-en-%C3%A9quateur-des-glissements-de-terrain-caus%C3%A9s-par-des-pluies-diluviennes-font-plusieurs-morts",
+     "langue": "fr",
+     "publie": "2026-12-26T03:26:22Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "RD Congo : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
+     "url": "https://www.france24.com/fr/afrique/20261225-rd-congo-au-moins-115-morts-12-disparus-apr%C3%A8s-pluies-diluviennes-kinshasa-rechauffement-climatique",
+     "langue": "fr",
+     "publie": "2026-12-25T10:06:10Z"
+    }
+   ]
+  }
+ ]
+}

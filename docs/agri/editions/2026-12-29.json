@@ -1,0 +1,428 @@
+{
+ "version": 1,
+ "rubrique": "agri",
+ "date": "2026-12-29",
+ "titre": "Édition du mardi 29 décembre 2026",
+ "jour": "mardi",
+ "speciale": false,
+ "periode": {
+  "debut": "2026-12-24T04:00:00Z",
+  "fin": "2026-12-29T06:01:13Z",
+  "texte": "du jeudi 24 décembre à 5 h au mardi 29 décembre à 7 h"
+ },
+ "generee_le": "2026-12-29T06:01:13Z",
+ "mode": "ia",
+ "modele": "gemini-3.5-flash-lite",
+ "accroche": "Entre la menace d'un nouveau conflit commercial avec les États-Unis sur les fromages et les incertitudes persistantes sur les marchés des matières premières, la fin d'année 2026 rappelle la vulnérabilité des filières agricoles face aux décisions géopolitiques et climatiques.",
+ "avertissement": null,
+ "stats": {
+  "articles": 285,
+  "medias": 22,
+  "envoyes_ia": 285
+ },
+ "infos": [
+  {
+   "rang": 1,
+   "categorie": "France",
+   "theme": "Commerce international",
+   "titre": "Les États-Unis menacent les AOP européennes avec le Farm bill",
+   "resume": "La promulgation par Donald Trump d'une nouvelle loi-cadre agricole, le Farm bill, autorise les producteurs américains à utiliser au moins 53 dénominations alimentaires, dont de nombreuses appellations protégées européennes comme le camembert, le brie ou le parmesan. En réaction, la Fédération française des producteurs de lait appelle la Commission européenne à réagir fermement et à surtaxer les produits américains pour défendre le patrimoine gastronomique européen.",
+   "pourquoi": "Cette mesure menace directement les parts de marché et l'exclusivité des producteurs européens sur des produits à forte valeur ajoutée, risquant d'affaiblir durablement les filières fromagères traditionnelles face à la concurrence américaine.",
+   "a_retenir": [
+    "53 dénominations alimentaires européennes ciblées",
+    "Une loi signée le 23 décembre 2026 par Donald Trump",
+    "La filière lait française demande des surtaxes européennes"
+   ],
+   "notion": {
+    "terme": "Appellation d'origine protégée (AOP)",
+    "definition": "Signe européen protégeant le nom d'un produit dont toutes les étapes de production sont réalisées selon un savoir-faire reconnu dans une zone géographique déterminée."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "Web-agri",
+     "titre": "AOP : les Etats-Unis accusés de « voler » la France « aux mille fromages »",
+     "url": "https://www.web-agri.fr/fnpl/article/907881/les-etats-unis-accuses-de-voler-la-france-aux-milles-fromages",
+     "langue": "fr",
+     "publie": "2026-12-25T12:10:00Z"
+    },
+    {
+     "media": "Sud Ouest",
+     "titre": "Appellations d’origine protégée : bientôt du camembert ou du brie américains ? Les États-Unis accusés de « voler » la France aux « mille fromages »",
+     "url": "https://www.sudouest.fr/economie/appellations-d-origine-protegee-bientot-du-camembert-ou-du-brie-americains-les-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-32029521.php",
+     "langue": "fr",
+     "publie": "2026-12-25T10:23:04Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "Appellations d’origine protégées : les Etats-Unis accusés de «voler» la France aux «mille fromages»",
+     "url": "https://www.liberation.fr/environnement/agriculture/appellations-dorigine-protegees-les-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-20261225_IRLAND5K3JHWBGYPJUFHVWDD5E/",
+     "langue": "fr",
+     "publie": "2026-12-25T12:12:34Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Bientôt du camembert, du parmesan ou de la feta «made in USA» ? Les AOP européennes menacées par une nouvelle loi de Donald Trump",
+     "url": "https://www.lefigaro.fr/conso/bientot-du-camembert-du-parmesan-ou-de-la-feta-made-in-usa-les-aop-europeennes-menacees-par-une-nouvelle-loi-de-donald-trump-20261224",
+     "langue": "fr",
+     "publie": "2026-12-24T17:30:00Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Les Etats-Unis relancent la « guerre des fromages » en encourageant les imitations américaines de produits européens dans les pays tiers",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/28/les-etats-unis-relancent-la-guerre-des-fromages-en-encourageant-les-imitations-americaines-de-produits-europeens-dans-les-pays-tiers_6826029_3234.html",
+     "langue": "fr",
+     "publie": "2026-12-28T05:00:35Z"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "categorie": "France",
+   "theme": "Santé animale & végétale",
+   "titre": "Grippe aviaire : la France perd son statut indemne",
+   "resume": "Alors que la ministre de l'Agriculture Annie Genevard venait d'annoncer que la France retrouvait son statut indemne de grippe aviaire le 24 décembre, un nouveau foyer a été détecté dans les Deux-Sèvres. L'euthanasie préventive de 20 000 volailles dans un élevage de poules pondeuses à Neuil-les-Aubiers entraîne immédiatement la perte de ce statut et rappelle que le niveau de risque reste élevé en Europe.",
+   "pourquoi": "La perte du statut indemne pénalise les exportations de volailles françaises vers les pays tiers et maintient les éleveurs sous haute tension sanitaire et économique.",
+   "a_retenir": [
+    "Un foyer détecté dans les Deux-Sèvres fin décembre 2026",
+    "20 000 volailles euthanasiées",
+    "Le niveau de risque sanitaire reste jugé élevé"
+   ],
+   "notion": {
+    "terme": "Statut indemne",
+    "definition": "Reconnaissance officielle qu'un territoire est exempt d'une maladie animale contagieuse, indispensable pour commercer librement à l'international."
+   },
+   "nb_medias": 6,
+   "sources": [
+    {
+     "media": "Réussir",
+     "titre": "Grippe aviaire : la France retrouve son statut indemne, le niveau de risque reste élevé",
+     "url": "https://www.reussir.fr/articles/grippe-aviaire-la-france-retrouve-son-statut-indemne-le-niveau-de-risque-reste-eleve",
+     "langue": "fr",
+     "publie": "2026-12-24T08:51:32Z"
+    },
+    {
+     "media": "Web-agri",
+     "titre": "Grippe aviaire : un nouveau foyer détecté, la France perd son « statut indemne »",
+     "url": "https://www.web-agri.fr/epizooties/article/907890/grippe-aviaire-un-nouveau-foyer-detecte-la-france-perd-son-statut-indemne",
+     "langue": "fr",
+     "publie": "2026-12-28T10:30:00Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Il n'y a plus aucun foyer de grippe aviaire en France, mais le risque reste \"élevé\", selon la ministre de l'Agriculture",
+     "url": "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/il-n-y-a-plus-aucun-foyer-de-grippe-aviaire-en-france-mais-le-risque-reste-eleve-selon-la-ministre-de-l-agriculture_8342711.html",
+     "langue": "fr",
+     "publie": "2026-12-24T10:40:49Z"
+    },
+    {
+     "media": "La Croix",
+     "titre": "Grippe aviaire : la France perd son « statut indemne » après la détection d’un nouveau foyer",
+     "url": "https://www.la-croix.com/economie/grippe-aviaire-la-france-perd-son-statut-indemne-apres-la-detection-d-un-nouveau-foyer-20261228",
+     "langue": "fr",
+     "publie": "2026-12-28T11:33:24Z"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "categorie": "International",
+   "theme": "Céréales & oléagineux",
+   "titre": "La météo pèse sur les cultures en Amérique du Sud",
+   "resume": "Les marchés internationaux des matières premières subissent l'influence des conditions climatiques, El Niño venant perturber les prévisions de récoltes au Brésil et en Argentine. Les estimations pour le maïs brésilien ont été revues à la baisse et la production de soja subit une pression accrue, tandis que les opérateurs naviguent dans un marché de fin d'année marqué par des incertitudes géopolitiques.",
+   "pourquoi": "Ces perturbations climatiques menacent l'équilibre mondial de l'offre en oléagineux et en céréales, ce qui peut entraîner une volatilité accrue des cours sur les bourses de Chicago et d'Euronext.",
+   "a_retenir": [
+    "El Niño pèse sur le maïs et le soja brésiliens",
+    "Les marchés marquent un repli avant la pause de fin d'année",
+    "La géopolitique reste le principal moteur des cours"
+   ],
+   "notion": {
+    "terme": "El Niño",
+    "definition": "Phénomène climatique cyclique océanique caractérisé par des températures anormalement chaudes dans l'océan Pacifique, provoquant des sécheresses et des inondations selon les régions du globe."
+   },
+   "nb_medias": 4,
+   "sources": [
+    {
+     "media": "Farm Progress",
+     "titre": "El Niño cuts Brazil's corn forecast, threatens soy crop",
+     "url": "https://www.farmprogress.com/tv-and-radio/el-ni-o-cuts-brazil-s-corn-forecast-threatens-soy-crop",
+     "langue": "en",
+     "publie": "2026-12-24T12:44:38Z"
+    },
+    {
+     "media": "World Grain",
+     "titre": "El Niño’s grip tests Brazil soy",
+     "url": "https://www.world-grain.com/articles/23606-el-ninos-grip-tests-brazil-soy",
+     "langue": "en",
+     "publie": "2026-12-28T12:32:23Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Chicago se ressaisit avant la pause de Noël",
+     "url": "https://www.terre-net.fr/prix-des-cereales/article/907859/chicago-se-ressaisit-avant-la-pause-de-noel",
+     "langue": "fr",
+     "publie": "2026-12-24T08:17:00Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "Marché des céréales du 24 et 25 décembre 2026 : les cours du blé et du maïs reculent légèrement sur fond d’incertitudes commerciales",
+     "url": "https://www.reussir.fr/articles/marche-des-cereales-du-24-et-25-decembre-2026-les-cours-du-ble-et-du-mais-reculent",
+     "langue": "fr",
+     "publie": "2026-12-28T07:22:46Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "La géopolitique reste aux commandes des marchés",
+     "url": "https://www.terre-net.fr/partenaire-lemarketlive/article/907898/la-geopolitique-reste-aux-commandes-des-marches",
+     "langue": "fr",
+     "publie": "2026-12-28T15:00:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "categorie": "France",
+   "theme": "Politique agricole",
+   "titre": "Sainte-Soline : feu vert contesté pour le remplissage de la bassine",
+   "resume": "La préfecture des Deux-Sèvres a accordé une dérogation à la protection d'espèces d'oiseaux, ouvrant la voie au remplissage de la retenue d'irrigation controversée de Sainte-Soline. Cette décision a immédiatement fait réagir les opposants, qui dénoncent un passage en force de l'État malgré les mesures de compensation environnementale prévues.",
+   "pourquoi": "Le dossier des mégabassines cristallise les tensions autour du partage de l'eau et de l'adaptation de l'agriculture au changement climatique entre partisans de l'irrigation et défenseurs de l'environnement.",
+   "a_retenir": [
+    "Arrêté préfectoral pris fin décembre 2026 dans les Deux-Sèvres",
+    "Dérogation accordée malgré la protection de plusieurs espèces d'oiseaux",
+    "Forte opposition des associations locales"
+   ],
+   "notion": {
+    "terme": "Retenue de substitution (ou mégabassine)",
+    "definition": "Réserve d'eau artificielle remplie en pompant les nappes phréatiques ou les cours d'eau en hiver, destinée à irriguer les cultures en été."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Bassines : feu vert au remplissage à Sainte-Soline, « passage en force » selon les opposants",
+     "url": "https://www.terre-net.fr/irrigation/article/907870/bassines-feu-vert-au-remplissage-a-sainte-soline",
+     "langue": "fr",
+     "publie": "2026-12-24T13:26:00Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "Sainte-Soline : Feu vert de la préfecture pour le remplissage de la bassine des Deux-Sèvres",
+     "url": "https://www.reussir.fr/articles/sainte-soline-feu-vert-de-la-prefecture-pour-le-remplissage-de-la-bassine-des-deux-sevres",
+     "langue": "fr",
+     "publie": "2026-12-28T12:21:42Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Sainte-Soline : la préfecture autorise le remplissage de la mégabassine contre des mesures de « compensation »",
+     "url": "https://www.lemonde.fr/planete/article/2026/12/24/sainte-soline-la-prefecture-autorise-le-remplissage-de-la-megabassine-contre-des-mesures-de-compensation_6825109_3244.html",
+     "langue": "fr",
+     "publie": "2026-12-24T16:04:06Z"
+    }
+   ]
+  },
+  {
+   "rang": 5,
+   "categorie": "France",
+   "theme": "Élevage & viande",
+   "titre": "Colère des éleveurs ovins contre la publicité d'Intermarché",
+   "resume": "La nouvelle campagne de communication de Noël d'Intermarché, mettant en scène un loup devenu végétarien pour se faire accepter, suscite l'indignation des syndicats agricoles en Auvergne-Rhône-Alpes. La FNSEA et les Jeunes Agriculteurs ont adressé une lettre ouverte à l'enseigne pour dénoncer une vision irréaliste de l'animal, alors que les éleveurs subissent régulièrement des attaques sur leurs troupeaux.",
+   "pourquoi": "Cette polémique illustre le fossé persistant entre la communication grand public de la grande distribution et la réalité économique et sécuritaire du métier d'éleveur face à la prédation.",
+   "a_retenir": [
+    "Une lettre ouverte de la FNSEA et des JA d'Auvergne-Rhône-Alpes",
+    "La mise en cause d'un spot publicitaire de Noël",
+    "Un débat récurrent sur l'image du loup et la protection des troupeaux"
+   ],
+   "notion": {
+    "terme": "Prédation",
+    "definition": "Consommation d'animaux d'élevage par des espèces sauvages protégées, posant un défi majeur pour la cohabitation entre pastoralisme et protection de la biodiversité."
+   },
+   "nb_medias": 5,
+   "sources": [
+    {
+     "media": "La Dépêche",
+     "titre": "\"Des idées complètement fausses\" : des éleveurs en rogne contre la nouvelle publicité du loup d'Intermarché interpellent l'enseigne",
+     "url": "https://www.ladepeche.fr/2026/12/24/des-idees-completement-fausses-des-eleveurs-en-rogne-contre-la-nouvelle-publicite-du-loup-dintermarche-interpellent-lenseigne-13718521.php",
+     "langue": "fr",
+     "publie": "2026-12-24T07:51:36Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "«Il y en a qui sont capables de croire qu’il est vegan» : des éleveurs d’Auvergne-Rhône-Alpes en croisade contre le loup d’Intermarché",
+     "url": "https://www.liberation.fr/environnement/animaux/il-y-en-a-qui-sont-capables-de-croire-quil-est-vegan-des-eleveurs-dauvergne-rhone-alpes-en-croisade-contre-le-loup-dintermarche-20261224_IKFFLG6TIBCMJCYZHQ2AGCVV4M/",
+     "langue": "fr",
+     "publie": "2026-12-24T10:54:50Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "\"Certains vont croire que le loup est vegan\", des éleveurs ovins d'Auvergne-Rhône-Alpes dénoncent la nouvelle publicité d'Intermarché avec le loup \"Mal Aimé\"",
+     "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/certains-vont-croire-que-le-loup-est-vegan-des-eleveurs-ovins-d-auvergne-rhone-alpes-denoncent-la-nouvelle-publicite-d-intermarche-avec-le-loup-mal-aime_8342732.html",
+     "langue": "fr",
+     "publie": "2026-12-24T10:56:38Z"
+    },
+    {
+     "media": "Sud Ouest",
+     "titre": "Publicité : le loup “mal-aimé” d’Intermarché suscite la colère des éleveurs ovins d’Auvergne-Rhône-Alpes",
+     "url": "https://www.sudouest.fr/economie/conso-distribution/publicite-le-loup-mal-aime-d-intermarche-suscite-la-colere-des-eleveurs-ovins-d-auvergne-rhone-alpes-32025434.php",
+     "langue": "fr",
+     "publie": "2026-12-24T15:17:10Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "\"C'est tellement éloigné de la vérité\" : le loup d'Intermarché agace les éleveurs",
+     "url": "https://www.franceinfo.fr/environnement/biodiversite/animaux/c-est-tellement-eloigne-de-la-verite-le-loup-d-intermarche-agace-les-eleveurs_8344388.html",
+     "langue": "fr",
+     "publie": "2026-12-25T16:18:32Z"
+    }
+   ]
+  },
+  {
+   "rang": 6,
+   "categorie": "International",
+   "theme": "Sécurité alimentaire",
+   "titre": "La FAO publie son rapport sur la vulnérabilité des systèmes alimentaires",
+   "resume": "Dans son rapport annuel sur l'état de l'alimentation et de l'agriculture, l'Organisation des Nations unies pour l'alimentation et l'agriculture (FAO) dresse le bilan des transformations mondiales des vingt-cinq dernières années. Le document met en lumière l'allongement des chaînes d'approvisionnement et l'émergence de nouvelles vulnérabilités structurelles pour la sécurité alimentaire mondiale.",
+   "pourquoi": "Ces analyses aident les États à repenser leurs politiques d'approvisionnement face aux risques géopolitiques et climatiques qui pèsent sur le commerce mondial des denrées.",
+   "a_retenir": [
+    "Un rapport publié fin décembre 2026 par la FAO",
+    "Une analyse sur 25 ans d'évolution des marchés mondiaux",
+    "Des chaînes d'approvisionnement jugées plus vulnérables"
+   ],
+   "notion": {
+    "terme": "Sécurité alimentaire",
+    "definition": "Disponibilité pour tous les êtres humains, à tout moment, d'une nourriture suffisante, saine et nutritive répondant à leurs besoins énergétiques."
+   },
+   "nb_medias": 1,
+   "sources": [
+    {
+     "media": "Agriland",
+     "titre": "How have global agri-food systems changed in the last 25 years?",
+     "url": "https://www.agriland.ie/farming-news/how-have-global-agri-food-systems-changed-in-the-last-25-years/",
+     "langue": "en",
+     "publie": "2026-12-27T07:00:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 7,
+   "categorie": "France",
+   "theme": "Vins & spiritueux",
+   "titre": "La crise viticole persiste malgré les plans d'arrachage",
+   "resume": "Les syndicats et responsables professionnels de la viticulture, notamment dans les Côtes-du-Rhône et en Occitanie, dressent un bilan sévère de la situation économique. Malgré les dispositifs d'arrachage de vignes et les distillations de crise mis en place pour réduire les surcapacités, les prix et les revenus restent au plus bas, poussant la profession à réclamer une refonte structurelle de la commercialisation.",
+   "pourquoi": "La baisse structurelle de la consommation de vin en France et en Europe asphyxie une partie des exploitations, menaçant la valeur des appellations et la pérennité financière de nombreux vignerons.",
+   "a_retenir": [
+    "Des dizaines de milliers d'hectares arrachés dans le Midi",
+    "Un appel à réformer l'amont et l'aval de la filière",
+    "Des tensions persistantes sur les prix du vrac"
+   ],
+   "notion": {
+    "terme": "Arrachage (viticole)",
+    "definition": "Mesure de gestion de marché consistant à détruire des parcelles de vigne pour réduire la production excédentaire et redresser les cours."
+   },
+   "nb_medias": 1,
+   "sources": [
+    {
+     "media": "Vitisphere",
+     "titre": "Echec viticole à résoudre seul la crise : \"les arrachages et distillations se suivent, la filière est toujours au même point bas\", il faut mettre la vente à plat",
+     "url": "https://www.vitisphere.com/actualite-107980-le-vignoble-echoue-a-resoudre-seul-la-crise-viticole-il-faut-mettre-la-vente-a-plat-les-arrachages-et-distillations-se-suivent-la-filiere-est-toujours-au-meme-point-bas.html",
+     "langue": "fr",
+     "publie": "2026-12-24T09:00:00Z"
+    },
+    {
+     "media": "Vitisphere",
+     "titre": "\"Maillot jaune de l’arrachage\", le Midi viticole perd \"35 000 ha de vignes\" : \"j’ai mal au cœur\"",
+     "url": "https://www.vitisphere.com/actualite-107959-les-accords-de-durabilite-sont-une-demarche-intelligente-quil-faut-prioriser-pour-que-le-viticulteur-tire-un-revenu-de-production.html",
+     "langue": "fr",
+     "publie": "2026-12-27T05:00:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 8,
+   "categorie": "France",
+   "theme": "Politique agricole",
+   "titre": "Labellisation de 57 projets pour la souveraineté alimentaire",
+   "resume": "Le ministère de l'Agriculture a officialisé la sélection de 57 « projets d'avenir agricoles » répartis dans douze régions et territoires français. Financés à hauteur de plusieurs millions d'euros, ces projets visent à diversifier la production, à moderniser les pratiques et à renforcer l'indépendance de la France pour ses approvisionnements stratégiques.",
+   "pourquoi": "Ces aides ciblent des filières jugées fragiles afin de sécuriser la production nationale face aux crises climatiques et géopolitiques futures.",
+   "a_retenir": [
+    "57 projets retenus dans 12 régions",
+    "Un soutien financier de plusieurs millions d'euros",
+    "Un objectif affiché de souveraineté alimentaire"
+   ],
+   "notion": {
+    "terme": "Souveraineté alimentaire",
+    "definition": "Capacité d'un pays à définir sa politique agricole et à garantir à sa population une alimentation saine, produite localement et durablement."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Souveraineté alimentaire : 57 « projets d'avenir agricoles » sélectionnés",
+     "url": "https://www.terre-net.fr/ministere-de-l-agriculture/article/907852/57-projets-d-avenir-agricoles-selectionnes",
+     "langue": "fr",
+     "publie": "2026-12-24T06:00:00Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "Projets d’avenir agricole : 57 premiers projets labellisés dans 12 régions et territoires",
+     "url": "https://www.reussir.fr/articles/projets-davenir-agricole-57-premiers-projets-labellises-dans-12-regions-et-territoires",
+     "langue": "fr",
+     "publie": "2026-12-24T14:22:01Z"
+    }
+   ]
+  },
+  {
+   "rang": 9,
+   "categorie": "International",
+   "theme": "Commerce international",
+   "titre": "Risque de « balkanisation » des marchés mondiaux de l'alimentation",
+   "resume": "Des dirigeants de grandes sociétés de négoce international avertissent que le marché mondial de l'alimentation est menacé par une fragmentation croissante. La constitution de blocs commerciaux distincts, notamment entre les États-Unis et la Chine, redessine les flux d'exportation et complexifie la logistique des matières premières agricoles.",
+   "pourquoi": "Cette balkanisation des échanges augmente les coûts de transaction et crée des distorsions de concurrence préjudiciables à la fluidité de l'approvisionnement mondial en denrées.",
+   "a_retenir": [
+    "Alerte lancée par de grands acteurs du négoce mondial",
+    "Création de blocs commerciaux rivaux (États-Unis et Chine)",
+    "Des chaînes d'approvisionnement de plus en plus fragmentées"
+   ],
+   "notion": {
+    "terme": "Négoce international",
+    "definition": "Activité d'achat et de revente en gros de matières premières agricoles à l'échelle mondiale, contrôlée par un petit nombre de grandes entreprises multinationales."
+   },
+   "nb_medias": 1,
+   "sources": [
+    {
+     "media": "Financial Times",
+     "titre": "Top trader raises alarm on ‘Balkanisation’ of food supply",
+     "url": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
+     "langue": "en",
+     "publie": "2026-12-27T05:00:11Z"
+    }
+   ]
+  },
+  {
+   "rang": 10,
+   "categorie": "France",
+   "theme": "Intrants & énergie",
+   "titre": "Le prix du GNR reste élevé pour les exploitations agricoles",
+   "resume": "Les exploitants agricoles français continuent de faire face à des tarifs historiquement hauts pour leur gazole non routier (GNR). Depuis le début des conflits au Moyen-Orient et les tensions sur les marchés pétroliers, le prix au litre a grimpé de plus de 60 centimes en moyenne, pesant lourdement sur les charges de mécanisation des fermes.",
+   "pourquoi": "Cette hausse des coûts de carburant réduit la rentabilité des cultures et des travaux des champs, contraignant les agriculteurs à absorber cette surcharge ou à la répercuter en partie sur leurs prix de vente.",
+   "a_retenir": [
+    "Une hausse moyenne de plus de 60 centimes par litre",
+    "Un impact direct sur les charges opérationnelles des exploitations",
+    "L'influence des tensions géopolitiques énergétiques"
+   ],
+   "notion": {
+    "terme": "Gazole non routier (GNR)",
+    "definition": "Carburant spécifique bénéficiant d'une fiscalité allégée, utilisé pour les engins agricoles, forestiers et de travaux publics."
+   },
+   "nb_medias": 1,
+   "sources": [
+    {
+     "media": "Réussir",
+     "titre": "Comment évolue le prix du GNR ?",
+     "url": "https://www.reussir.fr/articles/comment-evolue-le-prix-du-gnr",
+     "langue": "fr",
+     "publie": "2026-12-28T13:08:07Z"
+    }
+   ]
+  }
+ ]
+}
