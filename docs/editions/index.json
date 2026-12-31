@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T06:01:00Z",
+ "maj": "2026-12-31T12:27:40Z",
  "medias": [
   {
    "nom": "Le Monde",
@@ -67,6 +67,16 @@
   }
  ],
  "editions": [
+  {
+   "date": "2026-12-31",
+   "fichier": "2026-12-31.json",
+   "titre": "Édition du jeudi 31 décembre 2026",
+   "speciale": false,
+   "accroche": "Entre tensions géopolitiques à Cuba, cyberattaques en série sur les institutions françaises et trêve fragile en Ukraine, cette fin d'année 2026 s'achève sous le signe de l'incertitude.",
+   "mode": "ia",
+   "nb_infos": 10,
+   "generee_le": "2026-12-31T12:27:40Z"
+  },
   {
    "date": "2026-12-29",
    "fichier": "2026-12-29.json",

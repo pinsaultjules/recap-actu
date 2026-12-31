@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T06:01:13Z",
+ "maj": "2026-12-31T12:27:53Z",
  "medias": [
   {
    "nom": "Terre-net",
@@ -111,6 +111,16 @@
   }
  ],
  "editions": [
+  {
+   "date": "2026-12-31",
+   "fichier": "2026-12-31.json",
+   "titre": "Édition du jeudi 31 décembre 2026",
+   "speciale": false,
+   "accroche": "Entre l'entrée en vigueur de la stricte loi européenne anti-déforestation, les tensions diplomatiques sur les fromages américains et les aides d'urgence face à la sécheresse, la fin d'année 2026 est marquée par de fortes crispations commerciales et réglementaires.",
+   "mode": "ia",
+   "nb_infos": 10,
+   "generee_le": "2026-12-31T12:27:53Z"
+  },
   {
    "date": "2026-12-29",
    "fichier": "2026-12-29.json",

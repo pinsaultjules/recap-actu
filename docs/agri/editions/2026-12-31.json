@@ -1,0 +1,421 @@
+{
+ "version": 1,
+ "rubrique": "agri",
+ "date": "2026-12-31",
+ "titre": "Édition du jeudi 31 décembre 2026",
+ "jour": "jeudi",
+ "speciale": false,
+ "periode": {
+  "debut": "2026-12-29T04:00:00Z",
+  "fin": "2026-12-31T12:27:53Z",
+  "texte": "du mardi 29 décembre à 5 h au jeudi 31 décembre à 13 h"
+ },
+ "generee_le": "2026-12-31T12:27:53Z",
+ "mode": "ia",
+ "modele": "gemini-3.5-flash-lite",
+ "accroche": "Entre l'entrée en vigueur de la stricte loi européenne anti-déforestation, les tensions diplomatiques sur les fromages américains et les aides d'urgence face à la sécheresse, la fin d'année 2026 est marquée par de fortes crispations commerciales et réglementaires.",
+ "avertissement": null,
+ "stats": {
+  "articles": 217,
+  "medias": 22,
+  "envoyes_ia": 217
+ },
+ "infos": [
+  {
+   "rang": 1,
+   "categorie": "France",
+   "theme": "Politique agricole",
+   "titre": "Ouverture d'un fonds d'allègement des charges de 110 millions d'euros pour les agriculteurs touchés par la sécheresse",
+   "resume": "Depuis le 23 décembre 2026, les agriculteurs français frappés par la sécheresse peuvent solliciter le Fonds d’allègement des charges (Fac). Doté de 110 millions d’euros d’argent public, ce dispositif vise à prendre en charge tout ou partie des intérêts des prêts de trésorerie ou du réaménagement des emprunts bancaires contractés par les exploitations.",
+   "pourquoi": "Cette mesure d'aide financière directe vise à soulager la trésorerie des exploitations agricoles fragilisées par les pertes de récoltes et la hausse des coûts, évitant ainsi des faillites en cascade dans les zones touchées.",
+   "a_retenir": [
+    "110 millions d'euros de fonds public mobilisés.",
+    "Dispositif ouvert depuis le 23 décembre 2026.",
+    "Concerne la prise en charge d'intérêts de prêts de trésorerie sécheresse."
+   ],
+   "notion": {
+    "terme": "Trésorerie agricole",
+    "definition": "Ensemble des liquidités disponibles immédiatement pour faire face aux dépenses courantes de l'exploitation (intrants, salaires, remboursements d'emprunts)."
+   },
+   "nb_medias": 4,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Sécheresse 2026 : ouverture d'un fonds d'allègement des charges pour les agriculteurs",
+     "url": "https://www.terre-net.fr/gouvernement/article/907956/secheresse-2026-ouverture-d-un-fonds-d-allegement-des-charges-pour-les-agriculteurs",
+     "langue": "fr",
+     "publie": "2026-12-30T13:00:00Z"
+    },
+    {
+     "media": "La France Agricole",
+     "titre": "Sécheresse : le guichet pour la prise en charge d’intérêts bancaires est ouvert",
+     "url": "https://www.lafranceagricole.fr/crise-agricole/article/907967/secheresse-le-guichet-pour-la-prise-en-charge-d-interets-bancaires-est-ouvert",
+     "langue": "fr",
+     "publie": "2026-12-30T14:51:00Z"
+    },
+    {
+     "media": "Sud Ouest",
+     "titre": "Sécheresse 2026 : ouverture d’un fond d’allègement des charges de 110 millions d’euros pour les agriculteurs",
+     "url": "https://www.sudouest.fr/environnement/secheresse/secheresse-2026-ouverture-d-un-fond-d-allegement-des-charges-de-110-millions-d-euros-pour-les-agriculteurs-32063940.php",
+     "langue": "fr",
+     "publie": "2026-12-30T13:41:02Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "Après la sécheresse de l’été, un fond d’allègement des charges bancaires pour les agriculteurs désormais ouvert",
+     "url": "https://www.liberation.fr/environnement/agriculture/apres-la-secheresse-a-lete-le-fond-dallegement-des-charges-bancaires-pour-les-agriculteurs-est-desormais-ouvert-20261230_ZBZQMUKRGNBBRG4YXQF2ZF2SJE/",
+     "langue": "fr",
+     "publie": "2026-12-30T14:20:26Z"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "categorie": "International",
+   "theme": "Commerce international",
+   "titre": "Entrée en vigueur partielle du règlement européen anti-déforestation",
+   "resume": "Le règlement de l'Union européenne contre la déforestation est entré partiellement en vigueur ce mercredi 30 décembre 2026. Ce texte pionnier interdit la mise sur le marché européen de produits comme le cacao, le café, l'huile de palme ou le soja s'ils proviennent de terres déboisées après décembre 2020.",
+   "pourquoi": "Cette réglementation vise à réduire l'empreinte environnementale de l'UE, mais elle suste de vives inquiétudes chez les producteurs et négociants internationaux, notamment en Afrique et en Amérique latine, contraints de mettre en place de lourds systèmes de traçabilité.",
+   "a_retenir": [
+    "Entrée en vigueur le 30 décembre 2026 pour les grandes entreprises.",
+    "S'applique notamment au cacao, au café, au soja et à l'huile de palme.",
+    "Interdit les importations issues de terres déboisées après 2020."
+   ],
+   "notion": {
+    "terme": "Déforestation importée",
+    "definition": "Consommation par un pays de biens dont la production a entraîné la destruction de forêts en dehors de ses frontières."
+   },
+   "nb_medias": 5,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "La loi anti-déforestation de l'UE entre partiellement en vigueur",
+     "url": "https://www.terre-net.fr/europe/article/907941/la-loi-anti-deforestation-de-l-ue-entre-partiellement-en-vigueur",
+     "langue": "fr",
+     "publie": "2026-12-30T10:15:00Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Café, cacao, palme: la loi anti-déforestation de l'Union européenne entre en vigueur",
+     "url": "https://www.lefigaro.fr/sciences/cafe-cacao-palme-la-loi-anti-deforestation-de-l-union-europeenne-entre-en-vigueur-20261230",
+     "langue": "fr",
+     "publie": "2026-12-30T11:56:33Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "Après des années de labeur, le règlement européen anti-déforestation entre en vigueur : «Une formidable avancée pour les forêts et les populations autochtones»",
+     "url": "https://www.liberation.fr/environnement/biodiversite/apres-des-annees-de-labeur-le-reglement-europeen-anti-deforestation-entre-en-vigueur-une-formidable-avancee-pour-les-forets-et-les-populations-autochtones-20261230_XVMVBJLS5FB5LOAHWVYRKCFTZM/",
+     "langue": "fr",
+     "publie": "2026-12-30T05:26:00Z"
+    },
+    {
+     "media": "Agriland",
+     "titre": "New EU rules on deforestation come into effect today",
+     "url": "https://www.agriland.ie/farming-news/new-eu-rules-on-deforestation-come-into-effect-today/",
+     "langue": "en",
+     "publie": "2026-12-30T08:44:32Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "L’Union européenne interdit l’importation de produits liés à la déforestation",
+     "url": "https://www.rfi.fr/fr/environnement/20261230-l-union-europ%C3%A9enne-interdit-l-importation-de-produits-li%C3%A9s-%C3%A0-la-d%C3%A9forestation",
+     "langue": "fr",
+     "publie": "2026-12-30T13:19:02Z"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "categorie": "International",
+   "theme": "Commerce international",
+   "titre": "Le Farm Bill américain ravive la colère de la France et de l'UE sur les appellations d'origine",
+   "resume": "La promulgation le 23 décembre 2026 du nouveau Farm Bill américain par Donald Trump provoque une levée de boucliers en France. Le texte contient des dispositions incitant le gouvernement américain à lutter contre les barrières à l'exportation et à contester les indications géographiques protégées européennes, ouvrant la voie à des copies locales de fromages AOP.",
+   "pourquoi": "Cette offensive législative menace directement la valeur commerciale et la protection internationale des produits traditionnels européens (feta, parmesan, munster), fragilisant les parts de marché des producteurs de l'UE sur les marchés tiers.",
+   "a_retenir": [
+    "Promulgation du Farm Bill américain le 23 décembre 2026.",
+    "La France dénonce une « offensive claire » de Washington.",
+    "Les AOP fromagères européennes (feta, parmesan) sont directement visées."
+   ],
+   "notion": {
+    "terme": "Indication géographique protégée (IGP) / AOP",
+    "definition": "Signes officiels européens garantissant qu'un produit a été élaboré dans une zone géographique déterminée selon un savoir-faire reconnu."
+   },
+   "nb_medias": 4,
+   "sources": [
+    {
+     "media": "Réussir",
+     "titre": "Etats-Unis : le « Farm Bill » de Donald Trump crispe les indications géographiques de l’UE, notamment pour les fromages",
+     "url": "https://www.reussir.fr/articles/etats-unis-le-farm-bill-de-donald-trump-crispe-les-indications-geographiques-de-lue",
+     "langue": "fr",
+     "publie": "2026-12-30T09:51:42Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "Gruyère de Floride ou munster du Texas : la France remontée contre une loi des Etats-Unis sur la libre appellation des fromages",
+     "url": "https://www.liberation.fr/environnement/agriculture/gruyere-de-floride-ou-munster-du-texas-la-france-remontee-contre-une-loi-des-etats-unis-sur-la-libre-appellation-des-fromages-20261230_EOPZKSYZAZASXCGWJ3N3DLJQJA/",
+     "langue": "fr",
+     "publie": "2026-12-30T20:09:23Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "La loi américaine qui libéralise les appellations alimentaires est une \"offensive\" des Etats-Unis sur les marchés tiers, selon la ministre de l'Agriculture",
+     "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/la-loi-americaine-qui-liberalise-les-appellations-alimentaires-est-une-offensive-des-etats-unis-sur-les-marches-tiers-selon-la-ministre-de-l-agriculture_8350451.html",
+     "langue": "fr",
+     "publie": "2026-12-30T19:53:52Z"
+    },
+    {
+     "media": "La Croix",
+     "titre": "« Guerre du fromage » : les AOP européennes menacées par des copies « made in USA »",
+     "url": "https://www.la-croix.com/economie/guerre-du-fromage-les-aop-europeennes-menacees-par-des-copies-made-in-usa-20261228",
+     "langue": "fr",
+     "publie": "2026-12-29T06:25:01Z"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "categorie": "International",
+   "theme": "Commerce international",
+   "titre": "Le Brésil menace l'UE de mesures de réciprocité après l'interdiction de ses viandes",
+   "resume": "Le gouvernement brésilien a annoncé mardi 29 décembre 2026 son intention de prendre des mesures de « réciprocité » à l'encontre de l'Union européenne. Cette décision fait suite au maintien de la suspension des exportations brésiliennes de viande bovine, de volaille et de miel vers le marché européen.",
+   "pourquoi": "Brasilia dénonce un traitement discriminatoire de la part de Bruxelles, risquant de déclencher un différend commercial bilatéral majeur entre deux grands partenaires agricoles et d'affecter les flux d'importation de protéines animales en Europe.",
+   "a_retenir": [
+    "Annonce de mesures de rétorsion par le Brésil fin décembre 2026.",
+    "Concerne la suspension des exportations de viande bovine, volaille et miel vers l'UE.",
+    "Le Brésil dénonce des mesures discriminatoires."
+   ],
+   "notion": {
+    "terme": "Réciprocité commerciale",
+    "definition": "Principe par lequel un État applique à un partenaire des restrictions ou des avantages équivalents à ceux qu'il subit de sa part."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "Web-agri",
+     "titre": "Interdit d'exporter sa viande vers l'UE, le Brésil envisage des mesures de « réciprocité »",
+     "url": "https://www.web-agri.fr/prix-en-elevage/article/907940/interdit-d-exporter-sa-viande-vers-l-ue-le-bresil-envisage-des-mesures-de-recipr",
+     "langue": "fr",
+     "publie": "2026-12-30T10:10:00Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Le Brésil, interdit d’exporter sa viande et son miel vers l’UE, envisage des mesures de « réciprocité »",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/30/le-bresil-interdit-d-exporter-sa-viande-et-son-miel-vers-l-union-europeenne-envisage-des-mesures-de-reciprocite_6826417_3234.html",
+     "langue": "fr",
+     "publie": "2026-12-30T00:36:24Z"
+    },
+    {
+     "media": "Sud Ouest",
+     "titre": "Viande interdite d’exportation vers l’UE : le Brésil envisage des mesures de réciprocité",
+     "url": "https://www.sudouest.fr/international/bresil/viande-interdite-d-exportation-vers-l-ue-le-bresil-envisage-des-mesures-de-reciprocite-32061733.php",
+     "langue": "fr",
+     "publie": "2026-12-30T06:26:03Z"
+    }
+   ]
+  },
+  {
+   "rang": 5,
+   "categorie": "France",
+   "theme": "Santé animale & végétale",
+   "titre": "Grippe aviaire : la France perd son statut indemne après un nouveau cas dans les Deux-Sèvres",
+   "resume": "La France a officiellement perdu son statut d'État indemne de grippe aviaire à la suite de la détection, le 24 décembre 2026, d'un nouveau foyer dans un élevage de poules pondeuses situé dans les Deux-Sèvres. Le ministère de l'Agriculture a immédiatement renforcé les mesures de vigilance sur le territoire national.",
+   "pourquoi": "Cette perte de statut sanitaire entraîne de lourdes restrictions à l'exportation pour la filière avicole française vers les pays tiers et complexifie la gestion des flux pour les éleveurs de volailles.",
+   "a_retenir": [
+    "Perte du statut indemne officialisée fin décembre 2026.",
+    "Foyer détecté dans un élevage des Deux-Sèvres le 24 décembre.",
+    "Renforcement de la vigilance sanitaire exigé par le ministère."
+   ],
+   "notion": {
+    "terme": "Statut sanitaire indemne",
+    "definition": "Reconnaissance officielle qu'une zone ou un pays est exempt d'une maladie animale contagieuse spécifique, conditionnant l'accès aux marchés internationaux."
+   },
+   "nb_medias": 1,
+   "sources": [
+    {
+     "media": "Réussir",
+     "titre": "Peste porcine africaine (PPA) : la France renforce la vigilance après les cas sur des sangliers en Allemagne",
+     "url": "https://www.reussir.fr/articles/peste-porcine-africaine-ppa-la-france-renforce-la-vigilance-apres-les-cas-sur-des",
+     "langue": "fr",
+     "publie": "2026-12-29T15:11:32Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "Grippe aviaire : un nouveau cas dans un élevage de poules pondeuses des Deux-Sèvres, la France perd son statut indemne",
+     "url": "https://www.reussir.fr/articles/grippe-aviaire-apres-un-nouveau-cas-dans-les-deux-sevres-la-france-perd-son-statut-indemne",
+     "langue": "fr",
+     "publie": "2026-12-29T11:53:15Z"
+    }
+   ]
+  },
+  {
+   "rang": 6,
+   "categorie": "France",
+   "theme": "Politique agricole",
+   "titre": "Publication des nouveaux critères de classement des prairies permanentes sensibles",
+   "resume": "Un décret et un arrêté parus au Journal officiel fin décembre 2026 précisent les nouveaux critères de désignation des prairies permanentes sensibles dans le cadre de la conditionnalité BCAE 9 de la PAC. Cette publication intervient pour répondre à une demande de précision formulée par le Conseil d’État, maintenant l'interdiction de retourner ces parcelles.",
+   "pourquoi": "Ces règles encadrent strictement les pratiques agronomiques des éleveurs pour préserver le stockage de carbone et la biodiversité, au prix de contraintes renforcées sur la gestion de leurs surfaces agricoles.",
+   "a_retenir": [
+    "Décret et arrêté publiés fin décembre 2026.",
+    "Application dans le cadre de la norme BCAE 9.",
+    "L'interdiction de retourner les prairies sensibles est maintenue."
+   ],
+   "notion": {
+    "terme": "BCAE (Bonnes conditions agricoles et environnementales)",
+    "definition": "Ensemble d'exigences environnementales que les agriculteurs doivent respecter pour percevoir l'intégralité des aides de la PAC."
+   },
+   "nb_medias": 2,
+   "sources": [
+    {
+     "media": "Réussir",
+     "titre": "Prairies sensibles : les nouveaux critères de classement publiés au Journal officiel",
+     "url": "https://www.reussir.fr/articles/prairies-sensibles-les-nouveaux-criteres-de-classement-publies-au-journal-officiel",
+     "langue": "fr",
+     "publie": "2026-12-29T10:04:05Z"
+    },
+    {
+     "media": "La France Agricole",
+     "titre": "L’interdiction de retourner les prairies sensibles est maintenue",
+     "url": "https://www.lafranceagricole.fr/declaration-pac/article/907983/l-interdiction-de-retourner-les-prairies-sensibles-est-maintenue",
+     "langue": "fr",
+     "publie": "2026-12-31T11:31:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 7,
+   "categorie": "International",
+   "theme": "Céréales & oléagineux",
+   "titre": "Fluctuations des cours des céréales entre la mer Noire et Chicago",
+   "resume": "Les marchés internationaux des grains sont restés particulièrement actifs durant la semaine de Noël. À Chicago, les prix du blé ont d'abord touché de nouveaux planchers avant de rebondir grâce à des rachats spéculatifs, tandis que le blé sur Euronext est repassé au-dessus de 235 à 240 €/t, soutenu par la demande et les tensions en mer Noire.",
+   "pourquoi": "Cette volatilité impacte directement la rentabilité des exploitations céréalières et les coûts d'approvisionnement des transformateurs, dans un contexte persistant de tensions géopolitiques et logistiques mondiales.",
+   "a_retenir": [
+    "Le blé Euronext repasse au-dessus de 235-240 €/t fin décembre 2026.",
+    "Marchés animés par la situation en mer Noire et la spéculation.",
+    "Alternance de baisses et de rebonds techniques sur le marché américain (CBOT)."
+   ],
+   "notion": {
+    "terme": "Spéculation sur les matières premières",
+    "definition": "Opérations financières réalisées sur les marchés à terme pour anticiper l'évolution des prix et en tirer un profit, ce qui accentue parfois la volatilité."
+   },
+   "nb_medias": 3,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Le blé US replonge à Chicago",
+     "url": "https://www.terre-net.fr/prix-des-cereales/article/907909/le-ble-us-replonge-a-chicago",
+     "langue": "fr",
+     "publie": "2026-12-29T08:00:00Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Le blé Euronext remonte au-dessus des 235 €/t",
+     "url": "https://www.terre-net.fr/prix-des-cereales/article/907921/le-ble-euronext-remonte-au-dessus-des-235-t",
+     "langue": "fr",
+     "publie": "2026-12-29T13:00:00Z"
+    },
+    {
+     "media": "Terre-net",
+     "titre": "Céréales : entre guerre en mer Noire et bataille des puces, les marchés restent agités",
+     "url": "https://www.terre-net.fr/prix-des-cereales/article/907970/cereales-entre-guerre-en-mer-noire-et-bataille-des-puces-les-marches-restent-agites",
+     "langue": "fr",
+     "publie": "2026-12-30T16:30:00Z"
+    },
+    {
+     "media": "La France Agricole",
+     "titre": "Céréales : les achats chinois et la guerre en mer Noire animent le marché",
+     "url": "https://www.lafranceagricole.fr/conjoncture-cultures/article/907971/cereales-les-achats-chinois-et-la-guerre-en-mer-noire-animent-le-marche",
+     "langue": "fr",
+     "publie": "2026-12-31T06:29:00Z"
+    },
+    {
+     "media": "Réussir",
+     "titre": "Marché des céréales du 28 décembre 2026 : Les cours du blé et du maïs chutent à Chicago et reculent sur Euronext",
+     "url": "https://www.reussir.fr/articles/marche-des-cereales-du-28-decembre-2026-les-cours-du-ble-et-du-mais-chutent-chicago-et",
+     "langue": "fr",
+     "publie": "2026-12-29T09:09:16Z"
+    }
+   ]
+  },
+  {
+   "rang": 8,
+   "categorie": "France",
+   "theme": "Intrants & énergie",
+   "titre": "Hausse de la redevance pour pollutions diffuses sur certains produits phytosanitaires pour 2027",
+   "resume": "La liste des substances actives soumises à la redevance pour pollutions diffuses (RPD) pour l'année 2027 a été officialisée. Le montant de cette taxe augmentera pour deux herbicides majeurs et un fongicide très utilisés en grandes cultures.",
+   "pourquoi": "Cette fiscalité accrue vise à inciter les agriculteurs à réduire l'usage des produits phytosanitaires les plus polluants, mais elle alourdit les charges opérationnelles des producteurs de grandes cultures.",
+   "a_retenir": [
+    "Hausse de la RPD effective pour 2027.",
+    "Concerne deux herbicides et un fongicide de grandes cultures.",
+    "Objectif environnemental de réduction des phytos par la fiscalité."
+   ],
+   "notion": {
+    "terme": "Redevance pour pollutions diffuses (RPD)",
+    "definition": "Taxe environnementale française perçue sur les ventes de produits phytosanitaires, calculée en fonction de leur toxicité pour l'environnement."
+   },
+   "nb_medias": 1,
+   "sources": [
+    {
+     "media": "Réussir",
+     "titre": "Redevance pour pollutions diffuses 2027 : une taxe en hausse pour deux herbicides et un fongicide de grandes cultures",
+     "url": "https://www.reussir.fr/articles/redevance-pour-pollutions-diffuses-2027-une-taxe-en-hausse-pour-deux-herbicides-et-un",
+     "langue": "fr",
+     "publie": "2026-12-30T16:00:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 9,
+   "categorie": "France",
+   "theme": "Politique agricole",
+   "titre": "Le gouvernement fixe le quota d'abattage des loups à 285 spécimens pour 2027",
+   "resume": "Un arrêté publié au Journal officiel le 31 décembre 2026 fixe le nombre de loups qu'il sera possible d'abattre en France pour l'année 2027 à 285 individus. Ce plafond est revu à la hausse pour tenir compte de l'augmentation estimée d'un quart de la population de canidés sur le territoire.",
+   "pourquoi": "Cette décision vise à répondre aux pressions répétées des syndicats agricoles et des éleveurs confrontés à la recrudescence des attaques sur les troupeaux de moutons, tout en équilibrant la gestion de la protection de l'espèce.",
+   "a_retenir": [
+    "Plafond d'abattage fixé à 285 loups pour 2027.",
+    "Arrêté publié le 31 décembre 2026.",
+    "Réponse à une hausse estimée de 25 % de la population lupine."
+   ],
+   "notion": {
+    "terme": "Prédation",
+    "definition": "Attaque d'animaux domestiques par des prédateurs sauvages (loup, ours), constituant un enjeu majeur pour la viabilité du pastoralisme."
+   },
+   "nb_medias": 1,
+   "sources": [
+    {
+     "media": "Web-agri",
+     "titre": "Jusqu'à 21 % des loups en France pourront être abattus en 2027",
+     "url": "https://www.web-agri.fr/nuisibles/article/907980/jusqu-a-21-pourcents-des-loups-en-france-pourront-etre-abattus-en-2027",
+     "langue": "fr",
+     "publie": "2026-12-31T08:45:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 10,
+   "categorie": "International",
+   "theme": "Climat & récoltes",
+   "titre": "Les intempéries pénalisent la fin des récoltes de blé en Argentine",
+   "resume": "L'avancée des chantiers de récolte du blé en Argentine demeure perturbée par des averses répétées depuis la mi-décembre 2026. Selon la Bourse de Buenos Aires, les opérations ne sont achevées qu'à 68 %, les pluies altérant à la fois les rendements et la qualité globale des grains.",
+   "pourquoi": "Les difficultés de récolte en Argentine, l'un des grands greniers à blé mondiaux, réduisent l'offre exportable disponible sur le marché international et peuvent influencer les équilibres de prix mondiaux.",
+   "a_retenir": [
+    "68 % des surfaces de blé récoltées en Argentine fin décembre 2026.",
+    "Averses persistantes freinant les chantiers.",
+    "Impact négatif sur les rendements et la qualité du grain."
+   ],
+   "notion": {
+    "terme": "Offre exportable",
+    "definition": "Volume total de production agricole disponible dans un pays exportateur après déduction de sa consommation intérieure, destiné aux marchés extérieurs."
+   },
+   "nb_medias": 1,
+   "sources": [
+    {
+     "media": "Terre-net",
+     "titre": "Les pluies altèrent les rendements et la qualité de la récolte argentine",
+     "url": "https://www.terre-net.fr/partenaire-lemarketlive/article/907936/les-pluies-alterent-les-rendements-et-la-qualite-de-la-recolte-argentine",
+     "langue": "fr",
+     "publie": "2026-12-29T15:00:00Z"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,575 @@
+{
+ "version": 1,
+ "rubrique": "actu",
+ "date": "2026-12-31",
+ "titre": "Édition du jeudi 31 décembre 2026",
+ "jour": "jeudi",
+ "speciale": false,
+ "periode": {
+  "debut": "2026-12-29T04:00:00Z",
+  "fin": "2026-12-31T12:27:40Z",
+  "texte": "du mardi 29 décembre à 5 h au jeudi 31 décembre à 13 h"
+ },
+ "generee_le": "2026-12-31T12:27:40Z",
+ "mode": "ia",
+ "modele": "gemini-3.5-flash-lite",
+ "accroche": "Entre tensions géopolitiques à Cuba, cyberattaques en série sur les institutions françaises et trêve fragile en Ukraine, cette fin d'année 2026 s'achève sous le signe de l'incertitude.",
+ "avertissement": null,
+ "stats": {
+  "articles": 2077,
+  "medias": 15,
+  "envoyes_ia": 600
+ },
+ "infos": [
+  {
+   "rang": 1,
+   "categorie": "International",
+   "theme": "Conflits & diplomatie",
+   "titre": "Cuba refuse de céder face à l'empire après les frappes américaines",
+   "resume": "Trois jours après les frappes militaires menées par les États-Unis sur des installations portuaires à La Havane, le président cubain Miguel Díaz-Canel a affirmé que son pays ne s'agenouillerait pas. Alors que le Conseil de sécurité de l'ONU s'est réuni en urgence, Washington assure mener de bonnes discussions avec l'île.",
+   "pourquoi": "Cette intervention marque un durcissement spectaculaire de la politique américaine dans les Caraïbes, provoquant de vives condamnations de la communauté internationale et isolant les États-Unis à l'ONU.",
+   "a_retenir": [
+    "Frappes américaines sur la zone portuaire de La Havane",
+    "Miguel Díaz-Canel rejette toute soumission face à Washington",
+    "Réunion d'urgence du Conseil de sécurité de l'ONU"
+   ],
+   "notion": {
+    "terme": "Droit de veto",
+    "definition": "Faculté reconnue aux cinq membres permanents du Conseil de sécurité de l'ONU de bloquer l'adoption d'une résolution, indépendamment du vote des autres membres."
+   },
+   "nb_medias": 8,
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Frappes américaines à Cuba : le président cubain, Miguel Diaz-Canel, assure que son pays n'est pas \"disposé\" à \"s'agenouiller devant l'empire\"",
+     "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html",
+     "langue": "fr",
+     "publie": "2026-12-30T07:00:45Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Après les frappes américaines sur La Havane, Cuba appelle l'ONU à \"empêcher toute nouvelle agression\" des Etats-Unis",
+     "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html",
+     "langue": "fr",
+     "publie": "2026-12-29T05:39:22Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Cuba : le président Miguel Díaz-Canel refuse de «s’agenouiller devant l’empire» américain",
+     "url": "https://www.lefigaro.fr/international/cuba-le-president-miguel-diaz-canel-refuse-de-s-agenouiller-devant-l-empire-americain-20261231",
+     "langue": "fr",
+     "publie": "2026-12-31T12:07:41Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "DIRECT - Le président Miguel Diaz-Canel affirme que Cuba ne se rendra pas «face à l'empire»",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-direct-frappes-%C3%A9tats-uniennes-%C3%A0-cuba-washington-affirme-%C3%AAtre-en-pourparlers-avec-la-havane",
+     "langue": "fr",
+     "publie": "2026-12-30T05:18:49Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Réunion d'urgence au Conseil de sécurité de l'ONU sur Cuba",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-r%C3%A9union-d-urgence-au-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-sur-cuba",
+     "langue": "fr",
+     "publie": "2026-12-30T05:05:18Z"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "categorie": "France",
+   "theme": "Politique",
+   "titre": "Le Conseil constitutionnel valide l'essentiel du budget 2027",
+   "resume": "Le Conseil constitutionnel a validé mercredi l'essentiel des budgets de l'État et de la Sécurité sociale pour 2027. Les Sages ont toutefois censuré la « taxe lapin » pénalisant les rendez-vous médicaux non honorés, mais ont validé la fiscalisation controversée des indemnités de licenciement.",
+   "pourquoi": "Cette validation permet à la France de se doter officiellement d'un budget promulgué au Journal officiel dès le 1er janvier, une première depuis la dissolution de l'Assemblée nationale en 2024.",
+   "a_retenir": [
+    "Validation majeure des budgets de l'État et de la Sécu pour 2027",
+    "Censure de la « taxe lapin » pour les rendez-vous médicaux manqués",
+    "Promulgation immédiate au Journal officiel"
+   ],
+   "notion": {
+    "terme": "Contrôle de constitutionnalité",
+    "definition": "Vérification exercée par une juridiction compétente (en France, le Conseil constitutionnel) pour s'assurer qu'une loi est conforme à la Constitution."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "France: le Conseil constitutionnel valide l'essentiel du budget de l'État pour 2027",
+     "url": "https://www.rfi.fr/fr/france/20261230-france-le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027",
+     "langue": "fr",
+     "publie": "2026-12-30T22:01:06Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "L'essentiel du budget de l'État pour 2027 validé par le Conseil constitutionnel",
+     "url": "https://www.france24.com/fr/france/20261230-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027-valid%C3%A9-par-le-conseil-constitutionnel",
+     "langue": "fr",
+     "publie": "2026-12-30T18:40:02Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Fiscalité des indemnités de licenciement: le Conseil constitutionnel valide la mesure controversée",
+     "url": "https://www.lefigaro.fr/conjoncture/fiscalite-des-indemnites-de-licenciement-le-conseil-constitutionnel-valide-la-mesure-controversee-20261230",
+     "langue": "fr",
+     "publie": "2026-12-30T19:20:43Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "Budget 2027 : le Conseil constitutionnel valide l’essentiel du budget de l’Etat, dont la contestée fiscalisation des indemnités de licenciement",
+     "url": "https://www.liberation.fr/economie/budget-2027-le-conseil-constitutionnel-valide-lessentiel-du-budget-de-letat-dont-la-contestee-fiscalisation-des-indemnites-de-licenciement-20261230_ODBMNAHS4JGLRKWY3FZMZMMGB4/",
+     "langue": "fr",
+     "publie": "2026-12-30T19:10:07Z"
+    },
+    {
+     "media": "La Croix",
+     "titre": "Le Conseil constitutionnel valide l’essentiel du budget de l’État et de la Sécurité sociale",
+     "url": "https://www.la-croix.com/economie/le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-letat-et-de-la-securite-sociale-20261230",
+     "langue": "fr",
+     "publie": "2026-12-30T19:17:39Z"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "categorie": "International",
+   "theme": "Conflits & diplomatie",
+   "titre": "Entrée en vigueur d'une trêve du Nouvel An entre l'Ukraine et la Russie",
+   "resume": "Un cessez-le-feu de quarante-huit heures négocié sous médiation américaine est entré en vigueur mercredi soir entre Kiev et Moscou, précédé d'intenses échanges de frappes meurtrières. Parallèlement, les deux pays ont procédé à un nouvel échange de prisonniers de guerre.",
+   "pourquoi": "Ces trêves temporaires de fin d'année offrent un répit très limité aux populations civiles tout en illustrant la persistance des belligérants malgré des médiations internationales répétées.",
+   "a_retenir": [
+    "Trêve de 48 heures entrée en vigueur le 30 décembre",
+    "Échanges massifs de prisonniers de guerre (350 de chaque camp)",
+    "Accusations mutuelles de violations de la trêve par des drones"
+   ],
+   "notion": {
+    "terme": "Cessez-le-feu",
+    "definition": "Suspension temporaire des combats convenue par les parties belligérantes dans le cadre d'un conflit armé."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Donald Trump confirme un échange de 1 400 prisonniers russes et ukrainiens les 30 et 31 décembre, dans le cadre de la trêve du Nouvel An entre les deux pays",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ukraine-et-la-russie-annoncent-un-echange-de-700-prisonniers-fin-decembre_8348213.html",
+     "langue": "fr",
+     "publie": "2026-12-29T06:16:17Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Ukraine: après une nouvelle journée de frappes, début de la trêve du Nouvel An entre Kiev et Moscou",
+     "url": "https://www.rfi.fr/fr/europe/20261229-direct-guerre-en-ukraine-des-explosions-retentissent-%C3%A0-kiev-apr%C3%A8s-une-alerte-aux-missiles-russes",
+     "langue": "fr",
+     "publie": "2026-12-29T22:46:36Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "La Russie affirme avoir échangé avec l'Ukraine 350 prisonniers de guerre de chaque camp",
+     "url": "https://www.france24.com/fr/europe/20261230-russie-dit-avoir-%C3%A9chang%C3%A9-ukraine-350-prisonniers-guerre-chaque-camp",
+     "langue": "fr",
+     "publie": "2026-12-30T14:15:56Z"
+    },
+    {
+     "media": "La Croix",
+     "titre": "Guerre en Ukraine : Moscou accuse Kiev d’avoir violé la trêve de Nouvel An",
+     "url": "https://www.la-croix.com/international/ukraine-russie-jour-1772-point-conflit-ukrainien-poutine-aujourdhui-20261231",
+     "langue": "fr",
+     "publie": "2026-12-31T10:22:14Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "EN DIRECT, guerre en Ukraine : la Russie accuse Kiev d’avoir violé la trêve du Nouvel An avec plusieurs centaines d’attaques de drones et d’artillerie",
+     "url": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-la-russie-accuse-kiev-d-avoir-viole-la-treve-du-nouvel-an-avec-plusieurs-centaines-d-attaques-de-drones-et-d-artillerie_6825724_3210.html",
+     "langue": "fr",
+     "publie": "2026-12-31T10:18:40Z"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "categorie": "France",
+   "theme": "Société",
+   "titre": "Vague de cyberattaques inédite contre les services et sites publics",
+   "resume": "Après le piratage du cadastre, ce sont les sites de l'Assemblée nationale et des élections législatives qui ont été la cible de cyberattaques par défaçage. Face à cette menace, le gouvernement a suspendu préventivement les accès aux services en ligne des impôts et des permis de conduire.",
+   "pourquoi": "Ces intrusions successives mettent en lumière la vulnérabilité des infrastructures numériques de l'État et poussent l'exécutif à accélérer drastiquement la sécurisation de ses systèmes informatiques.",
+   "a_retenir": [
+    "Piratage des sites de l'Assemblée nationale et des législatives",
+    "Suspension préventive des plateformes des impôts et des permis de conduire",
+    "Revendication par un hacker se faisant appeler 0xRuby"
+   ],
+   "notion": {
+    "terme": "Défaçage",
+    "definition": "Cyberattaque qui consiste à modifier la page d'accueil d'un site internet pour y afficher un message, souvent revendicatif."
+   },
+   "nb_medias": 7,
+   "sources": [
+    {
+     "media": "Le Figaro",
+     "titre": "Les sites de l’Assemblée nationale et des élections législatives à leur tour piratés",
+     "url": "https://www.lefigaro.fr/politique/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates-20261230",
+     "langue": "fr",
+     "publie": "2026-12-30T07:05:04Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Cyberattaques : la France à la merci des pirates ?",
+     "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261230-cyberattaques-la-france-%C3%A0-la-merci-des-pirates",
+     "langue": "fr",
+     "publie": "2026-12-30T20:54:23Z"
+    },
+    {
+     "media": "La Croix",
+     "titre": "Le site de l’Assemblée nationale victime d’une cyberattaque",
+     "url": "https://www.la-croix.com/societe/le-site-de-l-assemblee-nationale-inaccessible-apres-une-cyberattaque-20261230",
+     "langue": "fr",
+     "publie": "2026-12-30T06:54:45Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Nuñez",
+     "url": "https://www.france24.com/fr/france/20261231-cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-pr%C3%A9ventivement-annonce-nu%C3%B1ez",
+     "langue": "fr",
+     "publie": "2026-12-31T09:00:21Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "Cyberattaques : le site des impôts suspendu jusqu’au 4 janvier, celui du traitement des permis de conduire également touché",
+     "url": "https://www.liberation.fr/economie/economie-numerique/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-nunez-20261231_KFOHPSUN3FD2DJUTQVRUXDYWW4/",
+     "langue": "fr",
+     "publie": "2026-12-31T11:10:04Z"
+    }
+   ]
+  },
+  {
+   "rang": 5,
+   "categorie": "International",
+   "theme": "Sciences & tech",
+   "titre": "Des secrets de fabrication de l'intelligence artificielle de Google dérobés",
+   "resume": "Google a révélé qu'un intrus était parvenu à exfiltrer des copies du code source de ses modèles d'intelligence artificielle Gemini 4 Hydrogen et Gemini 4 Carbon. L'entreprise collabore avec le FBI pour identifier l'auteur de cette intrusion menée via une faille d'identifiant d'employé.",
+   "pourquoi": "Cet incident de cybersécurité d'ampleur majeure souligne les convoitises croissantes autour des technologies d'IA générative et la fragilité des secrets industriels des géants de la tech.",
+   "a_retenir": [
+    "Vol de code source des modèles d'IA Gemini 4 Hydrogen et Carbon",
+    "Utilisation d'une vulnérabilité liée à un identifiant d'employé",
+    "Enquête ouverte en collaboration avec le FBI"
+   ],
+   "notion": {
+    "terme": "Code source",
+    "definition": "Ensemble des instructions écrites dans un langage de programmation informatique qui constitue un logiciel ou un modèle numérique."
+   },
+   "nb_medias": 11,
+   "sources": [
+    {
+     "media": "Courrier international",
+     "titre": "Gemini, l’IA de Google, victime d’une cyberattaque",
+     "url": "https://www.courrierinternational.com/article/tech-gemini-l-ia-de-google-victime-d-une-cyberattaque_298927",
+     "langue": "fr",
+     "publie": "2026-12-30T12:00:11Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Google annonce qu'un pirate a copié des secrets de fabrication de son IA",
+     "url": "https://www.franceinfo.fr/internet/google/google-annonce-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia_8349113.html",
+     "langue": "fr",
+     "publie": "2026-12-30T07:04:15Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "Cadeau de Noël empoisonné pour Google : un pirate dérobe des secrets de fabrication de son IA Gemini",
+     "url": "https://www.liberation.fr/economie/economie-numerique/cadeau-de-noel-empoisonne-pour-google-un-pirate-derobe-des-secrets-de-fabrication-de-son-ia-gemini-20261230_TIFBIGDFMZBHRNHISPEN65QBRM/",
+     "langue": "fr",
+     "publie": "2026-12-30T15:42:07Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Google victime du vol de secrets de fabrication de ses modèles d’IA Gemini 4",
+     "url": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html",
+     "langue": "fr",
+     "publie": "2026-12-29T22:59:23Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Google's Gemini AI code stolen by unknown hacker",
+     "url": "https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827",
+     "langue": "en",
+     "publie": "2026-12-30T10:06:00Z"
+    }
+   ]
+  },
+  {
+   "rang": 6,
+   "categorie": "International",
+   "theme": "Europe",
+   "titre": "En Espagne, le conservateur Alberto Núñez Feijóo lance ses négociations",
+   "resume": "Mandaté par le roi Felipe VI après sa victoire aux élections législatives de fin novembre, le leader conservateur Alberto Núñez Feijóo a entamé des discussions avec le parti d'extrême droite Vox. Le débat d'investiture au Parlement a été fixé aux 12 et 13 janvier.",
+   "pourquoi": "Le soutien affiché de Vox s'avère indispensable pour permettre à la droite de former un nouveau gouvernement et de prendre la tête du pays.",
+   "a_retenir": [
+    "Mandat confié par le roi Felipe VI au conservateur Alberto Núñez Feijóo",
+    "Soutien acquis du parti d'extrême droite Vox",
+    "Débat d'investiture prévu les 12 et 13 janvier"
+   ],
+   "notion": {
+    "terme": "Investiture",
+    "definition": "Procédure parlementaire par laquelle un chef de gouvernement désigné obtient la confiance officielle du Parlement avant d'exercer ses fonctions."
+   },
+   "nb_medias": 8,
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Espagne: chargé de former un gouvernement par le roi, le conservateur Alberto Nuñez Feijoo lance les négociations avec Vox",
+     "url": "https://www.rfi.fr/fr/europe/20261230-espagne-charg%C3%A9-de-former-un-gouvernement-par-le-roi-le-conservateur-alberto-nu%C3%B1ez-feijoo-lance-les-n%C3%A9gociations-avec-vox",
+     "langue": "fr",
+     "publie": "2026-12-30T08:55:54Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Spain's King Felipe asks conservative leader Feijoo to form government",
+     "url": "https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036",
+     "langue": "en",
+     "publie": "2026-12-29T15:07:00Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Espagne : Alberto Nuñez Feijoo, dirigeant de droite actuellement en négociation avec l’extrême droite, est chargé de former un gouvernement",
+     "url": "https://www.lemonde.fr/international/article/2026/12/29/espagne-le-chef-de-la-droite-alberto-nunez-feijoo-charge-de-former-un-gouvernement_6826265_3210.html",
+     "langue": "fr",
+     "publie": "2026-12-29T14:27:16Z"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "En Espagne, le chef de la droite, Alberto Nuñez Feijoo, chargé de former un gouvernement",
+     "url": "https://www.franceinfo.fr/monde/espagne/en-espagne-le-chef-de-la-droite-alberto-nunez-feijoo-charge-de-former-un-gouvernement_8348765.html",
+     "langue": "fr",
+     "publie": "2026-12-29T16:28:21Z"
+    },
+    {
+     "media": "La Croix",
+     "titre": "Espagne : le roi Felipe VI charge le chef de la droite de former un gouvernement",
+     "url": "https://www.la-croix.com/international/espagne-le-roi-felipe-vi-charge-le-chef-de-la-droite-de-former-un-gouvernement-20261229",
+     "langue": "fr",
+     "publie": "2026-12-29T14:30:40Z"
+    }
+   ]
+  },
+  {
+   "rang": 7,
+   "categorie": "France",
+   "theme": "Justice",
+   "titre": "Assassinat de Joseph Menconi, figure du grand banditisme corse, à Cannes",
+   "resume": "Joseph Menconi, ancien membre influent du gang de la Brise de mer, a été abattu par balles en plein centre-ville de Cannes au volant de sa voiture. Un passager a été grièvement blessé et un suspect a été interpellé par les forces de l'ordre.",
+   "pourquoi": "Cet assassinat met fin au parcours d'une figure historique du banditisme français, connu pour ses multiples condamnations et ses évasions spectaculaires.",
+   "a_retenir": [
+    "Meurtre par balles de Joseph Menconi à Cannes",
+    "Ancien visage du gang corse de la Brise de mer",
+    "Interpellation d'un suspect dans le cadre d'un probable règlement de comptes"
+   ],
+   "notion": {
+    "terme": "Règlement de comptes",
+    "definition": "Homicide ou agression armée commis au sein du milieu criminel pour solder des différends liés à des activités illégales."
+   },
+   "nb_medias": 6,
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes",
+     "url": "https://www.france24.com/fr/france/20261229-joseph-menconi-figure-du-grand-banditisme-corse-assassin%C3%A9-%C3%A0-cannes",
+     "langue": "fr",
+     "publie": "2026-12-29T19:38:15Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Neuf tirs, passager blessé… Ce que l’on sait de l’assassinat de Joseph Menconi en plein centre-ville de Cannes",
+     "url": "https://www.lefigaro.fr/nice/la-figure-du-grand-banditisme-corse-joseph-menconi-abattu-a-cannes-20261229",
+     "langue": "fr",
+     "publie": "2026-12-29T20:44:27Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Évasions, meurtre d’un légionnaire, braquages : Joseph Menconi, la fin d’une insondable figure du grand banditisme corse",
+     "url": "https://www.lefigaro.fr/actualite-france/evasions-meurtre-d-un-legionnaire-braquages-joseph-menconi-la-fin-d-une-insondable-figure-du-grand-banditisme-corse-20261229",
+     "langue": "fr",
+     "publie": "2026-12-29T21:48:57Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Un suspect interpellé après l’assassinat de José Menconi, figure du banditisme et « Roi de l’évasion », à Cannes, en plein centre-ville",
+     "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/jose-menconi-figure-du-banditisme-et-roi-de-l-evasion-abattu-dans-le-centre-de-cannes-un-suspect-interpelle_6826483_3382.html",
+     "langue": "fr",
+     "publie": "2026-12-30T04:00:02Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "Joseph Menconi, figure du grand banditisme corse, abattu à Cannes",
+     "url": "https://www.liberation.fr/societe/police-justice/joseph-menconi-figure-du-grand-banditisme-corse-abattu-a-cannes-20261229_L2FAJTYHWBDXFIHMQFHACWBIUM/",
+     "langue": "fr",
+     "publie": "2026-12-29T18:05:46Z"
+    }
+   ]
+  },
+  {
+   "rang": 8,
+   "categorie": "France",
+   "theme": "Politique",
+   "titre": "Démission surprise de la ministre déléguée Sabrina Roubache",
+   "resume": "La ministre déléguée chargée de l'Apprentissage, Sabrina Roubache, a présenté sa démission au président de la République Emmanuel Macron. Cette décision, effective le 31 décembre, la conduit à retourner à la vie civile et à son métier de chef d'entreprise.",
+   "pourquoi": "Ce départ intervient dans un contexte de remaniement gouvernemental pressenti et marque le retrait d'une fidèle de l'exécutif en poste depuis plusieurs années.",
+   "a_retenir": [
+    "Démission de Sabrina Roubache, ministre déléguée à l'Apprentissage",
+    "Départ effectif le 31 décembre",
+    "Volonté de retourner à la vie civile et entrepreneuriale"
+   ],
+   "notion": {
+    "terme": "Remaniement ministériel",
+    "definition": "Modification de la composition d'un gouvernement décidée par le Premier ministre et le président de la République."
+   },
+   "nb_medias": 5,
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "La ministre déléguée chargée de l'Apprentissage, Sabrina Roubache, a présenté sa démission à Emmanuel Macron",
+     "url": "https://www.franceinfo.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-a-emmanuel-macron_8350550.html",
+     "langue": "fr",
+     "publie": "2026-12-30T21:52:46Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "La ministre déléguée chargée de l’Apprentissage, Sabrina Roubache, a présenté sa démission",
+     "url": "https://www.lefigaro.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-20261230",
+     "langue": "fr",
+     "publie": "2026-12-30T22:09:59Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Sabrina Roubache, ministre déléguée chargée de l’apprentissage, a présenté sa démission ; vers un remaniement du gouvernement au cours des prochaines semaines",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/30/sabrina-roubache-ministre-deleguee-chargee-de-l-apprentissage-a-presente-sa-demission_6826644_823448.html",
+     "langue": "fr",
+     "publie": "2026-12-30T22:15:19Z"
+    },
+    {
+     "media": "La Croix",
+     "titre": "La ministre déléguée chargée de l’apprentissage, Sabrina Roubache, a présenté sa démission",
+     "url": "https://www.la-croix.com/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-20261231",
+     "langue": "fr",
+     "publie": "2026-12-31T07:25:22Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "Démission surprise de Sabrina Roubache, ministre atypique qui devance le remaniement",
+     "url": "https://www.liberation.fr/politique/demission-surprise-de-la-ministre-sabrina-roubache-proche-du-chef-de-letat-20261231_5JKESKPPKNFBZC5XDGRBXMCZRM/",
+     "langue": "fr",
+     "publie": "2026-12-31T09:51:43Z"
+    }
+   ]
+  },
+  {
+   "rang": 9,
+   "categorie": "International",
+   "theme": "Environnement",
+   "titre": "Une violente avalanche ensevelit un village au Cachemire",
+   "resume": "Une gigantesque avalanche a frappé une communauté isolée dans la vallée de Gurez, au Cachemire administré par l'Inde, à la suite des pires chutes de neige de ces dernières dizaines d'années. Le bilan provisoire fait état d'au moins 28 morts et de dizaines de disparus.",
+   "pourquoi": "Les conditions météorologiques extrêmes compliquent considérablement les opérations de secours dans cette région himalayenne difficile d'accès.",
+   "a_retenir": [
+    "Avalanche meurtrière dans la vallée de Gurez au Cachemire",
+    "Plus de 28 corps retrouvés et des dizaines de personnes portées disparues",
+    "Intempéries exceptionnelles et enneigement record"
+   ],
+   "notion": {
+    "terme": "Avalanche",
+    "definition": "Masse de neige qui se détache brusquement des pentes d'une montagne et dévale les versants à grande vitesse."
+   },
+   "nb_medias": 5,
+   "sources": [
+    {
+     "media": "Deutsche Welle",
+     "titre": "India news: Scores feared dead after avalanche buries Kashmir village",
+     "url": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748",
+     "langue": "en",
+     "publie": "2026-12-31T09:38:00Z"
+    },
+    {
+     "media": "BBC News",
+     "titre": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+     "langue": "en",
+     "publie": "2026-12-31T11:19:18Z"
+    },
+    {
+     "media": "The New York Times",
+     "titre": "Deadly Avalanche Smothers Village in Kashmir",
+     "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
+     "langue": "en",
+     "publie": "2026-12-31T12:16:10Z"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "At least 65 dead as avalanche hits village in India-administered Kashmir",
+     "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir",
+     "langue": "en",
+     "publie": "2026-12-31T07:46:48Z"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Dozens feared dead after avalanche ‘buries’ Kashmir village amid worst winter storm in decades",
+     "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+     "langue": "en",
+     "publie": "2026-12-31T11:12:01Z"
+    }
+   ]
+  },
+  {
+   "rang": 10,
+   "categorie": "International",
+   "theme": "Europe",
+   "titre": "Tragique accident d'autocar en Turquie en route pour le Nouvel An",
+   "resume": "Un autocar transportant des touristes s'apprêtant à célébrer le Nouvel An en Géorgie a fait une chute de cinquante mètres dans un ravin après avoir dérapé sur une route verglacée dans le nord-est de la Turquie. L'accident a coûté la vie à 23 personnes et en a blessé 25 autres.",
+   "pourquoi": "Ce drame routier endeuille les célébrations de fin d'année et met en cause l'impraticabilité des infrastructures routières en période de grand froid.",
+   "a_retenir": [
+    "Autocar de touristes chutant dans un ravin en Turquie",
+    "Bilan de 23 morts et 25 blessés",
+    "Route verglacée sur l'axe reliant la Turquie à la Géorgie"
+   ],
+   "notion": {
+    "terme": "Verglas",
+    "definition": "Couche de glace mince et transparente qui se forme sur le sol lorsque des précipitations froides gèlent au contact de surfaces gelées."
+   },
+   "nb_medias": 9,
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+     "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o",
+     "langue": "en",
+     "publie": "2026-12-31T06:09:41Z"
+    },
+    {
+     "media": "Deutsche Welle",
+     "titre": "Turkey bus crash kills more than 20 on New Year's tour to Georgia",
+     "url": "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203",
+     "langue": "en",
+     "publie": "2026-12-31T08:31:00Z"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
+     "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
+     "langue": "en",
+     "publie": "2026-12-31T06:57:46Z"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Dozens killed after tour bus plunges down slope in Turkiye",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye",
+     "langue": "en",
+     "publie": "2026-12-31T08:30:17Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "En Turquie, la chute d’un autocar de tourisme dans un ravin fait 23 morts et 25 blessés",
+     "url": "https://www.lemonde.fr/international/article/2026/12/31/en-turquie-la-chute-d-un-autocar-de-tourisme-dans-un-ravin-fait-23-morts-et-25-blesses_6826954_3210.html",
+     "langue": "fr",
+     "publie": "2026-12-31T07:47:45Z"
+    }
+   ]
+  }
+ ]
+}
